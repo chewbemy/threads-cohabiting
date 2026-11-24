@@ -1,5 +1,5 @@
 {
-  "counter": 4,
+  "counter": 5,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -39,6 +39,16 @@
       "product": null,
       "community": "gay",
       "thread_id": "18112243532087837",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-24T22:01:22+00:00",
+      "text": "Three things to agree on in your first month together:\n\n1. One \"how's it going?\" talk around week three. The honeymoon glow dips, and that's normal, not a warning sign.\n2. Name one habit each that surprised you. Say it kindly, as information, not a complaint.\n3. Pick one new system and give it 90 days before judging it.\n\nSharing a home is a skill you learn slowly. 🔑 🌿",
+      "pillar": "first_months",
+      "format": "checklist",
+      "product": null,
+      "community": null,
+      "thread_id": "18142405717730551",
       "reply_id": null
     }
   ],
