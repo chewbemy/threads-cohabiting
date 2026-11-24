@@ -1,5 +1,5 @@
 {
-  "counter": 1,
+  "counter": 2,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -9,6 +9,16 @@
       "product": null,
       "community": null,
       "thread_id": "17947307961088343",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-24T16:01:20+00:00",
+      "text": "Common mistake: splitting rent 50/50 without ever asking if 50/50 feels fair to both of you.\n\nIt's simple, so it feels neutral. But if your incomes are far apart, one of you may be quietly stretched while the other isn't.\n\nThe fix: say it out loud once. \"Does this split still work for you?\" Then try by income, or 50/50 plus a fun-money amount each. Check again every few months. 🏡",
+      "pillar": "money",
+      "format": "mistake",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18148103305506305",
       "reply_id": null
     }
   ],
