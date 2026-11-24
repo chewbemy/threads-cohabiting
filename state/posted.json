@@ -1,1 +1,23 @@
-{"counter": 0, "posts": []}
+{
+  "counter": 1,
+  "posts": [
+    {
+      "date": "2026-11-24T13:46:50+00:00",
+      "text": "A tiny system for chores without scorekeeping: the Sunday 10-minute reset 🌿\n\n1. Each of you names the one thing that would make the week feel lighter. Not the whole list. Just one.\n2. Swap or split those tasks for the week, no tally.\n3. Whoever notices something undone says \"I've got it\" and does it.\n\nThe point is to share the noticing, not just the doing. 🧡",
+      "pillar": "chores",
+      "format": "system",
+      "product": null,
+      "community": null,
+      "thread_id": "17947307961088343",
+      "reply_id": null
+    }
+  ],
+  "ghosts": [
+    {
+      "date": "2026-11-24T13:46:39+00:00",
+      "text": "Be honest: what's the one household chore you'd happily hand over forever? 🌿 Bonus points if you secretly don't mind your partner's way of doing it. 🧡",
+      "thread_id": "17964720726256133"
+    }
+  ],
+  "started": "2026-11-24"
+}
