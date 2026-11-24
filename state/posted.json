@@ -1,5 +1,5 @@
 {
-  "counter": 2,
+  "counter": 3,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -19,6 +19,16 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18148103305506305",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-24T18:01:20+00:00",
+      "text": "Say this instead.\n\nInstead of: \"Why are you always in the room when I'm on a call?\"\n\nTry: \"I have a call at 2. Could you take the kitchen or the bedroom for an hour? I'll cover the next one you have.\"\n\nThe first line sounds like blame. The second is a plan, with a trade built in. In a small home, space works better when you book it out loud. 🔑",
+      "pillar": "space",
+      "format": "script",
+      "product": null,
+      "community": null,
+      "thread_id": "18140572114728668",
       "reply_id": null
     }
   ],
