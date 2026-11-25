@@ -1,5 +1,5 @@
 {
-  "counter": 11,
+  "counter": 12,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -109,6 +109,16 @@
       "product": null,
       "community": null,
       "thread_id": "18650763838060551",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-25T21:01:20+00:00",
+      "text": "Four small agreements for talking before it gets loud:\n\n1. Pick a time for bigger topics. Not at the door, not at midnight.\n2. Open with \"Can we talk about something small?\" so nobody braces.\n3. Agree on a pause word. Either of you can use it, and you come back within the day.\n4. After a rough moment, say \"I'm sorry for how I said it\" first. The point can wait. 🌿🧡",
+      "pillar": "communication",
+      "format": "checklist",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18183841930445777",
       "reply_id": null
     }
   ],
