@@ -1,5 +1,5 @@
 {
-  "counter": 7,
+  "counter": 8,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -70,6 +70,16 @@
       "community": null,
       "thread_id": "18183758185441901",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-25T15:01:39+00:00",
+      "text": "A tiny system for holidays with families: the two-list plan 🧡\n\n1. Each of you writes what you want from the visit, and one thing you'd rather skip.\n2. Agree on a code word or gentle signal for \"I need a breather.\" Step outside together, no explanation needed.\n3. Decide in advance who answers which relative's awkward questions, and how much to share.\n\nYou're a team on the way in and the way out. 🔑",
+      "pillar": "lgbtq_home",
+      "format": "system",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18478499020187105",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -77,6 +87,11 @@
       "date": "2026-11-24T13:46:39+00:00",
       "text": "Be honest: what's the one household chore you'd happily hand over forever? 🌿 Bonus points if you secretly don't mind your partner's way of doing it. 🧡",
       "thread_id": "17964720726256133"
+    },
+    {
+      "date": "2026-11-25T15:01:28+00:00",
+      "text": "Ghost question 🔑 What's the first thing you and your person bought together for your home? Bonus points if it's still around, or still a bit of a joke. 🏡",
+      "thread_id": "18349500718259770"
     }
   ],
   "started": "2026-11-24"
