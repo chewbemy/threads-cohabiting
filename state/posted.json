@@ -1,5 +1,5 @@
 {
-  "counter": 9,
+  "counter": 10,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -89,6 +89,16 @@
       "product": null,
       "community": null,
       "thread_id": "17912209548355814",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-25T18:01:16+00:00",
+      "text": "Say this instead.\n\nInstead of: \"I always have to ask you to do everything.\"\n\nTry: \"I'm tired of being the one who tracks it all. Can we pick two jobs where you own the remembering too, start to finish?\"\n\nThe first line is a verdict. The second names the real load, which is the noticing, and offers a clear next step. 🌿",
+      "pillar": "chores",
+      "format": "script",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18113787278227953",
       "reply_id": null
     }
   ],
