@@ -1,5 +1,5 @@
 {
-  "counter": 8,
+  "counter": 9,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -79,6 +79,16 @@
       "product": null,
       "community": "gay",
       "thread_id": "18478499020187105",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-25T16:31:17+00:00",
+      "text": "Common mistake: assuming your home feels safe to both of you without ever asking, especially when a visitor might use the wrong name or pronoun.\n\nThe fix: agree on a plan before they arrive. Who steps in, what you'll say, and a signal for \"I need a minute.\" Your home is allowed to have house rules. 🏡🧡",
+      "pillar": "trans_home",
+      "format": "mistake",
+      "product": null,
+      "community": null,
+      "thread_id": "17912209548355814",
       "reply_id": null
     }
   ],
