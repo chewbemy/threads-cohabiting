@@ -1,5 +1,5 @@
 {
-  "counter": 5,
+  "counter": 6,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -49,6 +49,16 @@
       "product": null,
       "community": null,
       "thread_id": "18142405717730551",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-25T12:01:21+00:00",
+      "text": "Tuesday, 7:40 pm. One of you walks in, tired, and says nothing. The other is already holding a mug, and slides it across the counter.\n\nNo speech. No \"how was your day?\" yet.\n\nThat's the ritual: a small arrival gesture. Tea, a hug, a hand on the shoulder. It tells your partner, \"I see you're home.\" Talking can wait ten minutes. 🏡🧡",
+      "pillar": "rituals",
+      "format": "story",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17881633332563979",
       "reply_id": null
     }
   ],
