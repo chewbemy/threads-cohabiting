@@ -1,5 +1,5 @@
 {
-  "counter": 10,
+  "counter": 11,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -99,6 +99,16 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18113787278227953",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-25T19:31:10+00:00",
+      "text": "Myth: if you love each other, you shouldn't need a money system. Just pay as things come up.\n\nTruth: \"just wing it\" usually means one of you quietly keeps track of everything.\n\nTry this: one shared pot for rent and bills, each of you adds an agreed amount on payday, and you check the balance together once a month. Ten minutes, no spreadsheet drama. 🔑🌿",
+      "pillar": "money",
+      "format": "myth",
+      "product": null,
+      "community": null,
+      "thread_id": "18650763838060551",
       "reply_id": null
     }
   ],
