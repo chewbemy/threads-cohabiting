@@ -1,5 +1,5 @@
 {
-  "counter": 22,
+  "counter": 23,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -219,6 +219,16 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18142388101725652",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-26T22:01:17+00:00",
+      "text": "Common mistake: reading alone time as a sign something is wrong.\n\nOne of you goes quiet, puts on headphones or heads out for a long walk. The other starts guessing, and the guessing is where the trouble grows.\n\nThe fix: give it a label and an end time. \"I need an hour to myself. I'm fine. Back by eight.\" Now it's rest, not distance. 💚",
+      "pillar": "space",
+      "format": "mistake",
+      "product": null,
+      "community": null,
+      "thread_id": "18097528589175761",
       "reply_id": null
     }
   ],
