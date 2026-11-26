@@ -1,5 +1,5 @@
 {
-  "counter": 16,
+  "counter": 17,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -160,6 +160,16 @@
       "community": "gay",
       "thread_id": "18255492103308953",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-26T15:31:22+00:00",
+      "text": "Say this instead.\n\nInstead of: \"You never eat what I make.\"\n\nTry: \"I'd love to cook something we both enjoy. Can we each pick two dinners for the week, and one night is a free-for-all?\"\n\nThe first line hurts and gets defensive. The second turns a taste difference into a plan, and works for any diet or budget. 🧡🌿",
+      "pillar": "food",
+      "format": "script",
+      "product": null,
+      "community": null,
+      "thread_id": "18659775961021183",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -172,6 +182,11 @@
       "date": "2026-11-25T15:01:28+00:00",
       "text": "Ghost question 🔑 What's the first thing you and your person bought together for your home? Bonus points if it's still around, or still a bit of a joke. 🏡",
       "thread_id": "18349500718259770"
+    },
+    {
+      "date": "2026-11-26T15:31:10+00:00",
+      "text": "Thermostat confession 💚 What temperature do you secretly want your home set to, and does your person know? Answer in one line, no judgment. 🏡",
+      "thread_id": "18084520562410230"
     }
   ],
   "started": "2026-11-24"
