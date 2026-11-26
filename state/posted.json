@@ -1,5 +1,5 @@
 {
-  "counter": 20,
+  "counter": 21,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -200,6 +200,16 @@
       "community": "gay",
       "thread_id": "17962353240267082",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-26T20:01:19+00:00",
+      "text": "Saving \"more\" never lasts long. It has no face.\n\nA goal with a name does. The trip. The sofa that doesn't sag. The cushion for surprise bills. You can picture it, and so can your partner, so each payday has a point.\n\nWhat's one shared goal you two have named, even a tiny one? 🔑",
+      "pillar": "money",
+      "format": "question",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18165330904441590",
+      "reply_id": "18104980049354214"
     }
   ],
   "ghosts": [
