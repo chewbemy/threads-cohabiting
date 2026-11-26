@@ -1,5 +1,5 @@
 {
-  "counter": 15,
+  "counter": 16,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -150,6 +150,16 @@
       "community": null,
       "thread_id": "17919347148471088",
       "reply_id": "18119298920158342"
+    },
+    {
+      "date": "2026-11-26T14:31:16+00:00",
+      "text": "Common mistake: deciding on the spot how much to share when a landlord or neighbour asks, \"and your roommate?\"\n\nYou get caught off guard, and one of you may say more than the other is ready for.\n\nThe fix: agree on your line beforehand. \"This is my partner\" or something else for now. Both are fine. You don't owe anyone your story. 🔑\n\nUnsure about your rights as tenants? Check local resources.",
+      "pillar": "lgbtq_home",
+      "format": "mistake",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18255492103308953",
+      "reply_id": null
     }
   ],
   "ghosts": [
