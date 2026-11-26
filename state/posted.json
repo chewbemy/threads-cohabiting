@@ -1,5 +1,5 @@
 {
-  "counter": 13,
+  "counter": 14,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -129,6 +129,16 @@
       "product": null,
       "community": null,
       "thread_id": "18121504913126060",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-26T12:01:26+00:00",
+      "text": "Nobody warns you about the tiny habits. Cabinet doors left open. Towels folded in thirds. The last sip left in the carton.\n\nIn the first months, try treating them as news, not verdicts. \"Oh, so that's how you do it\" is a kind first sentence, and it keeps curiosity in the room.\n\nWhat's the smallest habit you only discovered after moving in together? 🏡",
+      "pillar": "first_months",
+      "format": "question",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17983393344139332",
       "reply_id": null
     }
   ],
