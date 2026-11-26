@@ -1,5 +1,5 @@
 {
-  "counter": 18,
+  "counter": 19,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -180,6 +180,16 @@
       "community": "marriage",
       "thread_id": "18113326331248415",
       "reply_id": "18455714800130607"
+    },
+    {
+      "date": "2026-11-26T17:31:11+00:00",
+      "text": "Mini checklist for trans couples at home 🏡\n\n1. Names and mail: agree which name goes on the door, parcels and shared accounts, and who opens what. Check local resources for paperwork.\n2. Appointment days: ask \"Company, a lift, or space?\" Keep dinner easy.\n3. A low-energy signal for \"quiet night, nothing personal.\"\n4. Monthly: \"What would make home feel more like you?\" 🧡",
+      "pillar": "trans_home",
+      "format": "checklist",
+      "product": null,
+      "community": null,
+      "thread_id": "18489887206114162",
+      "reply_id": null
     }
   ],
   "ghosts": [
