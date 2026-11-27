@@ -1,5 +1,5 @@
 {
-  "counter": 36,
+  "counter": 37,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -360,6 +360,16 @@
       "community": "gay",
       "thread_id": "17919015588310937",
       "reply_id": "18110489666640544"
+    },
+    {
+      "date": "2026-11-27T22:31:05+00:00",
+      "text": "Common mistake: planning a full week of dinners and then feeling like a failure by Wednesday.\n\nA rigid plan breaks the first time someone works late or craves something else.\n\nThe fix: plan three dinners, not seven. Leave the other nights open for leftovers, swaps or a lazy omelette. Buy for the three, and let the rest be flexible. 🧡🏡",
+      "pillar": "food",
+      "format": "mistake",
+      "product": null,
+      "community": null,
+      "thread_id": "18472707535188784",
+      "reply_id": null
     }
   ],
   "ghosts": [
