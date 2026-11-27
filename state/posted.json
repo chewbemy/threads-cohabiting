@@ -1,5 +1,5 @@
 {
-  "counter": 30,
+  "counter": 31,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -300,6 +300,16 @@
       "community": "marriage",
       "thread_id": "17904846363673115",
       "reply_id": "18356254609271073"
+    },
+    {
+      "date": "2026-11-27T17:31:08+00:00",
+      "text": "Say this instead.\n\nInstead of: \"This isn't how I pictured living together.\"\n\nTry: \"Week three feels bumpy and I think that's normal. What's one thing that's working, and one thing we could tweak?\"\n\nThe first line sounds like a verdict on the whole move. The second treats the dip as a settling-in phase and gives you one small thing to adjust together. 🌿🔑",
+      "pillar": "first_months",
+      "format": "script",
+      "product": null,
+      "community": null,
+      "thread_id": "18474024568136864",
+      "reply_id": null
     }
   ],
   "ghosts": [
