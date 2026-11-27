@@ -1,5 +1,5 @@
 {
-  "counter": 34,
+  "counter": 35,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -339,6 +339,16 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18013244288777607",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-27T20:31:09+00:00",
+      "text": "When there's no default script for who does what, every household job is a fresh decision. Bills, plumber, birthdays, the spider in the bathroom.\n\nIt's extra work at first. It also means you can sort jobs by skill, taste and what you'd happily trade, not by habit.\n\nWhich job in your home ended up with the person nobody would have guessed? 🌿",
+      "pillar": "lgbtq_home",
+      "format": "question",
+      "product": null,
+      "community": null,
+      "thread_id": "17985520179129767",
       "reply_id": null
     }
   ],
