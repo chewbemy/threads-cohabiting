@@ -1,5 +1,5 @@
 {
-  "counter": 37,
+  "counter": 38,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -369,6 +369,16 @@
       "product": null,
       "community": null,
       "thread_id": "18472707535188784",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-27T23:31:07+00:00",
+      "text": "Say this instead.\n\nInstead of: \"Why did you spend money on that?\"\n\nTry: \"Can we look at this month together? I'd like us both to know where we stand, and I want you to keep some fun money too.\"\n\nThe first line is an accusation about one purchase. The second makes it a shared check-in, with room for both of you to spend. 🧡🔑",
+      "pillar": "money",
+      "format": "script",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18197935702395418",
       "reply_id": null
     }
   ],
