@@ -1,5 +1,5 @@
 {
-  "counter": 25,
+  "counter": 26,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -249,6 +249,16 @@
       "product": null,
       "community": null,
       "thread_id": "18111504818247059",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-27T13:01:26+00:00",
+      "text": "Chore checklist to agree on early 🏡\n\n1. What \"done\" means. Dishes done: in the rack, or dried and put away? Say it once.\n2. The bad-week rule. Sick or swamped? The other covers, no tally.\n3. Rotate the job nobody likes every month, so no one owns it forever.\n4. The fridge chart is a draft. Edit it when life changes. 🌿",
+      "pillar": "chores",
+      "format": "checklist",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18235448905332867",
       "reply_id": null
     }
   ],
