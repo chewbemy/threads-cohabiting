@@ -1,5 +1,5 @@
 {
-  "counter": 31,
+  "counter": 32,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -309,6 +309,16 @@
       "product": null,
       "community": null,
       "thread_id": "18474024568136864",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-27T18:01:23+00:00",
+      "text": "Myth: a no-phones dinner only counts if you do it every night. Otherwise, why bother?\n\nTruth: \"every night\" is how a ritual dies by Thursday.\n\nTry one dinner a week. Phones go in a drawer before anyone sits down and come out with the plates. If the quiet feels odd, bring one question: \"What was the best ten minutes of your week?\" 💚",
+      "pillar": "rituals",
+      "format": "myth",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17998060290106172",
       "reply_id": null
     }
   ],
