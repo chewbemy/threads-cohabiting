@@ -1,5 +1,5 @@
 {
-  "counter": 33,
+  "counter": 34,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -330,6 +330,16 @@
       "community": null,
       "thread_id": "18134576233762546",
       "reply_id": "18473917906139186"
+    },
+    {
+      "date": "2026-11-27T20:01:23+00:00",
+      "text": "Wednesday, 8 pm. The laundry basket lid hasn't closed in days. One of you keeps stepping around it. The other honestly hasn't noticed.\n\nNobody is lazy here. You just have different \"full\" lines.\n\nFix: pick one visible signal you both agree on. When the lid won't close, whoever gets home first starts a wash. No turns, no tally. 💚",
+      "pillar": "chores",
+      "format": "story",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18013244288777607",
+      "reply_id": null
     }
   ],
   "ghosts": [
