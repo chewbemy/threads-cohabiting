@@ -1,5 +1,5 @@
 {
-  "counter": 27,
+  "counter": 28,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -270,6 +270,16 @@
       "community": null,
       "thread_id": "18117186944141582",
       "reply_id": "18156621559530041"
+    },
+    {
+      "date": "2026-11-27T14:31:15+00:00",
+      "text": "Most big fights I've seen started days earlier, with a sigh nobody explained.\n\nA simple rule of thumb: if it's still on your mind after two days, it's worth one calm sentence. Not a speech. Just \"this has been bugging me a little, can I tell you?\"\n\nHow do you decide when something is worth saying out loud? 🌿",
+      "pillar": "communication",
+      "format": "question",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18120320930117976",
+      "reply_id": null
     }
   ],
   "ghosts": [
