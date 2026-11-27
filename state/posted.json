@@ -1,5 +1,5 @@
 {
-  "counter": 28,
+  "counter": 29,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -280,6 +280,16 @@
       "community": "gay",
       "thread_id": "18120320930117976",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-27T15:31:51+00:00",
+      "text": "A tiny system for slips at home: a name, a pronoun, an old habit 🌿\n\n1. Agree how you'd like to be corrected. A word, a look, a quiet \"it's Sam.\" Your call.\n2. If you slip, fix it in a few words and move on. \"Sorry, they. Go on.\"\n3. Later, only if wanted: \"Did that land okay?\"\n\nLong apologies make the moment about the slip, not about the person. 🧡",
+      "pillar": "trans_home",
+      "format": "system",
+      "product": null,
+      "community": null,
+      "thread_id": "17920678728535548",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -297,6 +307,11 @@
       "date": "2026-11-26T15:31:10+00:00",
       "text": "Thermostat confession 💚 What temperature do you secretly want your home set to, and does your person know? Answer in one line, no judgment. 🏡",
       "thread_id": "18084520562410230"
+    },
+    {
+      "date": "2026-11-27T15:31:30+00:00",
+      "text": "Weekly reset 🌿 What's your ritual for getting the home back to calm? Playlist, tea, a quick tidy sprint? One line is plenty. 🏡",
+      "thread_id": "18114560759163756"
     }
   ],
   "started": "2026-11-24"
