@@ -1,5 +1,5 @@
 {
-  "counter": 24,
+  "counter": 25,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -240,6 +240,16 @@
       "community": "gay",
       "thread_id": "18226234915340728",
       "reply_id": "18095242646662564"
+    },
+    {
+      "date": "2026-11-27T12:01:25+00:00",
+      "text": "Myth: you can only host your people once the home is big enough, tidy enough, and the table matches.\n\nTruth: chosen family rarely notices the table. They notice being asked.\n\nTry a standing night, once a month. One easy pot of something. Everyone brings one thing. Guests dry the dishes. Once it's a habit, nobody needs a perfect reason to come over. 💚🏡",
+      "pillar": "lgbtq_home",
+      "format": "myth",
+      "product": null,
+      "community": null,
+      "thread_id": "18111504818247059",
+      "reply_id": null
     }
   ],
   "ghosts": [
