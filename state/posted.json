@@ -1,5 +1,5 @@
 {
-  "counter": 29,
+  "counter": 30,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -290,6 +290,16 @@
       "community": null,
       "thread_id": "17920678728535548",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-27T16:31:15+00:00",
+      "text": "Common mistake: asking \"can I buy this?\" about everything, or never mentioning anything at all.\n\nBoth leave someone uneasy. One partner feels watched, the other feels surprised.\n\nThe fix: agree on a \"no need to ask\" number. Under it, spend freely, no explanation. Over it, a quick heads-up first. Revisit the number when your income or rent changes. 💚",
+      "pillar": "money",
+      "format": "mistake",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "17904846363673115",
+      "reply_id": "18356254609271073"
     }
   ],
   "ghosts": [
