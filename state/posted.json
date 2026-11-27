@@ -1,5 +1,5 @@
 {
-  "counter": 32,
+  "counter": 33,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -320,6 +320,16 @@
       "community": "gay",
       "thread_id": "17998060290106172",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-27T19:01:25+00:00",
+      "text": "Mini checklist for sharing a small home 💚\n\n1. Drop-ins: yes, no, or \"text first\"? Agree it once, for both sets of friends.\n2. One \"mine\" spot each: a shelf, a chair, a drawer. The other doesn't tidy or borrow from it.\n3. Duplicates: two sofas, two lamps? Each of you keeps three things you truly love. Decide the rest together.\n4. A kind guest end time: \"We're winding down at ten.\"",
+      "pillar": "space",
+      "format": "checklist",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18134576233762546",
+      "reply_id": "18473917906139186"
     }
   ],
   "ghosts": [
