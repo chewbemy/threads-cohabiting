@@ -1,5 +1,5 @@
 {
-  "counter": 38,
+  "counter": 39,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -380,6 +380,16 @@
       "community": "marriage",
       "thread_id": "18197935702395418",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-28T12:01:33+00:00",
+      "text": "Myth: mail is just mail. Nobody notices where it lands.\n\nTruth: an envelope with an old name, face up on the counter, can sting. Visitors see it too.\n\nTry this: one closed spot for post, like a drawer or a lidded box. Whoever brings it in sorts it face down, one pile each. Nobody opens or comments on the other's. Paperwork questions? Check local resources. 🔑",
+      "pillar": "trans_home",
+      "format": "myth",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18104837378387130",
+      "reply_id": "17899000974427660"
     }
   ],
   "ghosts": [
