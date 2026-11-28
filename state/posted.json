@@ -1,5 +1,5 @@
 {
-  "counter": 39,
+  "counter": 40,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -390,6 +390,16 @@
       "community": null,
       "thread_id": "18104837378387130",
       "reply_id": "17899000974427660"
+    },
+    {
+      "date": "2026-11-28T13:01:28+00:00",
+      "text": "Mini checklist for your home rituals 🌿\n\n1. Pick one tiny daily moment you both like. Coffee in bed, a walk after dinner, music while you cook.\n2. Pick one weekly anchor. Sunday breakfast, Friday takeaway, a slow Saturday.\n3. Decide how you'll mark a small win. A toast, a note, a silly dance in the hallway.\n\nKeep each ritual so small it survives a bad week. 🧡",
+      "pillar": "rituals",
+      "format": "checklist",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18035267744854278",
+      "reply_id": null
     }
   ],
   "ghosts": [
