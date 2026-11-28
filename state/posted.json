@@ -1,5 +1,5 @@
 {
-  "counter": 51,
+  "counter": 52,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -510,6 +510,16 @@
       "community": null,
       "thread_id": "17981321601145795",
       "reply_id": "18129532769311723"
+    },
+    {
+      "date": "2026-11-28T21:31:15+00:00",
+      "text": "Say this instead.\n\nInstead of: \"Why didn't you say something when your uncle said that?\"\n\nTry: \"Before we visit, can we plan for awkward moments? A signal for 'I need a minute', and who steps in if a comment lands badly.\"\n\nThe first line blames after the fact. The second makes you a team beforehand. If a visit feels unsafe, shortening it or skipping it is always allowed. 🧡🏡",
+      "pillar": "lgbtq_home",
+      "format": "script",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18136575373684026",
+      "reply_id": null
     }
   ],
   "ghosts": [
