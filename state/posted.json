@@ -1,5 +1,5 @@
 {
-  "counter": 54,
+  "counter": 55,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -540,6 +540,16 @@
       "community": "marriage",
       "thread_id": "18035263070913838",
       "reply_id": "17955231354300126"
+    },
+    {
+      "date": "2026-11-28T23:31:08+00:00",
+      "text": "Tuesday, 7 pm. The electricity bill lands in one inbox. One of you pays it, mentions it two weeks later, and the other says, \"Wait, how much?\"\n\nNobody hid anything. It just lived in one head.\n\nSmall fix: a shared note listing every bill, its due date and who pays it. Once a month, five minutes, tea in hand, you both read it. Money feels calmer when both of you can see it. 🏡💚",
+      "pillar": "money",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "17969080368226651",
+      "reply_id": null
     }
   ],
   "ghosts": [
