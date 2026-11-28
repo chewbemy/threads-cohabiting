@@ -1,5 +1,5 @@
 {
-  "counter": 45,
+  "counter": 46,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -450,6 +450,16 @@
       "community": null,
       "thread_id": "18031842239922995",
       "reply_id": "17980619967129754"
+    },
+    {
+      "date": "2026-11-28T17:01:31+00:00",
+      "text": "Myth: splitting rent 50/50 is the only fair way to share a home.\n\nTruth: equal can feel tight for one of you and easy for the other. Fair is a split you both can live with.\n\nTry this: add your take-home pay together and see what share each of you brings in. Split rent and bills in those shares for three months, then review. Switching back is allowed. 🏡🌿",
+      "pillar": "money",
+      "format": "myth",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18138083254803395",
+      "reply_id": null
     }
   ],
   "ghosts": [
