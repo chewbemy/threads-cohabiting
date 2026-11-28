@@ -1,5 +1,5 @@
 {
-  "counter": 49,
+  "counter": 50,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -489,6 +489,16 @@
       "product": null,
       "community": null,
       "thread_id": "17926504692443431",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-28T20:01:23+00:00",
+      "text": "New household system? Give it 90 days before you judge it.\n\nA tiny way to try it 🔑\n\n1. Say \"let's trial this\" out loud. A chore split, a budget, a laundry day. Trials are allowed to be wobbly.\n2. At day 30, take five minutes: one thing to keep, one to tweak.\n3. At day 90, decide together: keep, change or drop.\n\nMost systems feel clumsy until they become habit. 🌿",
+      "pillar": "first_months",
+      "format": "system",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17920407036538491",
       "reply_id": null
     }
   ],
