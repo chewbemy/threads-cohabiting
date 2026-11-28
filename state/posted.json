@@ -1,5 +1,5 @@
 {
-  "counter": 42,
+  "counter": 43,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -420,6 +420,16 @@
       "community": "marriage",
       "thread_id": "18185213650440833",
       "reply_id": "17929291977202639"
+    },
+    {
+      "date": "2026-11-28T15:01:36+00:00",
+      "text": "Two laptops, one small home, and a lot of tiptoeing. 🏡\n\nTry the headphone rule:\n\n1. Headphones on means \"deep focus, talk only if it's urgent.\" Off means \"chat away.\"\n2. Meet at two set break times, say 11 and 3, for tea and real talk.\n3. Close the laptops at an agreed hour, then take a ten-minute walk to leave the office together. 🌿",
+      "pillar": "space",
+      "format": "system",
+      "product": null,
+      "community": null,
+      "thread_id": "17920952022526272",
+      "reply_id": null
     }
   ],
   "ghosts": [
