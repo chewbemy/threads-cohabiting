@@ -1,5 +1,5 @@
 {
-  "counter": 40,
+  "counter": 41,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -399,6 +399,16 @@
       "product": null,
       "community": "gay",
       "thread_id": "18035267744854278",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-28T13:31:14+00:00",
+      "text": "Month two. A box marked \"misc\" is still in the hallway. You both walk around it like a shy houseguest.\n\nSmall fix: one box, twenty minutes, one song. Three piles: has a home now, needs a home, goodbye.\n\nIf it's been sealed for two months, that tells you something about what you need. Unopened boxes aren't a failure. They're just the last chapter of moving in. 🌿",
+      "pillar": "first_months",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "18041138303854016",
       "reply_id": null
     }
   ],
