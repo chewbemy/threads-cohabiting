@@ -1,5 +1,5 @@
 {
-  "counter": 46,
+  "counter": 47,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -459,6 +459,16 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18138083254803395",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-28T18:01:20+00:00",
+      "text": "Mini checklist for food at home 🏡\n\n1. Who shops, and who writes the list? They can be different people. Keep one shared note on both phones.\n2. Different diets: agree on a few meals you both love, so nobody cooks twice.\n3. One \"I'll cook, you pick\" night a week. The cook chooses nothing, the other chooses everything.\n4. A grocery ceiling for the week, and a small treat allowance inside it. 🌿",
+      "pillar": "food",
+      "format": "checklist",
+      "product": null,
+      "community": null,
+      "thread_id": "18092181233315189",
       "reply_id": null
     }
   ],
