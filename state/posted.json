@@ -1,5 +1,5 @@
 {
-  "counter": 43,
+  "counter": 44,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -430,6 +430,16 @@
       "community": null,
       "thread_id": "17920952022526272",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-28T15:31:29+00:00",
+      "text": "Common mistake: assuming you two are out to the same people, in the same way.\n\nOne of you posts a cosy photo of the flat. The other's boss, aunt or old neighbour sees it first.\n\nThe fix: a quick \"who knows what\" talk. Ask before you post, tag or invite someone over. Update it as things change. Being out is a pace, not a rule, and home is where you each set yours. 💚",
+      "pillar": "lgbtq_home",
+      "format": "mistake",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17998708536052637",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -452,6 +462,11 @@
       "date": "2026-11-27T15:31:30+00:00",
       "text": "Weekly reset 🌿 What's your ritual for getting the home back to calm? Playlist, tea, a quick tidy sprint? One line is plenty. 🏡",
       "thread_id": "18114560759163756"
+    },
+    {
+      "date": "2026-11-28T15:31:11+00:00",
+      "text": "Dishwasher court is now in session. What's the one 'wrong' way someone you live with loads it, and have you made peace with it? 💚",
+      "thread_id": "18136731205740413"
     }
   ],
   "started": "2026-11-24"
