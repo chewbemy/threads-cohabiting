@@ -1,5 +1,5 @@
 {
-  "counter": 50,
+  "counter": 51,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -500,6 +500,16 @@
       "community": "marriage",
       "thread_id": "17920407036538491",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-28T20:31:14+00:00",
+      "text": "Common mistake: splitting chores by doing, but not by noticing.\n\nOne of you \"has the bathroom\" but still gets a nudge when the loo roll runs out. Someone is still carrying the thought.\n\nThe fix: give each job one owner, start to finish. The owner notices, plans, restocks and does it. The other stays out unless asked. 🧡",
+      "pillar": "chores",
+      "format": "mistake",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17981321601145795",
+      "reply_id": "18129532769311723"
     }
   ],
   "ghosts": [
