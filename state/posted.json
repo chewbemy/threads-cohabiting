@@ -1,5 +1,5 @@
 {
-  "counter": 55,
+  "counter": 56,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -549,6 +549,16 @@
       "product": null,
       "community": null,
       "thread_id": "17969080368226651",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T12:01:24+00:00",
+      "text": "The first two minutes after one of you gets home set the tone for the whole evening. Not the dinner, not the plans. Just those two minutes. 🔑\n\nA hug, a real \"hi\" before anyone looks at a phone, a cup of tea handed over. Tiny, but it says \"I'm glad it's you.\"\n\nWhat's the small thing you two do when one of you walks through the door? 🧡",
+      "pillar": "rituals",
+      "format": "question",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18123316375981209",
       "reply_id": null
     }
   ],
