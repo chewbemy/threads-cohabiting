@@ -1,5 +1,5 @@
 {
-  "counter": 58,
+  "counter": 59,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -579,6 +579,16 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18139216603677834",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T14:01:23+00:00",
+      "text": "Say this instead, for the evening after a big appointment.\n\nInstead of: \"So? What did they say? Tell me everything.\"\n\nTry: \"I'm glad you're home. Share as much or as little as you like, tonight or later. Want a hug, a snack, or a quiet sofa?\"\n\nThe first line, however loving, can feel like a quiz. The second lets the person who went set the pace. 🏡🧡",
+      "pillar": "trans_home",
+      "format": "script",
+      "product": null,
+      "community": null,
+      "thread_id": "18120883345810626",
       "reply_id": null
     }
   ],
