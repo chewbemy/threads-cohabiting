@@ -1,5 +1,5 @@
 {
-  "counter": 66,
+  "counter": 67,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -660,6 +660,16 @@
       "community": "marriage",
       "thread_id": "18211306792369610",
       "reply_id": "18643487698044096"
+    },
+    {
+      "date": "2026-11-29T19:01:19+00:00",
+      "text": "Myth: if you two eat different ways, you need two separate dinners every night.\n\nTruth: you usually just need one shared base. Cook the rice, the pasta or the roasted veg together, then let each plate get its own topping. Beans or cheese. Tofu or chicken. Hot sauce for one, none for the other.\n\nOne pot, two plates, nobody cooks twice. 🌿🧡",
+      "pillar": "food",
+      "format": "myth",
+      "product": null,
+      "community": null,
+      "thread_id": "18646319503008063",
+      "reply_id": null
     }
   ],
   "ghosts": [
