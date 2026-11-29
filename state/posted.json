@@ -1,5 +1,5 @@
 {
-  "counter": 57,
+  "counter": 58,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -570,6 +570,16 @@
       "community": null,
       "thread_id": "18407677468206843",
       "reply_id": "18105031529394088"
+    },
+    {
+      "date": "2026-11-29T13:31:14+00:00",
+      "text": "Common mistake: leaving mornings to chance in the first months.\n\nOne of you wakes up chatty. The other needs silence and a hot drink. Each thinks the other is being rude.\n\nThe fix: say out loud what you need from the first 30 minutes. Bathroom order, talk or no talk, who makes the coffee. Try it for two weeks, then tweak. Mornings stop being a guessing game. 💚",
+      "pillar": "first_months",
+      "format": "mistake",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18139216603677834",
+      "reply_id": null
     }
   ],
   "ghosts": [
