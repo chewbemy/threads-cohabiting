@@ -1,5 +1,5 @@
 {
-  "counter": 73,
+  "counter": 74,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -729,6 +729,16 @@
       "product": null,
       "community": null,
       "thread_id": "17919255981549670",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T23:01:33+00:00",
+      "text": "Myth: if you love each other, all your money belongs in one account.\n\nTruth: how much you merge says nothing about how much you care. Plenty of couples run three pots: one shared account for rent, bills and groceries, and one personal account each.\n\nTry this: agree what the shared pot covers, decide what each of you adds on payday, and keep the rest yours, no questions asked. 🔑🏡",
+      "pillar": "money",
+      "format": "myth",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18111588215245889",
       "reply_id": null
     }
   ],
