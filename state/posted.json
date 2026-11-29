@@ -1,5 +1,5 @@
 {
-  "counter": 70,
+  "counter": 71,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -699,6 +699,16 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18151694773491857",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T21:01:30+00:00",
+      "text": "The two-day rule for small annoyances 🌿\n\n1. Something bugs you? Give it two days. Plenty of things fade on their own.\n2. Still there on day three? Say it while it's small: \"Tiny thing, not a crisis. Can I mention the wet towels?\"\n3. Your partner offers one thing they can try. You say thanks. Done.\n\nSmall things said early stay small. Said in month six, they show up with interest. 🧡",
+      "pillar": "communication",
+      "format": "system",
+      "product": null,
+      "community": null,
+      "thread_id": "18121656911277911",
       "reply_id": null
     }
   ],
