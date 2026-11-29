@@ -1,5 +1,5 @@
 {
-  "counter": 63,
+  "counter": 64,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -630,6 +630,16 @@
       "community": null,
       "thread_id": "18155670250549979",
       "reply_id": "18088034123361834"
+    },
+    {
+      "date": "2026-11-29T17:01:34+00:00",
+      "text": "A tiny system for celebrating small wins: the win jar 🏡\n\n1. Put a jar and some paper where you both pass. A kitchen shelf works.\n2. When either of you does something small but hard, write one line and drop it in. \"Made the awkward phone call.\"\n3. Once a month, tip it out and read them aloud over a snack.\n\nMost of what you two get through is invisible to everyone else. The jar remembers it. 💚",
+      "pillar": "rituals",
+      "format": "system",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18149884585598983",
+      "reply_id": null
     }
   ],
   "ghosts": [
