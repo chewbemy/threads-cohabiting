@@ -1,5 +1,5 @@
 {
-  "counter": 69,
+  "counter": 70,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -690,6 +690,16 @@
       "community": null,
       "thread_id": "18160194997455664",
       "reply_id": "18021036032987512"
+    },
+    {
+      "date": "2026-11-29T20:31:13+00:00",
+      "text": "A chore chart doesn't have to be a schedule. Try a menu: write every job on a sticky note, put them on the fridge, and each of you picks the ones you mind least. 🏡\n\nJobs nobody picks get a talk, not a silent standoff. Trade, lower the bar, or pay someone.\n\nWhich job would you happily do forever if it meant never touching another one? 🌿",
+      "pillar": "chores",
+      "format": "question",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18151694773491857",
+      "reply_id": null
     }
   ],
   "ghosts": [
