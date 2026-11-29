@@ -1,5 +1,5 @@
 {
-  "counter": 72,
+  "counter": 73,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -720,6 +720,16 @@
       "community": "gay",
       "thread_id": "18111327986311789",
       "reply_id": "18155720854546721"
+    },
+    {
+      "date": "2026-11-29T22:31:03+00:00",
+      "text": "Say this instead, for when you need a night to yourself.\n\nInstead of: \"I just need you to leave me alone.\"\n\nTry: \"I'm running low on people-energy. Can I have the living room for an hour? Then I'm all yours, and I'd love to hear about your day.\"\n\nThe first line sounds like a rejection. The second says it's about your battery, and it comes with a return time. 🌿🔑",
+      "pillar": "space",
+      "format": "script",
+      "product": null,
+      "community": null,
+      "thread_id": "17919255981549670",
+      "reply_id": null
     }
   ],
   "ghosts": [
