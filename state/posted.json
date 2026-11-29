@@ -1,5 +1,5 @@
 {
-  "counter": 64,
+  "counter": 65,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -639,6 +639,16 @@
       "product": null,
       "community": "gay",
       "thread_id": "18149884585598983",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T17:31:18+00:00",
+      "text": "Common mistake: saving \"whatever is left\" for your shared goal.\n\nMost months nothing is left. The goal stays a nice idea, and nobody feels good about it.\n\nThe fix: give the goal a name, like \"first trip\" or \"sofa fund\". Move a small fixed amount into its own pot on payday, before the spending starts. Start so small it's almost silly. Raise it when it feels easy. 🔑🌿",
+      "pillar": "money",
+      "format": "mistake",
+      "product": null,
+      "community": null,
+      "thread_id": "18025764041934487",
       "reply_id": null
     }
   ],
