@@ -1,5 +1,5 @@
 {
-  "counter": 67,
+  "counter": 68,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -669,6 +669,16 @@
       "product": null,
       "community": null,
       "thread_id": "18646319503008063",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T19:31:12+00:00",
+      "text": "Holidays with birth family and chosen family? Four things to agree on early 🧡\n\n1. Who we see and for how long. Settle it before invitations pile up.\n2. Where we sleep, and a no-guilt exit: 'we're heading home tonight.'\n3. What each relative knows, and what we'd rather not explain at the table.\n4. One quiet hour a day that's just ours.\n\nChosen family is a real plan, not a leftover slot. 🏡",
+      "pillar": "lgbtq_home",
+      "format": "checklist",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18213114892369726",
       "reply_id": null
     }
   ],
