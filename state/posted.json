@@ -1,5 +1,5 @@
 {
-  "counter": 59,
+  "counter": 60,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -590,6 +590,16 @@
       "community": null,
       "thread_id": "18120883345810626",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-29T14:31:13+00:00",
+      "text": "Myth: being out to the neighbours takes a big announcement, or total silence.\n\nTruth: it can be small and at your own pace. A wave on the stairs. \"This is my partner, Sam.\" Two mugs on the balcony.\n\nAgree together who you'll introduce each other to, and how. If a neighbour or landlord ever makes home feel unsafe, local LGBTQ+ support services can help. 🏡🧡",
+      "pillar": "lgbtq_home",
+      "format": "myth",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18041501111846346",
+      "reply_id": "17887323861524279"
     }
   ],
   "ghosts": [
