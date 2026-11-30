@@ -1,5 +1,5 @@
 {
-  "counter": 80,
+  "counter": 81,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -800,6 +800,16 @@
       "community": "gay",
       "thread_id": "18115494377336173",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T14:31:17+00:00",
+      "text": "Myth: a no-phones dinner only counts if it's every night, for the whole meal.\n\nTruth: rules that strict tend to last a week. A smaller one sticks.\n\nTry the first ten minutes. Phones go in another room, and you each share one thing from your day. After that, check what you need to check.\n\nA ritual you actually keep beats a perfect one you drop. 🌿🧡",
+      "pillar": "rituals",
+      "format": "myth",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18023333573736908",
+      "reply_id": "17926499778451908"
     }
   ],
   "ghosts": [
