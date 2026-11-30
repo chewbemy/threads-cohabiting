@@ -1,5 +1,5 @@
 {
-  "counter": 93,
+  "counter": 94,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -930,6 +930,16 @@
       "community": null,
       "thread_id": "17947058082398761",
       "reply_id": "17960808480260696"
+    },
+    {
+      "date": "2026-11-30T21:01:35+00:00",
+      "text": "Say this instead, for a new routine that wobbles in week two 🔑\n\nInstead of: \"This chore plan isn't working. Scrap it.\"\n\nTry: \"It's clunky because it's new. Let's keep it a month, then change the one thing that bugs us most.\"\n\nMost shared systems need weeks to settle. Scrap one too early and you never learn which part was the actual problem. 🌿",
+      "pillar": "first_months",
+      "format": "script",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18130863643887428",
+      "reply_id": null
     }
   ],
   "ghosts": [
