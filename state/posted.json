@@ -1,5 +1,5 @@
 {
-  "counter": 85,
+  "counter": 86,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -849,6 +849,16 @@
       "product": null,
       "community": null,
       "thread_id": "18617934070064276",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-30T17:01:30+00:00",
+      "text": "Common mistake: counting jobs instead of weighing them.\n\n\"I did three things, you did two\" ignores that scrubbing the oven is not the same as taking out a bag.\n\nThe fix: list every chore with a rough time and a dread score from 1 to 5. Split them so you each get a similar total of both. Redo the list when life gets busier or calmer. 🧡🌿",
+      "pillar": "chores",
+      "format": "mistake",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17872796784658839",
       "reply_id": null
     }
   ],
