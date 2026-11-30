@@ -1,5 +1,5 @@
 {
-  "counter": 86,
+  "counter": 87,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -860,6 +860,16 @@
       "community": "marriage",
       "thread_id": "17872796784658839",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T17:31:16+00:00",
+      "text": "Say this instead, for when the grocery bill surprises you.\n\nInstead of: \"How did we spend that much on food?\"\n\nTry: \"The shop came out higher than we planned. Can we look at the receipt together over tea and spot what crept in? Then pick a number for next week.\"\n\nThe first line sounds like an audit. The second makes it a puzzle you solve as a team. 🧡🌿",
+      "pillar": "food",
+      "format": "script",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18028926653930739",
+      "reply_id": "18183911935437018"
     }
   ],
   "ghosts": [
