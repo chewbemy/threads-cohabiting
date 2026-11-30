@@ -1,5 +1,5 @@
 {
-  "counter": 91,
+  "counter": 92,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -909,6 +909,16 @@
       "product": null,
       "community": null,
       "thread_id": "18138483985675696",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-30T20:01:25+00:00",
+      "text": "Tiny system: the \"who do we call\" card 🔑\n\n1. Write both your names, both phone numbers, and two or three people each of you trusts. Chosen family counts.\n2. Keep one copy on the fridge and one in each phone.\n3. Once a year, check it's still true.\n\nForms often ask for \"next of kin,\" and rules differ by place. A local LGBTQ+ service can explain what's formally recognised. 🧡",
+      "pillar": "lgbtq_home",
+      "format": "system",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17969344896247339",
       "reply_id": null
     }
   ],
