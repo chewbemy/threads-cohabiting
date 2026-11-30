@@ -1,5 +1,5 @@
 {
-  "counter": 83,
+  "counter": 84,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -830,6 +830,16 @@
       "community": null,
       "thread_id": "18196659418395111",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T16:01:47+00:00",
+      "text": "Plenty of couples inherit a script for who cooks, who fixes things, who calls the relatives. Build a home without one and every job is an open question. That's freedom, and also a lot of deciding. 🔑\n\nTry noticing which jobs you drifted into and which you actually chose. Drifting isn't wrong. It just deserves a second look.\n\nWhich job in your home did you pick on purpose? 🧡",
+      "pillar": "lgbtq_home",
+      "format": "question",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "17915351373560771",
+      "reply_id": "18112972409104812"
     }
   ],
   "ghosts": [
@@ -862,6 +872,11 @@
       "date": "2026-11-29T16:01:27+00:00",
       "text": "Junk drawer check 🔑 What's the most random thing living in yours right now? Spare keys, one battery, a mystery cable? One line is plenty. 🌿",
       "thread_id": "18131959774886371"
+    },
+    {
+      "date": "2026-11-30T16:01:27+00:00",
+      "text": "Which spot on the couch is officially yours? 🧡 Has anyone ever dared to sit in it? One line is plenty.",
+      "thread_id": "18140131366646262"
     }
   ],
   "started": "2026-11-24"
