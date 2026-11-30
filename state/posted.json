@@ -1,5 +1,5 @@
 {
-  "counter": 77,
+  "counter": 78,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -770,6 +770,16 @@
       "community": null,
       "thread_id": "17991350826108381",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T13:01:34+00:00",
+      "text": "Tiny system for chores without a tally: the shared timer 🔑\n\n1. Pick one weekly slot, say 30 minutes, and do chores at the same time. Same music, same clock.\n2. Grab jobs as they come. Don't track who did what. You both worked, so that's the count.\n3. When the timer rings, stop. Anything unfinished goes first on next week's round. 💚",
+      "pillar": "chores",
+      "format": "system",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18119143640468146",
+      "reply_id": "18471175234189853"
     }
   ],
   "ghosts": [
