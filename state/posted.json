@@ -1,5 +1,5 @@
 {
-  "counter": 92,
+  "counter": 93,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -920,6 +920,16 @@
       "community": "gay",
       "thread_id": "17969344896247339",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T20:31:19+00:00",
+      "text": "Common mistake: working from home together and treating \"same room\" as \"free to chat.\"\n\nOne of you is mid-call. The other has just found a funny video. Both end up a little hurt.\n\nThe fix: pick a signal. Headphones on means \"not now, I'll find you at the break.\" Then meet at a set time for lunch or a walk. Closeness feels nicer when interruptions have a schedule. 🌿🔑",
+      "pillar": "space",
+      "format": "mistake",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17947058082398761",
+      "reply_id": "17960808480260696"
     }
   ],
   "ghosts": [
