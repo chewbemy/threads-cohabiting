@@ -1,5 +1,5 @@
 {
-  "counter": 88,
+  "counter": 89,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -879,6 +879,16 @@
       "product": null,
       "community": "gay",
       "thread_id": "17887193691628913",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-30T18:31:27+00:00",
+      "text": "Mini checklist for a home that feels safe for both of you 🔑\n\n1. Names on mail. Agree which name goes on the door, post and bills, and who may open what. Rules vary, so check local resources.\n2. Appointment days. Ask: \"Company, a lift, or space afterwards?\"\n3. Guests. Pick a calm line for someone who keeps getting a name wrong. Your home, your rules.\n4. One slow evening a week. No tasks. 🧡",
+      "pillar": "trans_home",
+      "format": "checklist",
+      "product": null,
+      "community": null,
+      "thread_id": "18243705655321034",
       "reply_id": null
     }
   ],
