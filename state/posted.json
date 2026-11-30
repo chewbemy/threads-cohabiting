@@ -1,5 +1,5 @@
 {
-  "counter": 98,
+  "counter": 99,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -980,6 +980,16 @@
       "community": "marriage",
       "thread_id": "18611689660067830",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T23:31:15+00:00",
+      "text": "Tiny system: a shared calendar with privacy built in 🔑\n\n1. Each of you picks how much detail shows. \"Appointment\" is enough. Details only if you choose.\n2. Add a soft block the evening after anything big. No plans, no chores.\n3. Note who's coming along, if anyone. Company is a choice.\n\nA calendar should help you plan, not explain you to whoever glances at the screen. 🧡",
+      "pillar": "trans_home",
+      "format": "system",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18237852583323927",
+      "reply_id": "17915494965568345"
     }
   ],
   "ghosts": [
