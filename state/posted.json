@@ -1,5 +1,5 @@
 {
-  "counter": 119,
+  "counter": 120,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1190,6 +1190,16 @@
       "community": null,
       "thread_id": "17987685762131854",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T22:01:27+00:00",
+      "text": "Tiny system for when a talk heats up 🌿\n\n1. Pick a pause word in a calm moment. Something silly works, like \"pineapple.\"\n2. Whoever says it also names a return time. \"Back at 8:30.\" Not \"later,\" and never \"forget it.\"\n3. When you're back, each say what you heard before you reply.\n\nA pause isn't walking away. It's how you stay in the talk. 🧡",
+      "pillar": "communication",
+      "format": "system",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18127821101286373",
+      "reply_id": "18499859695111242"
     }
   ],
   "ghosts": [
