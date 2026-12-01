@@ -1,5 +1,5 @@
 {
-  "counter": 121,
+  "counter": 122,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1209,6 +1209,16 @@
       "product": null,
       "community": null,
       "thread_id": "17938250994145907",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T23:01:27+00:00",
+      "text": "Say this instead, for when the sink is full and you're running low 🌿\n\nInstead of: \"I've done the dishes three nights in a row.\"\n\nTry: \"I'm wiped this week. Can you take the kitchen tonight? I'll take it back Thursday.\"\n\nThe first line starts a tally and invites one back. The second asks for what you need and gives it an end date. 🏡",
+      "pillar": "chores",
+      "format": "script",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17981287149168205",
       "reply_id": null
     }
   ],
