@@ -1,5 +1,5 @@
 {
-  "counter": 108,
+  "counter": 109,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1080,6 +1080,16 @@
       "community": "gay",
       "thread_id": "18429076030157465",
       "reply_id": "18418906246095794"
+    },
+    {
+      "date": "2026-12-01T16:31:18+00:00",
+      "text": "Myth: an affirming home just happens once you live together.\n\nTruth: it's built in small, boring ways. Agree which name goes on the door, the post and the shared calendar, and who may open what. Rules differ by place, so check local resources. 🏡\n\nThen decide how you'll handle a visitor who gets a name wrong. A calm line, ready in advance, means neither of you improvises while tense. 🧡",
+      "pillar": "trans_home",
+      "format": "myth",
+      "product": null,
+      "community": null,
+      "thread_id": "17892461250478647",
+      "reply_id": null
     }
   ],
   "ghosts": [
