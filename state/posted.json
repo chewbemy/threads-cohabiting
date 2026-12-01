@@ -1,5 +1,5 @@
 {
-  "counter": 105,
+  "counter": 106,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1050,6 +1050,16 @@
       "community": null,
       "thread_id": "18134314915856576",
       "reply_id": "18113753848921773"
+    },
+    {
+      "date": "2026-12-01T15:01:25+00:00",
+      "text": "Tiny system for coffee in bed, even on busy mornings 🌿\n\n1. Take turns. One of you makes both cups on odd days, the other on even days. No keeping score.\n2. Ten minutes, phones left in another room. Talk, or just sit.\n3. Short on time? Shrink it to five. A smaller ritual still counts.\n\nIt costs almost nothing, and it says: we start the day together. 🧡",
+      "pillar": "rituals",
+      "format": "system",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17925594108449841",
+      "reply_id": null
     }
   ],
   "ghosts": [
