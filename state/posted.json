@@ -1,5 +1,5 @@
 {
-  "counter": 100,
+  "counter": 101,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -999,6 +999,16 @@
       "product": null,
       "community": "gay",
       "thread_id": "18043807454839219",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T12:31:09+00:00",
+      "text": "Say this instead, for when one of you wants to buy something big.\n\nInstead of: \"Why do you get to decide that?\"\n\nTry: \"That's more than our usual 'tell me first' amount. Can we look at it together tonight and see where it fits this month?\"\n\nThe first line is about power. The second is about the plan, and it lets you both think before answering. 🧡🔑",
+      "pillar": "money",
+      "format": "script",
+      "product": null,
+      "community": null,
+      "thread_id": "18110098505626465",
       "reply_id": null
     }
   ],
