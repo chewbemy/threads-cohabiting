@@ -1,5 +1,5 @@
 {
-  "counter": 115,
+  "counter": 116,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1149,6 +1149,16 @@
       "product": null,
       "community": null,
       "thread_id": "18112376795262216",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T20:01:31+00:00",
+      "text": "Myth: when you move in, you owe your landlord and neighbours a proper coming-out talk.\n\nTruth: you choose how much to share, and when. \"My partner and I just moved in\" is friendly and complete. Say it out loud once together, so it comes easily on the stairs. 🔑\n\nIf you're unsure about safety or tenant rights, a local LGBTQ+ service can advise. 🧡",
+      "pillar": "lgbtq_home",
+      "format": "myth",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17938410750143300",
       "reply_id": null
     }
   ],
