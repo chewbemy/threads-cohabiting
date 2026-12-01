@@ -1,5 +1,5 @@
 {
-  "counter": 102,
+  "counter": 103,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1020,6 +1020,16 @@
       "community": "marriage",
       "thread_id": "18005293380042580",
       "reply_id": "18113981879189721"
+    },
+    {
+      "date": "2026-12-01T13:31:12+00:00",
+      "text": "Mini checklist for sharing a small space 🌿\n\n1. One spot that's each person's own. A chair, a desk corner, a shelf. Nobody tidies it or sits there uninvited.\n2. A door-closed signal. It means \"I'm recharging, not upset.\"\n3. Furniture and stuff. Keep, store or let go, one box at a time, no pressure.\n4. A weekly hour apart. Out of the house, or just in different rooms. 🔑",
+      "pillar": "space",
+      "format": "checklist",
+      "product": null,
+      "community": null,
+      "thread_id": "18508003984100223",
+      "reply_id": null
     }
   ],
   "ghosts": [
