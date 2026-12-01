@@ -1,5 +1,5 @@
 {
-  "counter": 106,
+  "counter": 107,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1059,6 +1059,16 @@
       "product": null,
       "community": "marriage",
       "thread_id": "17925594108449841",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T15:31:16+00:00",
+      "text": "Common mistake: planning seven dinners for seven nights. 🌿\n\nBy Wednesday one of you is tired, a meeting runs late, and the plan starts to feel like failed homework.\n\nThe fix: plan five. Keep one night for leftovers and one for \"easy, no rules.\" Shop for five, and the week can bend without breaking. 🧡",
+      "pillar": "food",
+      "format": "mistake",
+      "product": null,
+      "community": null,
+      "thread_id": "17884832967630897",
       "reply_id": null
     }
   ],
