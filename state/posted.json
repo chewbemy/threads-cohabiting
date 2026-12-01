@@ -1,5 +1,5 @@
 {
-  "counter": 122,
+  "counter": 123,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1220,6 +1220,16 @@
       "community": "marriage",
       "thread_id": "17981287149168205",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T23:31:10+00:00",
+      "text": "Myth: if you love each other, you shouldn't need time apart. 🏡\n\nTruth: needing space is upkeep, not distance. The trick is to say it with an end time.\n\n\"I'm going to read in the other room until eight. Then let's cook together.\"\n\nNow your partner knows it isn't about them, and knows when you're back. 🌿",
+      "pillar": "space",
+      "format": "myth",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17967836295231796",
+      "reply_id": "18002757809825060"
     }
   ],
   "ghosts": [
