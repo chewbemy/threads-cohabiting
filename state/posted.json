@@ -1,5 +1,5 @@
 {
-  "counter": 113,
+  "counter": 114,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1130,6 +1130,16 @@
       "community": null,
       "thread_id": "17979332106173385",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T19:01:29+00:00",
+      "text": "Common mistake: quietly redoing a job your partner already finished.\n\nThe dishwasher gets reloaded, the towels get refolded. Nobody says a word, but the message lands: not good enough.\n\nThe fix: name the one or two things that truly matter (\"pans go on the bottom rack\") and let the rest be theirs. Done their way still counts as done. 🏡🌿",
+      "pillar": "chores",
+      "format": "mistake",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "17943184659402584",
+      "reply_id": "17868585516693947"
     }
   ],
   "ghosts": [
