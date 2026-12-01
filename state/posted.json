@@ -1,5 +1,5 @@
 {
-  "counter": 101,
+  "counter": 102,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1010,6 +1010,16 @@
       "community": null,
       "thread_id": "18110098505626465",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T13:01:28+00:00",
+      "text": "Myth: once the boxes are unpacked, you've moved in.\n\nTruth: boxes take a weekend. Routines take about three months. Until then, a lot of friction is just two systems learning each other. 🏡\n\nTry three dates in your phone. Day 30: note what works. Day 60: change one thing. Day 90: keep, swap or drop each system. Judge it after a full trial, not a rough Tuesday. 🌿",
+      "pillar": "first_months",
+      "format": "myth",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18005293380042580",
+      "reply_id": "18113981879189721"
     }
   ],
   "ghosts": [
