@@ -1,5 +1,5 @@
 {
-  "counter": 99,
+  "counter": 100,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -990,6 +990,16 @@
       "community": null,
       "thread_id": "18237852583323927",
       "reply_id": "17915494965568345"
+    },
+    {
+      "date": "2026-12-01T12:01:29+00:00",
+      "text": "Common mistake: one of you quietly hides the signs of \"us\" before a visitor arrives. Photos in a drawer, one toothbrush in a cupboard. 🏡\n\nSometimes that's a fair, safe choice. Just make it together, not in a last-minute panic. Agree what stays out and what can move, and put it all back after they leave. Home should feel like yours again by bedtime. 🧡",
+      "pillar": "lgbtq_home",
+      "format": "mistake",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18043807454839219",
+      "reply_id": null
     }
   ],
   "ghosts": [
