@@ -1,5 +1,5 @@
 {
-  "counter": 112,
+  "counter": 113,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1119,6 +1119,16 @@
       "product": null,
       "community": "gay",
       "thread_id": "18064688324798017",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T18:31:15+00:00",
+      "text": "Tiny system for different wake-up times 🏡\n\nOne of you is up at six. The other wants every last minute of sleep.\n\n1. The night before, leave the early riser's clothes, charger and shoes outside the bedroom.\n2. Get ready in another room, with low light and the door nearly shut.\n3. When the sleeper gets up, start with a proper hello before any news or tasks. 💚",
+      "pillar": "space",
+      "format": "system",
+      "product": null,
+      "community": null,
+      "thread_id": "17979332106173385",
       "reply_id": null
     }
   ],
