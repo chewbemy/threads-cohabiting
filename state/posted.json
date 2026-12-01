@@ -1,5 +1,5 @@
 {
-  "counter": 109,
+  "counter": 110,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1089,6 +1089,16 @@
       "product": null,
       "community": null,
       "thread_id": "17892461250478647",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T17:01:28+00:00",
+      "text": "Mini checklist for the first month of shared bills 🏡\n\n1. Write every regular cost in one list: rent, power, internet. Add due dates and who pays.\n2. A 20-minute money chat each month. Same slot, tea included.\n3. One shared goal, like a trip or a better mattress, with a rough date.\n4. What happens to leftovers in the shared pot. Decide it before there are any. 💚",
+      "pillar": "money",
+      "format": "checklist",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18153080950486403",
       "reply_id": null
     }
   ],
