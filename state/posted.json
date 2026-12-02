@@ -1,5 +1,5 @@
 {
-  "counter": 124,
+  "counter": 125,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1239,6 +1239,19 @@
       "product": null,
       "community": "gay",
       "thread_id": "18125655244953692",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T12:33:18+00:00",
+      "text": "Blanket hog or thermostat fighter? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Blanket hog or thermostat fighter?",
+      "product": null,
+      "community": null,
+      "thread_id": "18102639551100250",
       "reply_id": null
     }
   ],
