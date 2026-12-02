@@ -1,5 +1,5 @@
 {
-  "counter": 125,
+  "counter": 126,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1253,6 +1253,19 @@
       "community": null,
       "thread_id": "18102639551100250",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T13:02:21+00:00",
+      "text": "Do you fold towels in thirds or halves? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Do you fold towels in thirds or halves?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18117728411166566",
+      "reply_id": "18134433713497923"
     }
   ],
   "ghosts": [
