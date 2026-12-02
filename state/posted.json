@@ -1,5 +1,5 @@
 {
-  "counter": 126,
+  "counter": 127,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1266,6 +1266,19 @@
       "community": "marriage",
       "thread_id": "18117728411166566",
       "reply_id": "18134433713497923"
+    },
+    {
+      "date": "2026-12-02T13:31:56+00:00",
+      "text": "Socks left on the floor: yes or absolutely not? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Socks left on the floor: yes or absolutely not?",
+      "product": null,
+      "community": null,
+      "thread_id": "17923317681496064",
+      "reply_id": null
     }
   ],
   "ghosts": [
