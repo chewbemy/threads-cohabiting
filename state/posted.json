@@ -1,5 +1,5 @@
 {
-  "counter": 133,
+  "counter": 134,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1356,6 +1356,19 @@
       "product": null,
       "community": null,
       "thread_id": "18113887556263735",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T17:02:26+00:00",
+      "text": "Do you sleep with the window open or shut? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Do you sleep with the window open or shut?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18131141029847466",
       "reply_id": null
     }
   ],
