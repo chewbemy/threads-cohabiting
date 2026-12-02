@@ -1,5 +1,5 @@
 {
-  "counter": 138,
+  "counter": 139,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1422,6 +1422,19 @@
       "community": "marriage",
       "thread_id": "18353292661268018",
       "reply_id": "18017704919988317"
+    },
+    {
+      "date": "2026-12-02T19:32:09+00:00",
+      "text": "Bin bag: change it now, or wait until it splits? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Bin bag: change it now, or wait until it splits?",
+      "product": null,
+      "community": null,
+      "thread_id": "18364405510218220",
+      "reply_id": null
     }
   ],
   "ghosts": [
