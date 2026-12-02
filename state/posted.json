@@ -1,5 +1,5 @@
 {
-  "counter": 134,
+  "counter": 135,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1370,6 +1370,19 @@
       "community": "marriage",
       "thread_id": "18131141029847466",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T17:32:09+00:00",
+      "text": "Who wins the bathroom mirror at 7 am? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Who wins the bathroom mirror at 7 am?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18011588361007102",
+      "reply_id": "18098112212163028"
     }
   ],
   "ghosts": [
