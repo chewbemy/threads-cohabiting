@@ -1,5 +1,5 @@
 {
-  "counter": 141,
+  "counter": 142,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1461,6 +1461,19 @@
       "community": null,
       "thread_id": "18401352484162133",
       "reply_id": "18357920434282306"
+    },
+    {
+      "date": "2026-12-02T21:02:21+00:00",
+      "text": "Who leaves the hall light on all night? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Who leaves the hall light on all night?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17889336597691145",
+      "reply_id": null
     }
   ],
   "ghosts": [
