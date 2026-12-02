@@ -1,5 +1,5 @@
 {
-  "counter": 130,
+  "counter": 131,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1317,6 +1317,19 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18081010502724638",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T15:32:05+00:00",
+      "text": "Toothpaste tube: squeezed from the end or the middle? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Toothpaste tube: squeezed from the end or the middle?",
+      "product": null,
+      "community": null,
+      "thread_id": "17886263058652190",
       "reply_id": null
     }
   ],
