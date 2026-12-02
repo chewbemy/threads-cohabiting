@@ -1,5 +1,5 @@
 {
-  "counter": 123,
+  "counter": 124,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1230,6 +1230,16 @@
       "community": null,
       "thread_id": "17967836295231796",
       "reply_id": "18002757809825060"
+    },
+    {
+      "date": "2026-12-02T12:01:25+00:00",
+      "text": "Mini checklist for little rituals worth agreeing on early 🌿\n\n1. One daily touchpoint. Coffee, a walk, a goodnight chat. Pick something that takes ten minutes or less.\n2. One screen-free meal a week. Phones in another room, music on.\n3. A tiny-win habit. When something small goes right, say it out loud.\n4. A swap rule. If a ritual starts to feel like a chore, change it without guilt. 🧡",
+      "pillar": "rituals",
+      "format": "checklist",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18125655244953692",
+      "reply_id": null
     }
   ],
   "ghosts": [
