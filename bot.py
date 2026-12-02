@@ -24,7 +24,9 @@ import datetime as dt
 import difflib
 import json
 import os
+import random
 import re
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -41,6 +43,10 @@ DRY_RUN = os.environ.get("DRY_RUN") == "1"
 FORCE = os.environ.get("FORCE") == "1"
 PUBLISH_WAIT = int(os.environ.get("PUBLISH_WAIT", "5"))  # text needs no media processing
 MAX_LEN = 450  # Threads allows 500; we keep a margin
+CARD_RE = re.compile(r"^[A-Z0-9][A-Z0-9 ?!'&.-]{1,15}$")
+CARD_FALLBACK = ["WHO WINS?", "PICK ONE", "GOAT?", "YOUR CALL", "ROUND ONE"]
+CARD_SUB = {"debate": "FIGHT DEBATE", "style_wars": "STYLE WARS", "movies": "FIGHT FILMS",
+            "legends": "LEGENDS ONLY"}
 
 
 def log(msg):
@@ -99,9 +105,17 @@ def plan_post(state, allow_links=True):
     communities = [c for c in CONFIG.get("communities", []) if c.get("active", True)]
     every = CONFIG.get("community_every", 0)
 
+    # "focus": the post types that perform best get a fixed share of the posts
+    focus = CONFIG.get("focus") or {}
+    focus_ids = set(focus.get("pillars", []))
+    use_focus = bool(focus_ids) and random.random() < focus.get("share", 0)
+
     community = None
     if communities and every and counter % every == 0:
-        community = pick_rotating(communities, [p for p in recent if p.get("community")], "community")
+        pool = communities
+        if use_focus:
+            pool = [c for c in communities if focus_ids & set(c["pillars"])] or communities
+        community = pick_rotating(pool, [p for p in recent if p.get("community")], "community")
 
     product = None
     link_every = CONFIG.get("link_every", 0)
@@ -114,11 +128,16 @@ def plan_post(state, allow_links=True):
     allowed = {p["id"] for p in CONFIG["pillars"]}
     if community:
         allowed &= set(community["pillars"])
-    if product and allowed & set(product["pillars"]):
+    if product and not use_focus and allowed & set(product["pillars"]):
         allowed &= set(product["pillars"])
     pillars = [p for p in CONFIG["pillars"] if p["id"] in allowed] or CONFIG["pillars"]
+    if focus_ids:
+        chosen = [p for p in pillars if (p["id"] in focus_ids) == use_focus]
+        pillars = chosen or pillars
     pillar = pick_rotating(pillars, recent, "pillar")
-    fmt = pick_rotating(CONFIG["formats"], recent, "format")
+    formats = [f for f in CONFIG["formats"]
+               if ((pillar["id"] in f["pillars"]) if f.get("pillars") else (pillar["id"] not in focus_ids))]
+    fmt = pick_rotating(formats or CONFIG["formats"], recent, "format")
     return counter, pillar, fmt, product, community
 
 
@@ -207,9 +226,14 @@ def build_prompt(pillar, fmt, product, recent_texts):
             "that connect the post to the product. Do not include any URL, price or discount "
             "code in the reply; they are added automatically."
         )
-        user.append('Return: {"post": "...", "reply": "..."}')
+        user.append('Return: {"post": "...", "reply": "...", "card": "..."}')
     else:
-        user.append('Return: {"post": "..."}')
+        user.append('Return: {"post": "...", "card": "..."}')
+    user.append(
+        "\"card\" is the title printed on the picture that goes with the post: 1 to 3 English words, "
+        "UPPERCASE, at most 14 characters, matching the post (e.g. WHO WINS?, GOAT?, PICK ONE, "
+        "BEST FIGHT FILM?, STRIKER OR GRAPPLER?). No names of real people."
+    )
     if recent_texts:
         joined = "\n---\n".join(recent_texts)
         user.append(
@@ -294,12 +318,21 @@ def generate(pillar, fmt, product, state):
         post = (out.get("post") or "").strip()
         reply = (out.get("reply") or "").strip() if product else ""
         problem = check_text(post, recent_texts, CONFIG["max_post_chars"], min_emoji=CONFIG["emoji"]["min"])
+        max_words = CONFIG.get("max_words")
+        if not problem and max_words and len(re.findall(r"[A-Za-z0-9']+", post)) > max_words:
+            problem = f"more than {max_words} words"
         if not problem and product:
             problem = check_text(reply, [], 200, max_emoji=1)
             if problem:
                 problem = f"reply {problem}"
         if not problem:
-            return post, reply
+            if (CONFIG.get("visual") or {}).get("card_from_post"):
+                card = " ".join("".join(ch for ch in post if ord(ch) < 0x2190).split())
+                return post, reply, card
+            card = (out.get("card") or "").strip().upper()
+            if not CARD_RE.match(card):
+                card = random.choice(CARD_FALLBACK)
+            return post, reply, card
         log(f"attempt {attempt}: {problem}")
     raise RuntimeError(f"could not get a valid post after 3 attempts: {problem}")
 
@@ -409,6 +442,100 @@ def publish(text, reply_to=None, topic_tag=None, extra=None):
     raise last
 
 
+# ---------------------------------------------------------------- pictures (made by code)
+def git(*args):
+    out = subprocess.run(["git", "-c", "user.name=threads-bot",
+                          "-c", "user.email=threads-bot@users.noreply.github.com", *args],
+                         cwd=ROOT, capture_output=True, text=True)
+    if out.returncode != 0:
+        raise RuntimeError(f"git {' '.join(args)} failed: {out.stderr.strip()[:400]}")
+    return out.stdout.strip()
+
+
+def push_media(path, keep_days):
+    """Commit the picture (and drop old ones) so that it has a public URL."""
+    cutoff = time.time() - keep_days * 86400
+    for old in path.parent.iterdir():
+        if old != path and old.suffix in (".mp4", ".jpg") and old.stat().st_mtime < cutoff:
+            old.unlink()
+    git("add", "-A", str(path.parent.relative_to(ROOT)))
+    git("commit", "-m", f"media: {path.name}")
+    for attempt in range(3):
+        try:
+            git("pull", "--rebase")
+            git("push")
+            break
+        except RuntimeError as exc:
+            if attempt == 2:
+                raise
+            log(f"push retry: {exc}")
+            time.sleep(5)
+    return git("rev-parse", "HEAD")
+
+
+def media_url(rel_path, sha):
+    repo = os.environ.get("GITHUB_REPOSITORY", CONFIG.get("repo", "chewbemy/threads-8workouts"))
+    if (CONFIG.get("visual") or {}).get("host", "raw") == "raw":
+        return f"https://raw.githubusercontent.com/{repo}/{sha}/{rel_path}"
+    return f"https://cdn.jsdelivr.net/gh/{repo}@{sha}/{rel_path}"
+
+
+def wait_for_url(url, seconds=90):
+    for _ in range(seconds // 5):
+        try:
+            if requests.head(url, timeout=15, allow_redirects=True).status_code == 200:
+                return
+        except requests.RequestException:
+            pass
+        time.sleep(5)
+    raise RuntimeError(f"media not reachable at {url} (is the repository public?)")
+
+
+def publish_media(kind, url, text, topic_tag=None, wait_max=300):
+    params = {"media_type": kind, "text": text}
+    params["video_url" if kind == "VIDEO" else "image_url"] = url
+    if topic_tag:
+        params["topic_tag"] = topic_tag
+    container = threads_post(f"{THREADS_USER}/threads", params)
+    token = os.environ["THREADS_ACCESS_TOKEN"]
+    waited = 0
+    while waited < wait_max:
+        time.sleep(5 if kind == "IMAGE" else 10)
+        waited += 5 if kind == "IMAGE" else 10
+        st = requests.get(f"{THREADS_HOST}/{container}",
+                          params={"fields": "status,error_message", "access_token": token}, timeout=30).json()
+        if st.get("status") == "FINISHED":
+            return threads_post(f"{THREADS_USER}/threads_publish", {"creation_id": container})
+        if st.get("status") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Threads could not process the media: {st}")
+    raise RuntimeError("Threads did not finish processing the media in time")
+
+
+def make_picture(state, counter, card, pillar, now):
+    """2 posts out of 3: still image; 1 out of 3: animated engraving. Returns (kind, path, figure)."""
+    from visuals import render
+    vis = CONFIG["visual"]
+    used = [p.get("figure") for p in state["posts"] if p.get("figure")]
+    figs = render.figures()
+    last = {f: i for i, f in enumerate(used)}
+    fig = min(figs, key=lambda f: (last.get(f, -1), random.random()))
+    animated = counter % vis.get("animated_every", 3) == 0
+    subject = {"figure": fig, "title": card, "subtitle": CARD_SUB.get(pillar["id"], "8WORKOUTS")}
+    media_dir = ROOT / vis.get("media_dir", "media")
+    media_dir.mkdir(exist_ok=True)
+    stem = f"{now.strftime('%Y%m%d-%H%M%S')}-{fig}"
+    seed = random.randrange(10 ** 9)
+    t0 = time.time()
+    if animated:
+        path = media_dir / f"{stem}.mp4"
+        render.render(subject, seed, str(path))
+    else:
+        path = media_dir / f"{stem}.jpg"
+        render.still(subject, seed, str(path))
+    log(f"Rendered {path.name} in {time.time() - t0:.0f}s ({path.stat().st_size // 1024} KB)")
+    return ("VIDEO" if animated else "IMAGE"), path, fig
+
+
 # ---------------------------------------------------------------- main
 def main():
     state = load_state()
@@ -431,23 +558,44 @@ def main():
         f" | theme: {pillar['id']} | format: {fmt['id']} | product: {product['id'] if product else '-'}"
     )
 
-    post, reply_intro = generate(pillar, fmt, product, state)
+    post, reply_intro, card = generate(pillar, fmt, product, state)
     reply = build_reply(reply_intro, product) if product else ""
     log("\n--- POST ---\n" + post)
     if reply:
         log("\n--- FIRST REPLY ---\n" + reply)
 
+    tag = community["topic_tag"] if community else None
+    kind, figure, thread_id = "TEXT", None, None
+    if (CONFIG.get("visual") or {}).get("enabled"):
+        try:
+            kind, path, figure = make_picture(state, counter, card, pillar, now)
+            log(f"Picture: {kind} | figure {figure} | title {card}")
+            if DRY_RUN:
+                log("\nDRY_RUN=1: picture rendered, nothing published, state not saved.")
+                return 0
+            sha = push_media(path, CONFIG["visual"].get("keep_days", 3))
+            url = media_url(str(path.relative_to(ROOT)), sha)
+            wait_for_url(url)
+            thread_id = publish_media(kind, url, post, topic_tag=tag)
+        except Exception as exc:  # nothing went out: fall back to a text post
+            log(f"Picture post not possible this time ({exc}); posting text instead.")
+            kind, figure, thread_id = "TEXT", None, None
+
     if DRY_RUN:
         log("\nDRY_RUN=1: nothing published, state not saved.")
         return 0
 
-    thread_id = publish(post, topic_tag=community["topic_tag"] if community else None)
-    log(f"\nPublished post {thread_id}")
+    if not thread_id:
+        thread_id = publish(post, topic_tag=tag)
+    log(f"\nPublished {kind.lower()} post {thread_id}")
     entry = {
         "date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "text": post,
         "pillar": pillar["id"],
         "format": fmt["id"],
+        "media": kind,
+        "figure": figure,
+        "card": card,
         "product": product["id"] if product else None,
         "community": community["id"] if community else None,
         "thread_id": thread_id,
