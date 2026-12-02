@@ -1,5 +1,5 @@
 {
-  "counter": 135,
+  "counter": 136,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1383,6 +1383,19 @@
       "community": null,
       "thread_id": "18011588361007102",
       "reply_id": "18098112212163028"
+    },
+    {
+      "date": "2026-12-02T18:02:21+00:00",
+      "text": "Do you say goodnight before or after brushing teeth? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Do you say goodnight before or after brushing teeth?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18118670489601776",
+      "reply_id": null
     }
   ],
   "ghosts": [
