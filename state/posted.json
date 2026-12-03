@@ -1,5 +1,5 @@
 {
-  "counter": 165,
+  "counter": 166,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1773,6 +1773,19 @@
       "community": null,
       "thread_id": "17906266671372000",
       "reply_id": "17872825452662320"
+    },
+    {
+      "date": "2026-12-03T21:31:59+00:00",
+      "text": "Thermostat: one degree up, or jumpers on? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Thermostat: one degree up, or jumpers on?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17917176168476831",
+      "reply_id": null
     }
   ],
   "ghosts": [
