@@ -1,5 +1,5 @@
 {
-  "counter": 168,
+  "counter": 169,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1812,6 +1812,19 @@
       "community": "gay",
       "thread_id": "18092467775288488",
       "reply_id": "18081851906412320"
+    },
+    {
+      "date": "2026-12-03T23:02:12+00:00",
+      "text": "Kettle: filled to the brim, or just one cup? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Kettle: filled to the brim, or just one cup?",
+      "product": null,
+      "community": null,
+      "thread_id": "18156560086529865",
+      "reply_id": null
     }
   ],
   "ghosts": [
