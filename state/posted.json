@@ -1,5 +1,5 @@
 {
-  "counter": 154,
+  "counter": 155,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1630,6 +1630,19 @@
       "community": "marriage",
       "thread_id": "18103550078427929",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-03T16:02:02+00:00",
+      "text": "Who gets up first, and who hits snooze the most? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Who gets up first, and who hits snooze the most?",
+      "product": null,
+      "community": null,
+      "thread_id": "18100358750657251",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -1677,6 +1690,11 @@
       "date": "2026-12-02T16:01:26+00:00",
       "text": "Ghost question 🧡 Which weird house noise do you blame on the building, even though you both know it's the fridge? Confess in one line 🌿",
       "thread_id": "18383437672240495"
+    },
+    {
+      "date": "2026-12-03T16:01:21+00:00",
+      "text": "🧡 Which houseplant is still alive only because someone you live with quietly waters it when you forget? One line is plenty.",
+      "thread_id": "18019281761983034"
     }
   ],
   "started": "2026-11-24"
