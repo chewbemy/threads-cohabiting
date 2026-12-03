@@ -1,5 +1,5 @@
 {
-  "counter": 156,
+  "counter": 157,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1656,6 +1656,19 @@
       "community": "gay",
       "thread_id": "18126859465937397",
       "reply_id": "18130036540686730"
+    },
+    {
+      "date": "2026-12-03T17:02:30+00:00",
+      "text": "Morning chat or silent coffee before anyone talks? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Morning chat or silent coffee before anyone talks?",
+      "product": null,
+      "community": null,
+      "thread_id": "18100647974128614",
+      "reply_id": null
     }
   ],
   "ghosts": [
