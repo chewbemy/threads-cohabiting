@@ -1,5 +1,5 @@
 {
-  "counter": 162,
+  "counter": 163,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1734,6 +1734,19 @@
       "community": "marriage",
       "thread_id": "18135686140758944",
       "reply_id": "18206032567379324"
+    },
+    {
+      "date": "2026-12-03T20:02:26+00:00",
+      "text": "Sofa corner: whose is it, really? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Sofa corner: whose is it, really?",
+      "product": null,
+      "community": null,
+      "thread_id": "18040894700890657",
+      "reply_id": null
     }
   ],
   "ghosts": [
