@@ -1,5 +1,5 @@
 {
-  "counter": 152,
+  "counter": 153,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1604,6 +1604,19 @@
       "community": "gay",
       "thread_id": "18001844361102145",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-03T14:32:21+00:00",
+      "text": "Coat on the chair, or straight onto the hook? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Coat on the chair, or straight onto the hook?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18120184706022577",
+      "reply_id": "18122476753964552"
     }
   ],
   "ghosts": [
