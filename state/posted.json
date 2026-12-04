@@ -1,5 +1,5 @@
 {
-  "counter": 176,
+  "counter": 177,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1916,6 +1916,19 @@
       "community": "gay",
       "thread_id": "17870203518677662",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T15:02:22+00:00",
+      "text": "Kitchen sponge: fresh weekly, or 'still fine' for weeks? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Kitchen sponge: fresh weekly, or 'still fine' for weeks?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18471424051136675",
+      "reply_id": "17879513202583849"
     }
   ],
   "ghosts": [
