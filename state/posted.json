@@ -1,5 +1,5 @@
 {
-  "counter": 189,
+  "counter": 190,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2085,6 +2085,19 @@
       "community": null,
       "thread_id": "18113396360193767",
       "reply_id": "18117708040857751"
+    },
+    {
+      "date": "2026-12-04T22:02:45+00:00",
+      "text": "Umbrella: by the door, or vanished forever? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Umbrella: by the door, or vanished forever?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18135287107881622",
+      "reply_id": null
     }
   ],
   "ghosts": [
