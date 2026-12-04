@@ -1,5 +1,5 @@
 {
-  "counter": 192,
+  "counter": 193,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2124,6 +2124,19 @@
       "community": "gay",
       "thread_id": "18582160132079860",
       "reply_id": "18125581226074841"
+    },
+    {
+      "date": "2026-12-04T23:32:07+00:00",
+      "text": "Do you name your kettle or washing machine? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Do you name your kettle or washing machine?",
+      "product": null,
+      "community": null,
+      "thread_id": "18123178822996913",
+      "reply_id": null
     }
   ],
   "ghosts": [
