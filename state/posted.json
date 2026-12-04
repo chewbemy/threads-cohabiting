@@ -1,5 +1,5 @@
 {
-  "counter": 177,
+  "counter": 178,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1929,6 +1929,19 @@
       "community": null,
       "thread_id": "18471424051136675",
       "reply_id": "17879513202583849"
+    },
+    {
+      "date": "2026-12-04T15:32:04+00:00",
+      "text": "Socks on the floor: rescue them or leave them? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Socks on the floor: rescue them or leave them?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17939587707421181",
+      "reply_id": null
     }
   ],
   "ghosts": [
