@@ -1,5 +1,5 @@
 {
-  "counter": 188,
+  "counter": 189,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2072,6 +2072,19 @@
       "community": "gay",
       "thread_id": "18075844595785746",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T21:32:15+00:00",
+      "text": "Bathroom light: left on, or off as you leave? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Bathroom light: left on, or off as you leave?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18113396360193767",
+      "reply_id": "18117708040857751"
     }
   ],
   "ghosts": [
