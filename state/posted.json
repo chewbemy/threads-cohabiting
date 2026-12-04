@@ -1,5 +1,5 @@
 {
-  "counter": 181,
+  "counter": 182,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1980,6 +1980,19 @@
       "product": null,
       "community": null,
       "thread_id": "17941730742128132",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T17:32:11+00:00",
+      "text": "Window open in winter: fresh air or a fight? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Window open in winter: fresh air or a fight?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18167621461494898",
       "reply_id": null
     }
   ],
