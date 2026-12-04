@@ -1,5 +1,5 @@
 {
-  "counter": 174,
+  "counter": 175,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -1890,6 +1890,19 @@
       "community": "marriage",
       "thread_id": "17912703402328072",
       "reply_id": "18124513429947833"
+    },
+    {
+      "date": "2026-12-04T14:02:23+00:00",
+      "text": "Houseplant: thriving, or quietly giving up? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Houseplant: thriving, or quietly giving up?",
+      "product": null,
+      "community": null,
+      "thread_id": "17984695239135416",
+      "reply_id": null
     }
   ],
   "ghosts": [
