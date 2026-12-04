@@ -1,5 +1,5 @@
 {
-  "counter": 187,
+  "counter": 188,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2058,6 +2058,19 @@
       "product": null,
       "community": null,
       "thread_id": "18182856310385253",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T20:32:05+00:00",
+      "text": "Mugs: own favourite each, or grab any? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Mugs: own favourite each, or grab any?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18075844595785746",
       "reply_id": null
     }
   ],
