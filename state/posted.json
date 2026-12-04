@@ -1,5 +1,5 @@
 {
-  "counter": 186,
+  "counter": 187,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2046,6 +2046,19 @@
       "community": "marriage",
       "thread_id": "18114068765364965",
       "reply_id": "18026808872712830"
+    },
+    {
+      "date": "2026-12-04T20:02:32+00:00",
+      "text": "Ice tray: refill it or leave it empty? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Ice tray: refill it or leave it empty?",
+      "product": null,
+      "community": null,
+      "thread_id": "18182856310385253",
+      "reply_id": null
     }
   ],
   "ghosts": [
