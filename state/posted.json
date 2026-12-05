@@ -1,5 +1,5 @@
 {
-  "counter": 206,
+  "counter": 207,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2306,6 +2306,19 @@
       "community": "marriage",
       "thread_id": "17960601594293892",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-05T18:32:11+00:00",
+      "text": "Thermostat: one person decides, or a quiet tug-of-war? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Thermostat: one person decides, or a quiet tug-of-war?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18136849879795993",
+      "reply_id": "17897873478435986"
     }
   ],
   "ghosts": [
