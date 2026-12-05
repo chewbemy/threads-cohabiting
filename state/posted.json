@@ -1,5 +1,5 @@
 {
-  "counter": 201,
+  "counter": 202,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2241,6 +2241,19 @@
       "community": null,
       "thread_id": "18141088093655498",
       "reply_id": "18124428187950968"
+    },
+    {
+      "date": "2026-12-05T16:02:07+00:00",
+      "text": "Pillows: two each, or one shared heap? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Pillows: two each, or one shared heap?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18379668565244745",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -2298,6 +2311,11 @@
       "date": "2026-12-04T16:01:24+00:00",
       "text": "Milk carton mystery 🧡 Who in your home always finishes the milk, then puts the empty carton back in the fridge? Confess in one line.",
       "thread_id": "17943418380400572"
+    },
+    {
+      "date": "2026-12-05T16:01:22+00:00",
+      "text": "Ghost question 💚 Who picks the music when you cook, and has anyone ever snuck a song in when you weren't looking? One line is plenty. 🔑",
+      "thread_id": "18204849067382541"
     }
   ],
   "started": "2026-11-24"
