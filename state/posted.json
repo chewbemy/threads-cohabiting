@@ -1,5 +1,5 @@
 {
-  "counter": 195,
+  "counter": 196,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2163,6 +2163,19 @@
       "community": null,
       "thread_id": "17884615194543765",
       "reply_id": "18109369307367849"
+    },
+    {
+      "date": "2026-12-05T13:02:19+00:00",
+      "text": "Alarm snooze: one press, or five? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Alarm snooze: one press, or five?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18104795888409499",
+      "reply_id": null
     }
   ],
   "ghosts": [
