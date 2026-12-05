@@ -1,5 +1,5 @@
 {
-  "counter": 211,
+  "counter": 212,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2370,6 +2370,19 @@
       "product": null,
       "community": null,
       "thread_id": "18001630269049975",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T21:02:17+00:00",
+      "text": "🔑 Borrowed hoodie: still yours, or officially theirs now?",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Borrowed hoodie: still yours, or officially theirs now?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18035891588857747",
       "reply_id": null
     }
   ],
