@@ -1,5 +1,5 @@
 {
-  "counter": 207,
+  "counter": 208,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2319,6 +2319,19 @@
       "community": null,
       "thread_id": "18136849879795993",
       "reply_id": "17897873478435986"
+    },
+    {
+      "date": "2026-12-05T19:02:15+00:00",
+      "text": "Sofa: claimed seat, or whoever sits first? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Sofa: claimed seat, or whoever sits first?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17893818540624659",
+      "reply_id": null
     }
   ],
   "ghosts": [
