@@ -1,5 +1,5 @@
 {
-  "counter": 204,
+  "counter": 205,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2280,6 +2280,19 @@
       "community": "gay",
       "thread_id": "18149206306595088",
       "reply_id": "18113043530629781"
+    },
+    {
+      "date": "2026-12-05T17:32:10+00:00",
+      "text": "Who always wins the hot water race? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Who always wins the hot water race?",
+      "product": null,
+      "community": null,
+      "thread_id": "17898449832435310",
+      "reply_id": null
     }
   ],
   "ghosts": [
