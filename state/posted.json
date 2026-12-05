@@ -1,5 +1,5 @@
 {
-  "counter": 208,
+  "counter": 209,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2331,6 +2331,19 @@
       "product": null,
       "community": "gay",
       "thread_id": "17893818540624659",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T19:32:04+00:00",
+      "text": "Laundry: basket, chair, or floor mountain? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Laundry: basket, chair, or floor mountain?",
+      "product": null,
+      "community": null,
+      "thread_id": "18101316203689200",
       "reply_id": null
     }
   ],
