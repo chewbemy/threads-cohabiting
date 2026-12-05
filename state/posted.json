@@ -1,5 +1,5 @@
 {
-  "counter": 194,
+  "counter": 195,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2150,6 +2150,19 @@
       "community": "marriage",
       "thread_id": "18233355382334527",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-05T12:32:15+00:00",
+      "text": "Phone charger: one per room, or one shared? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Phone charger: one per room, or one shared?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17884615194543765",
+      "reply_id": "18109369307367849"
     }
   ],
   "ghosts": [
