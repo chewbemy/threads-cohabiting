@@ -1,5 +1,5 @@
 {
-  "counter": 210,
+  "counter": 211,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2358,6 +2358,19 @@
       "community": "marriage",
       "thread_id": "17957006559344083",
       "reply_id": "18079946072584874"
+    },
+    {
+      "date": "2026-12-05T20:32:02+00:00",
+      "text": "💚 Cold feet in bed: warm up, or pure shock?",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Cold feet in bed: warm up, or pure shock?",
+      "product": null,
+      "community": null,
+      "thread_id": "18001630269049975",
+      "reply_id": null
     }
   ],
   "ghosts": [
