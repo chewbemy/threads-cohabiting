@@ -1,5 +1,5 @@
 {
-  "counter": 216,
+  "counter": 217,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2436,6 +2436,19 @@
       "community": "gay",
       "thread_id": "18121246265017523",
       "reply_id": "18094748012708217"
+    },
+    {
+      "date": "2026-12-05T23:32:08+00:00",
+      "text": "🔑 Who ends up sleeping in the middle of the bed?",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Who ends up sleeping in the middle of the bed?",
+      "product": null,
+      "community": null,
+      "thread_id": "18660544558056713",
+      "reply_id": null
     }
   ],
   "ghosts": [
