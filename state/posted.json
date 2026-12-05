@@ -1,5 +1,5 @@
 {
-  "counter": 212,
+  "counter": 213,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2384,6 +2384,19 @@
       "community": "gay",
       "thread_id": "18035891588857747",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-05T21:32:04+00:00",
+      "text": "Toothpaste: squeezed from the end, or the middle? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Toothpaste: squeezed from the end, or the middle?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18121271741591057",
+      "reply_id": "18004759274813454"
     }
   ],
   "ghosts": [
