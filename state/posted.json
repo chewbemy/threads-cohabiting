@@ -1,5 +1,5 @@
 {
-  "counter": 233,
+  "counter": 234,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2657,6 +2657,19 @@
       "community": null,
       "thread_id": "17965928246996705",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T20:02:21+00:00",
+      "text": "Wi-Fi password: memorised, or on a sticky note? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Wi-Fi password: memorised, or on a sticky note?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "17964044238258148",
+      "reply_id": "17919501993478994"
     }
   ],
   "ghosts": [
