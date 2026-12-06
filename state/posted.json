@@ -1,5 +1,5 @@
 {
-  "counter": 234,
+  "counter": 235,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2670,6 +2670,19 @@
       "community": "marriage",
       "thread_id": "17964044238258148",
       "reply_id": "17919501993478994"
+    },
+    {
+      "date": "2026-12-06T20:32:18+00:00",
+      "text": "Who hides the good scissors from everyone? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Who hides the good scissors from everyone?",
+      "product": null,
+      "community": null,
+      "thread_id": "18113504573576308",
+      "reply_id": null
     }
   ],
   "ghosts": [
