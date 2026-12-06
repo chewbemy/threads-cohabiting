@@ -1,5 +1,5 @@
 {
-  "counter": 236,
+  "counter": 237,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2696,6 +2696,19 @@
       "community": "gay",
       "thread_id": "17902962024611298",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T21:32:08+00:00",
+      "text": "🌿 Bath mat: folded, flat, or flung over the tub?",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Bath mat: folded, flat, or flung over the tub?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18133587320474429",
+      "reply_id": "18138329905830626"
     }
   ],
   "ghosts": [
