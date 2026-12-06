@@ -1,5 +1,5 @@
 {
-  "counter": 225,
+  "counter": 226,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2553,6 +2553,19 @@
       "community": null,
       "thread_id": "17963069925269504",
       "reply_id": "18108185882531397"
+    },
+    {
+      "date": "2026-12-06T16:02:19+00:00",
+      "text": "Morning playlist: yours, theirs, or just birdsong? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Morning playlist: yours, theirs, or just birdsong?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18115921370129908",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -2615,6 +2628,11 @@
       "date": "2026-12-05T16:01:22+00:00",
       "text": "Ghost question 💚 Who picks the music when you cook, and has anyone ever snuck a song in when you weren't looking? One line is plenty. 🔑",
       "thread_id": "18204849067382541"
+    },
+    {
+      "date": "2026-12-06T16:01:23+00:00",
+      "text": "Ghost question 🌿 Which lonely sock has been waiting in the laundry basket for its partner for months? Confess in one line.",
+      "thread_id": "18202189840387742"
     }
   ],
   "started": "2026-11-24"
