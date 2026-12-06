@@ -1,5 +1,5 @@
 {
-  "counter": 218,
+  "counter": 219,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2462,6 +2462,19 @@
       "community": "marriage",
       "thread_id": "18106880210375715",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T12:32:09+00:00",
+      "text": "Who sings in the shower, and how badly? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Who sings in the shower, and how badly?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17921194377498583",
+      "reply_id": "18102506333421908"
     }
   ],
   "ghosts": [
