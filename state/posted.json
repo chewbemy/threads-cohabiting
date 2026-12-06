@@ -1,5 +1,5 @@
 {
-  "counter": 231,
+  "counter": 232,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2631,6 +2631,19 @@
       "community": null,
       "thread_id": "18009727089008394",
       "reply_id": "18152597092574583"
+    },
+    {
+      "date": "2026-12-06T19:02:17+00:00",
+      "text": "Lights left on in empty rooms: guilty or innocent? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Lights left on in empty rooms: guilty or innocent?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18018761774991640",
+      "reply_id": null
     }
   ],
   "ghosts": [
