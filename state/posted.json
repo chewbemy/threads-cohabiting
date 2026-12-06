@@ -1,5 +1,5 @@
 {
-  "counter": 237,
+  "counter": 238,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2709,6 +2709,19 @@
       "community": null,
       "thread_id": "18133587320474429",
       "reply_id": "18138329905830626"
+    },
+    {
+      "date": "2026-12-06T22:02:17+00:00",
+      "text": "Phone charger: always by the bed, or wandering the house? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Phone charger: always by the bed, or wandering the house?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17917715943477850",
+      "reply_id": null
     }
   ],
   "ghosts": [
