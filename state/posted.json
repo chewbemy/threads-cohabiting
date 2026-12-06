@@ -1,5 +1,5 @@
 {
-  "counter": 224,
+  "counter": 225,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2540,6 +2540,19 @@
       "community": "gay",
       "thread_id": "18106649861630718",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T15:31:59+00:00",
+      "text": "Dishes: rinse straight away, or pile up till Sunday? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Dishes: rinse straight away, or pile up till Sunday?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17963069925269504",
+      "reply_id": "18108185882531397"
     }
   ],
   "ghosts": [
