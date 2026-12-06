@@ -1,5 +1,5 @@
 {
-  "counter": 239,
+  "counter": 240,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2735,6 +2735,19 @@
       "community": null,
       "thread_id": "17879446806588225",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T23:02:22+00:00",
+      "text": "Mugs: favourite one each, or whatever is clean? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Mugs: favourite one each, or whatever is clean?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18140632615642121",
+      "reply_id": "18086752754418126"
     }
   ],
   "ghosts": [
