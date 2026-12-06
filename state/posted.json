@@ -1,5 +1,5 @@
 {
-  "counter": 220,
+  "counter": 221,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2487,6 +2487,19 @@
       "product": null,
       "community": "gay",
       "thread_id": "18120318122016199",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T13:32:13+00:00",
+      "text": "Bin lid: up, down, or no lid at all? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Bin lid: up, down, or no lid at all?",
+      "product": null,
+      "community": null,
+      "thread_id": "18129944959903348",
       "reply_id": null
     }
   ],
