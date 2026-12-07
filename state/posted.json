@@ -1,5 +1,5 @@
 {
-  "counter": 255,
+  "counter": 256,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2943,6 +2943,19 @@
       "community": null,
       "thread_id": "17961429726271437",
       "reply_id": "17900471061418429"
+    },
+    {
+      "date": "2026-12-07T19:35:11+00:00",
+      "text": "Bed made every morning, or only when guests arrive? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Bed made every morning, or only when guests arrive?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17951716551071106",
+      "reply_id": null
     }
   ],
   "ghosts": [
