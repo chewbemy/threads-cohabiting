@@ -1,5 +1,5 @@
 {
-  "counter": 260,
+  "counter": 261,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3008,6 +3008,19 @@
       "community": "gay",
       "thread_id": "18510798118096165",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-07T22:02:25+00:00",
+      "text": "Sofa seat: claimed for life, or first come, first served? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Sofa seat: claimed for life, or first come, first served?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17915651427571806",
+      "reply_id": "17971230063217179"
     }
   ],
   "ghosts": [
