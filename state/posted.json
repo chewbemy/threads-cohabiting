@@ -1,5 +1,5 @@
 {
-  "counter": 246,
+  "counter": 247,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2826,6 +2826,19 @@
       "community": "marriage",
       "thread_id": "18108189719531483",
       "reply_id": "18093700280263806"
+    },
+    {
+      "date": "2026-12-07T14:32:05+00:00",
+      "text": "Towels: hung up neatly, or a damp heap somewhere? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Towels: hung up neatly, or a damp heap somewhere?",
+      "product": null,
+      "community": null,
+      "thread_id": "18199663663399616",
+      "reply_id": null
     }
   ],
   "ghosts": [
