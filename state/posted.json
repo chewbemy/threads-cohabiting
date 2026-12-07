@@ -1,5 +1,5 @@
 {
-  "counter": 257,
+  "counter": 258,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2969,6 +2969,19 @@
       "community": null,
       "thread_id": "17882231199635522",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-07T20:31:55+00:00",
+      "text": "🧡 Coffee: one shared pot, or everyone brews their own?",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Coffee: one shared pot, or everyone brews their own?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18122741459586259",
+      "reply_id": "17999405559021339"
     }
   ],
   "ghosts": [
