@@ -1,5 +1,5 @@
 {
-  "counter": 242,
+  "counter": 243,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2774,6 +2774,19 @@
       "community": "marriage",
       "thread_id": "18105389483639945",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-07T12:32:19+00:00",
+      "text": "Sponge: rinsed and dried, or squelching forever? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Sponge: rinsed and dried, or squelching forever?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18164088034507041",
+      "reply_id": "18133658464831621"
     }
   ],
   "ghosts": [
