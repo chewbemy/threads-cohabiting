@@ -1,5 +1,5 @@
 {
-  "counter": 243,
+  "counter": 244,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2787,6 +2787,19 @@
       "community": null,
       "thread_id": "18164088034507041",
       "reply_id": "18133658464831621"
+    },
+    {
+      "date": "2026-12-07T13:02:20+00:00",
+      "text": "Snooze button: one press, or five more minutes forever? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Snooze button: one press, or five more minutes forever?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18075035909772715",
+      "reply_id": null
     }
   ],
   "ghosts": [
