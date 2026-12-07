@@ -1,5 +1,5 @@
 {
-  "counter": 258,
+  "counter": 259,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2982,6 +2982,19 @@
       "community": "marriage",
       "thread_id": "18122741459586259",
       "reply_id": "17999405559021339"
+    },
+    {
+      "date": "2026-12-07T21:02:05+00:00",
+      "text": "Tea bags: squeezed, binned, or left in the mug? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Tea bags: squeezed, binned, or left in the mug?",
+      "product": null,
+      "community": null,
+      "thread_id": "18160405522532229",
+      "reply_id": null
     }
   ],
   "ghosts": [
