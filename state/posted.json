@@ -1,5 +1,5 @@
 {
-  "counter": 247,
+  "counter": 248,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -2838,6 +2838,19 @@
       "product": null,
       "community": null,
       "thread_id": "18199663663399616",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T15:02:24+00:00",
+      "text": "Thermostat: one degree up, or grab a jumper? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Thermostat: one degree up, or grab a jumper?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18157245580547510",
       "reply_id": null
     }
   ],
