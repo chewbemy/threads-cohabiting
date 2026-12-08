@@ -1,5 +1,5 @@
 {
-  "counter": 278,
+  "counter": 279,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3242,6 +3242,19 @@
       "community": "marriage",
       "thread_id": "18120678026626594",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T19:02:20+00:00",
+      "text": "Cushions: plumped up on the sofa, or left flat? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Cushions: plumped up on the sofa, or left flat?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18136770019826587",
+      "reply_id": "18133431853868165"
     }
   ],
   "ghosts": [
