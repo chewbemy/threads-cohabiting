@@ -1,5 +1,5 @@
 {
-  "counter": 286,
+  "counter": 287,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3345,6 +3345,19 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18124044545589830",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T23:02:13+00:00",
+      "text": "🌿 Does your fridge wear magnets, notes, or nothing at all?",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Does your fridge wear magnets, notes, or nothing at all?",
+      "product": null,
+      "community": null,
+      "thread_id": "18152249278573567",
       "reply_id": null
     }
   ],
