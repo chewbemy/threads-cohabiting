@@ -1,5 +1,5 @@
 {
-  "counter": 279,
+  "counter": 280,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3255,6 +3255,19 @@
       "community": null,
       "thread_id": "18136770019826587",
       "reply_id": "18133431853868165"
+    },
+    {
+      "date": "2026-12-08T19:32:17+00:00",
+      "text": "Charger: always in the wrong room, or neatly plugged in? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Charger: always in the wrong room, or neatly plugged in?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18111468188458961",
+      "reply_id": null
     }
   ],
   "ghosts": [
