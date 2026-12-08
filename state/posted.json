@@ -1,5 +1,5 @@
 {
-  "counter": 273,
+  "counter": 274,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3177,6 +3177,19 @@
       "community": null,
       "thread_id": "18459951106192766",
       "reply_id": "18092319497321718"
+    },
+    {
+      "date": "2026-12-08T16:32:08+00:00",
+      "text": "Laundry: washed weekly, or when the socks run out? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Laundry: washed weekly, or when the socks run out?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18134725031484834",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -3249,6 +3262,11 @@
       "date": "2026-12-07T16:31:12+00:00",
       "text": "Quick one: who always remembers bin day, and who only finds out when the bin is already overflowing? One line, no judgment. 💚",
       "thread_id": "18136011283705398"
+    },
+    {
+      "date": "2026-12-08T16:31:13+00:00",
+      "text": "💚 Which light bulb has been out so long you've stopped noticing it? And who keeps promising to swap it? One line is plenty.",
+      "thread_id": "18346236166277967"
     }
   ],
   "started": "2026-11-24"
