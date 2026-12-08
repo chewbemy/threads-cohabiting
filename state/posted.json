@@ -1,5 +1,5 @@
 {
-  "counter": 267,
+  "counter": 268,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3099,6 +3099,19 @@
       "community": null,
       "thread_id": "18486311410118760",
       "reply_id": "18147272839609462"
+    },
+    {
+      "date": "2026-12-08T13:32:18+00:00",
+      "text": "Shoes by the door: lined up, or scattered everywhere? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Shoes by the door: lined up, or scattered everywhere?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18182598049445328",
+      "reply_id": null
     }
   ],
   "ghosts": [
