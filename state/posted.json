@@ -1,5 +1,5 @@
 {
-  "counter": 269,
+  "counter": 270,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3125,6 +3125,19 @@
       "community": null,
       "thread_id": "18219339928361652",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T14:32:22+00:00",
+      "text": "Pillows: two each, or one shared heap? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Pillows: two each, or one shared heap?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18037813442675042",
+      "reply_id": "18123080794986589"
     }
   ],
   "ghosts": [
