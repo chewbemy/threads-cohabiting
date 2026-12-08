@@ -1,5 +1,5 @@
 {
-  "counter": 274,
+  "counter": 275,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3189,6 +3189,19 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18134725031484834",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T17:02:14+00:00",
+      "text": "💚 First words of the morning: chatty, grunts or silence?",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "First words of the morning: chatty, grunts or silence?",
+      "product": null,
+      "community": null,
+      "thread_id": "17990952297107873",
       "reply_id": null
     }
   ],
