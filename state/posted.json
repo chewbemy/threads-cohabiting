@@ -1,5 +1,5 @@
 {
-  "counter": 282,
+  "counter": 283,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3294,6 +3294,19 @@
       "community": "marriage",
       "thread_id": "17962075809275180",
       "reply_id": "18102477308394463"
+    },
+    {
+      "date": "2026-12-08T21:02:31+00:00",
+      "text": "Which room gets the most unplanned naps? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Which room gets the most unplanned naps?",
+      "product": null,
+      "community": null,
+      "thread_id": "18120097481148923",
+      "reply_id": null
     }
   ],
   "ghosts": [
