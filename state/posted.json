@@ -1,5 +1,5 @@
 {
-  "counter": 276,
+  "counter": 277,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3216,6 +3216,19 @@
       "community": "gay",
       "thread_id": "18192757186420429",
       "reply_id": "17918710236489447"
+    },
+    {
+      "date": "2026-12-08T18:02:17+00:00",
+      "text": "Night light: on all night, or total darkness? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Night light: on all night, or total darkness?",
+      "product": null,
+      "community": null,
+      "thread_id": "18133723559510993",
+      "reply_id": null
     }
   ],
   "ghosts": [
