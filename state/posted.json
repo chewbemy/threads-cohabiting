@@ -1,5 +1,5 @@
 {
-  "counter": 284,
+  "counter": 285,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3320,6 +3320,19 @@
       "community": "gay",
       "thread_id": "18114691442242222",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T22:02:21+00:00",
+      "text": "Lights off: who does the final room check? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Lights off: who does the final room check?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18364492162217487",
+      "reply_id": "18000976620100510"
     }
   ],
   "ghosts": [
