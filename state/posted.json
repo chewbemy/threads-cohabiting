@@ -1,5 +1,5 @@
 {
-  "counter": 306,
+  "counter": 307,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3606,6 +3606,19 @@
       "community": "marriage",
       "thread_id": "18204359746384697",
       "reply_id": "18138930400680157"
+    },
+    {
+      "date": "2026-12-09T21:02:07+00:00",
+      "text": "Who names the sofa blanket, if anyone? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Who names the sofa blanket, if anyone?",
+      "product": null,
+      "community": null,
+      "thread_id": "17961074562290963",
+      "reply_id": null
     }
   ],
   "ghosts": [
