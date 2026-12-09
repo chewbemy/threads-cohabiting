@@ -1,5 +1,5 @@
 {
-  "counter": 303,
+  "counter": 304,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3567,6 +3567,19 @@
       "community": null,
       "thread_id": "17949159279126173",
       "reply_id": "18063679205556535"
+    },
+    {
+      "date": "2026-12-09T19:32:19+00:00",
+      "text": "Houseplants: named, watered, or somehow still alive? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Houseplants: named, watered, or somehow still alive?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18124120387962428",
+      "reply_id": null
     }
   ],
   "ghosts": [
