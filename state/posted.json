@@ -1,5 +1,5 @@
 {
-  "counter": 289,
+  "counter": 290,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3384,6 +3384,19 @@
       "product": null,
       "community": null,
       "thread_id": "17951967876072098",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T12:32:14+00:00",
+      "text": "Bath towels: hung up, or draped over the chair? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Bath towels: hung up, or draped over the chair?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17880910815636707",
       "reply_id": null
     }
   ],
