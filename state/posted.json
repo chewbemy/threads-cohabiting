@@ -1,5 +1,5 @@
 {
-  "counter": 296,
+  "counter": 297,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3476,6 +3476,19 @@
       "community": "gay",
       "thread_id": "18123999190949730",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-09T16:02:23+00:00",
+      "text": "Clothes on the chair: worn again, or basket-bound? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Clothes on the chair: worn again, or basket-bound?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18138540514755571",
+      "reply_id": "18086173415344953"
     }
   ],
   "ghosts": [
