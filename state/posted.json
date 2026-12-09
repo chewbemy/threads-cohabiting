@@ -1,5 +1,5 @@
 {
-  "counter": 297,
+  "counter": 298,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3489,6 +3489,19 @@
       "community": null,
       "thread_id": "18138540514755571",
       "reply_id": "18086173415344953"
+    },
+    {
+      "date": "2026-12-09T16:32:06+00:00",
+      "text": "Spare key: hook, plant pot, or lost forever? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Spare key: hook, plant pot, or lost forever?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17928833046443383",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -3566,6 +3579,11 @@
       "date": "2026-12-08T16:31:13+00:00",
       "text": "💚 Which light bulb has been out so long you've stopped noticing it? And who keeps promising to swap it? One line is plenty.",
       "thread_id": "18346236166277967"
+    },
+    {
+      "date": "2026-12-09T16:31:16+00:00",
+      "text": "Ghost question 🌿 When something goes bump in the night, who gets up to check, and who suddenly becomes very deeply asleep? One line is plenty.",
+      "thread_id": "18673257313041897"
     }
   ],
   "started": "2026-11-24"
