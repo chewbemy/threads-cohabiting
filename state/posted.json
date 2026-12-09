@@ -1,5 +1,5 @@
 {
-  "counter": 308,
+  "counter": 309,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3632,6 +3632,19 @@
       "community": "gay",
       "thread_id": "18347123398256630",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-09T22:02:20+00:00",
+      "text": "Shoes at the door: off instantly, or later? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Shoes at the door: off instantly, or later?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18107123057637348",
+      "reply_id": "17915880972570643"
     }
   ],
   "ghosts": [
