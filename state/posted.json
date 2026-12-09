@@ -1,5 +1,5 @@
 {
-  "counter": 292,
+  "counter": 293,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3423,6 +3423,19 @@
       "product": null,
       "community": "gay",
       "thread_id": "18135991708686114",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T14:02:22+00:00",
+      "text": "Butter: left out on the counter, or fridge-cold always? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Butter: left out on the counter, or fridge-cold always?",
+      "product": null,
+      "community": null,
+      "thread_id": "18107929505347074",
       "reply_id": null
     }
   ],
