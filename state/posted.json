@@ -1,5 +1,5 @@
 {
-  "counter": 300,
+  "counter": 301,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3528,6 +3528,19 @@
       "community": "gay",
       "thread_id": "18121109546336106",
       "reply_id": "18095909813220895"
+    },
+    {
+      "date": "2026-12-09T18:02:27+00:00",
+      "text": "🏡 Fitted sheet: folded perfectly, or stuffed in a drawer?",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Fitted sheet: folded perfectly, or stuffed in a drawer?",
+      "product": null,
+      "community": null,
+      "thread_id": "18114399016930963",
+      "reply_id": null
     }
   ],
   "ghosts": [
