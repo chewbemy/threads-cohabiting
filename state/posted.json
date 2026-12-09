@@ -1,5 +1,5 @@
 {
-  "counter": 294,
+  "counter": 295,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3450,6 +3450,19 @@
       "community": "marriage",
       "thread_id": "18363657667171846",
       "reply_id": "18149101099578778"
+    },
+    {
+      "date": "2026-12-09T15:02:26+00:00",
+      "text": "Which mug is officially off-limits to everyone? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Which mug is officially off-limits to everyone?",
+      "product": null,
+      "community": null,
+      "thread_id": "18114399536263199",
+      "reply_id": null
     }
   ],
   "ghosts": [
