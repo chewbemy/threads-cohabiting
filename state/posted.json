@@ -1,5 +1,5 @@
 {
-  "counter": 314,
+  "counter": 315,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3710,6 +3710,19 @@
       "community": "marriage",
       "thread_id": "18124833374586000",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T13:02:13+00:00",
+      "text": "Sponge: rinsed and reused, or retired after one wipe? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Sponge: rinsed and reused, or retired after one wipe?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18184845988431506",
+      "reply_id": "18657420499039458"
     }
   ],
   "ghosts": [
