@@ -1,5 +1,5 @@
 {
-  "counter": 312,
+  "counter": 313,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3684,6 +3684,19 @@
       "community": "gay",
       "thread_id": "18092845268278896",
       "reply_id": "18422336341085655"
+    },
+    {
+      "date": "2026-12-10T12:02:13+00:00",
+      "text": "Shower singing: yes, no, or only when nobody is home? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Shower singing: yes, no, or only when nobody is home?",
+      "product": null,
+      "community": null,
+      "thread_id": "17987051042907662",
+      "reply_id": null
     }
   ],
   "ghosts": [
