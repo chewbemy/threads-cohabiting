@@ -1,5 +1,5 @@
 {
-  "counter": 318,
+  "counter": 319,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3762,6 +3762,19 @@
       "community": "marriage",
       "thread_id": "18029525141867379",
       "reply_id": "18354813199270948"
+    },
+    {
+      "date": "2026-12-10T15:02:23+00:00",
+      "text": "Laundry day: weekly, or when the socks run out? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Laundry day: weekly, or when the socks run out?",
+      "product": null,
+      "community": null,
+      "thread_id": "18355622791252649",
+      "reply_id": null
     }
   ],
   "ghosts": [
