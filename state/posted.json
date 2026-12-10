@@ -1,5 +1,5 @@
 {
-  "counter": 322,
+  "counter": 323,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3813,6 +3813,19 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18132010987849043",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T17:02:26+00:00",
+      "text": "Duvet tug-of-war at 3am: who usually loses? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Duvet tug-of-war at 3am: who usually loses?",
+      "product": null,
+      "community": null,
+      "thread_id": "18615337906070634",
       "reply_id": null
     }
   ],
