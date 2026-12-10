@@ -1,5 +1,5 @@
 {
-  "counter": 316,
+  "counter": 317,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3735,6 +3735,19 @@
       "product": null,
       "community": "gay",
       "thread_id": "18124483243984654",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T14:02:27+00:00",
+      "text": "Coffee: pods, French press, or instant from a jar? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Coffee: pods, French press, or instant from a jar?",
+      "product": null,
+      "community": null,
+      "thread_id": "18123207992061859",
       "reply_id": null
     }
   ],
