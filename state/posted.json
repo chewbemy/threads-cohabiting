@@ -1,5 +1,5 @@
 {
-  "counter": 321,
+  "counter": 322,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3801,6 +3801,19 @@
       "community": null,
       "thread_id": "18366213067216380",
       "reply_id": "18102237005404306"
+    },
+    {
+      "date": "2026-12-10T16:32:18+00:00",
+      "text": "Phone charger: always lost, or always in the wrong room? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Phone charger: always lost, or always in the wrong room?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18132010987849043",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -3883,6 +3896,11 @@
       "date": "2026-12-09T16:31:16+00:00",
       "text": "Ghost question 🌿 When something goes bump in the night, who gets up to check, and who suddenly becomes very deeply asleep? One line is plenty.",
       "thread_id": "18673257313041897"
+    },
+    {
+      "date": "2026-12-10T16:31:27+00:00",
+      "text": "Toilet roll: over or under? Who won that argument, and has anyone ever admitted defeat out loud? One line is plenty. 💚",
+      "thread_id": "18120945590029314"
     }
   ],
   "started": "2026-11-24"
