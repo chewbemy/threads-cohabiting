@@ -1,5 +1,5 @@
 {
-  "counter": 332,
+  "counter": 333,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3944,6 +3944,19 @@
       "community": "gay",
       "thread_id": "18122953046008276",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T22:02:23+00:00",
+      "text": "Thermostat: whose setting wins when one of you is cold? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Thermostat: whose setting wins when one of you is cold?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18400674310204836",
+      "reply_id": "18028315295943788"
     }
   ],
   "ghosts": [
