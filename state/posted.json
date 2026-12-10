@@ -1,5 +1,5 @@
 {
-  "counter": 330,
+  "counter": 331,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -3918,6 +3918,19 @@
       "community": "marriage",
       "thread_id": "17983501020022885",
       "reply_id": "18228563416346471"
+    },
+    {
+      "date": "2026-12-10T21:02:27+00:00",
+      "text": "Lights out together, or one lamp on longer? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Lights out together, or one lamp on longer?",
+      "product": null,
+      "community": null,
+      "thread_id": "18347788960257324",
+      "reply_id": null
     }
   ],
   "ghosts": [
