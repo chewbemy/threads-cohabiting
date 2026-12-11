@@ -1,5 +1,5 @@
 {
-  "counter": 351,
+  "counter": 352,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4191,6 +4191,19 @@
       "community": null,
       "thread_id": "17964202407256953",
       "reply_id": "18085047233380345"
+    },
+    {
+      "date": "2026-12-11T19:32:17+00:00",
+      "text": "Tea bag left in the mug: rude, or perfectly fine? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Tea bag left in the mug: rude, or perfectly fine?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18439976905196563",
+      "reply_id": null
     }
   ],
   "ghosts": [
