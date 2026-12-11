@@ -1,5 +1,5 @@
 {
-  "counter": 344,
+  "counter": 345,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4100,6 +4100,19 @@
       "community": "gay",
       "thread_id": "17994487400998741",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T16:02:27+00:00",
+      "text": "Who talks to the plants when nobody's watching? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Who talks to the plants when nobody's watching?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18135214591916193",
+      "reply_id": "18081659837460736"
     }
   ],
   "ghosts": [
