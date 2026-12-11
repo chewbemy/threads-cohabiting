@@ -1,5 +1,5 @@
 {
-  "counter": 342,
+  "counter": 343,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4074,6 +4074,19 @@
       "community": "marriage",
       "thread_id": "18120801599600514",
       "reply_id": "18490770154117671"
+    },
+    {
+      "date": "2026-12-11T15:02:26+00:00",
+      "text": "Smoke alarm chirping at midnight: who climbs the chair? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Smoke alarm chirping at midnight: who climbs the chair?",
+      "product": null,
+      "community": null,
+      "thread_id": "18125134987975681",
+      "reply_id": null
     }
   ],
   "ghosts": [
