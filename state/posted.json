@@ -1,5 +1,5 @@
 {
-  "counter": 359,
+  "counter": 360,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4295,6 +4295,19 @@
       "community": null,
       "thread_id": "18092480387322612",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T23:32:18+00:00",
+      "text": "Blanket on the sofa: yours, mine, or everyone's? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Blanket on the sofa: yours, mine, or everyone's?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18174718357513424",
+      "reply_id": "18104007302453021"
     }
   ],
   "ghosts": [
