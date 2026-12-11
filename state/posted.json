@@ -1,5 +1,5 @@
 {
-  "counter": 348,
+  "counter": 349,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4152,6 +4152,19 @@
       "community": "gay",
       "thread_id": "18041492858851883",
       "reply_id": "18138769226505274"
+    },
+    {
+      "date": "2026-12-11T18:02:29+00:00",
+      "text": "Dishwasher loaded by logic, or by vibes? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Dishwasher loaded by logic, or by vibes?",
+      "product": null,
+      "community": null,
+      "thread_id": "18073212554782950",
+      "reply_id": null
     }
   ],
   "ghosts": [
