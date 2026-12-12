@@ -1,5 +1,5 @@
 {
-  "counter": 374,
+  "counter": 375,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4490,6 +4490,19 @@
       "community": "marriage",
       "thread_id": "18109977137570997",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-12T19:02:24+00:00",
+      "text": "Fridge magnets: takeaway menus, photos, or nothing at all? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Fridge magnets: takeaway menus, photos, or nothing at all?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18175624174482177",
+      "reply_id": "18458411191123003"
     }
   ],
   "ghosts": [
