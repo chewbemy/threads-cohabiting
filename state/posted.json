@@ -1,5 +1,5 @@
 {
-  "counter": 364,
+  "counter": 365,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4359,6 +4359,19 @@
       "product": null,
       "community": "gay",
       "thread_id": "18035952602681824",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T14:02:19+00:00",
+      "text": "Phone charger: whose cable is this, anyway? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Phone charger: whose cable is this, anyway?",
+      "product": null,
+      "community": null,
+      "thread_id": "18275076280306766",
       "reply_id": null
     }
   ],
