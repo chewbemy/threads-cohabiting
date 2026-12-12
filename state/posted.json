@@ -1,5 +1,5 @@
 {
-  "counter": 373,
+  "counter": 374,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4476,6 +4476,19 @@
       "product": null,
       "community": null,
       "thread_id": "17998100526119466",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T18:32:19+00:00",
+      "text": "Thermostat: set it to 18, or sweater up? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Thermostat: set it to 18, or sweater up?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18109977137570997",
       "reply_id": null
     }
   ],
