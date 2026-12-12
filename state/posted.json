@@ -1,5 +1,5 @@
 {
-  "counter": 366,
+  "counter": 367,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4386,6 +4386,19 @@
       "community": "marriage",
       "thread_id": "17916805212571338",
       "reply_id": "17995512021076539"
+    },
+    {
+      "date": "2026-12-12T15:02:20+00:00",
+      "text": "Duvet: a tug-of-war, or a truce? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Duvet: a tug-of-war, or a truce?",
+      "product": null,
+      "community": null,
+      "thread_id": "18130690660898655",
+      "reply_id": null
     }
   ],
   "ghosts": [
