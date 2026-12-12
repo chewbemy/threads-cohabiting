@@ -1,5 +1,5 @@
 {
-  "counter": 372,
+  "counter": 373,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4464,6 +4464,19 @@
       "community": "gay",
       "thread_id": "18129067037032811",
       "reply_id": "17973988943963968"
+    },
+    {
+      "date": "2026-12-12T18:02:31+00:00",
+      "text": "Window open at night, or shut tight? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Window open at night, or shut tight?",
+      "product": null,
+      "community": null,
+      "thread_id": "17998100526119466",
+      "reply_id": null
     }
   ],
   "ghosts": [
