@@ -1,5 +1,5 @@
 {
-  "counter": 377,
+  "counter": 378,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4529,6 +4529,19 @@
       "community": null,
       "thread_id": "18210799390374285",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-12T20:32:00+00:00",
+      "text": "Bin day: remembered, or discovered at the gate? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Bin day: remembered, or discovered at the gate?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18149659777598652",
+      "reply_id": "17962070469329971"
     }
   ],
   "ghosts": [
