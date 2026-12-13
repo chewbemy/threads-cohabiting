@@ -1,5 +1,5 @@
 {
-  "counter": 390,
+  "counter": 391,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4698,6 +4698,19 @@
       "community": "marriage",
       "thread_id": "18112406294354449",
       "reply_id": "18122166502802157"
+    },
+    {
+      "date": "2026-12-13T15:02:22+00:00",
+      "text": "🌿 Houseplant on the windowsill: thriving or a cautionary tale?",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Houseplant on the windowsill: thriving or a cautionary tale?",
+      "product": null,
+      "community": null,
+      "thread_id": "17972430465197652",
+      "reply_id": null
     }
   ],
   "ghosts": [
