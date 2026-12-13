@@ -1,5 +1,5 @@
 {
-  "counter": 384,
+  "counter": 385,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4620,6 +4620,19 @@
       "community": "gay",
       "thread_id": "18146895763621689",
       "reply_id": "18104017061385943"
+    },
+    {
+      "date": "2026-12-13T12:02:21+00:00",
+      "text": "Cold feet in bed: yours, or someone else's? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Cold feet in bed: yours, or someone else's?",
+      "product": null,
+      "community": null,
+      "thread_id": "18228793072340073",
+      "reply_id": null
     }
   ],
   "ghosts": [
