@@ -1,5 +1,5 @@
 {
-  "counter": 385,
+  "counter": 386,
   "posts": [
     {
       "date": "2026-11-24T13:46:50+00:00",
@@ -4632,6 +4632,19 @@
       "product": null,
       "community": null,
       "thread_id": "18228793072340073",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T12:32:12+00:00",
+      "text": "Hand towel: neatly folded, or a damp heap? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Hand towel: neatly folded, or a damp heap?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18145235638651248",
       "reply_id": null
     }
   ],
