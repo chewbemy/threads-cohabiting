@@ -1,16 +1,6 @@
 {
-  "counter": 407,
+  "counter": 408,
   "posts": [
-    {
-      "date": "2026-11-25T15:01:39+00:00",
-      "text": "A tiny system for holidays with families: the two-list plan 🧡\n\n1. Each of you writes what you want from the visit, and one thing you'd rather skip.\n2. Agree on a code word or gentle signal for \"I need a breather.\" Step outside together, no explanation needed.\n3. Decide in advance who answers which relative's awkward questions, and how much to share.\n\nYou're a team on the way in and the way out. 🔑",
-      "pillar": "lgbtq_home",
-      "format": "system",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18478499020187105",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T16:31:17+00:00",
       "text": "Common mistake: assuming your home feels safe to both of you without ever asking, especially when a visitor might use the wrong name or pronoun.\n\nThe fix: agree on a plan before they arrive. Who steps in, what you'll say, and a signal for \"I need a minute.\" Your home is allowed to have house rules. 🏡🧡",
@@ -4849,6 +4839,19 @@
       "community": null,
       "thread_id": "17968624665236541",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T23:32:11+00:00",
+      "text": "Laundry basket: overflowing, or dumped on the bed? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Laundry basket: overflowing, or dumped on the bed?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "17922354213507891",
+      "reply_id": "18201140356399664"
     }
   ],
   "ghosts": [
