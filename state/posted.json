@@ -1,16 +1,6 @@
 {
-  "counter": 405,
+  "counter": 406,
   "posts": [
-    {
-      "date": "2026-11-25T12:01:21+00:00",
-      "text": "Tuesday, 7:40 pm. One of you walks in, tired, and says nothing. The other is already holding a mug, and slides it across the counter.\n\nNo speech. No \"how was your day?\" yet.\n\nThat's the ritual: a small arrival gesture. Tea, a hug, a hand on the shoulder. It tells your partner, \"I see you're home.\" Talking can wait ten minutes. 🏡🧡",
-      "pillar": "rituals",
-      "format": "story",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "17881633332563979",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T13:31:07+00:00",
       "text": "Some weeks the dinner plan works. Other weeks you both stare into the fridge at 8 pm and order something nobody really wanted.\n\nMaybe the problem isn't cooking skill. It might be that deciding is the hardest chore of all, and nobody owns it.\n\nHow do you two handle the \"what's for dinner?\" decision? 🌿",
@@ -4843,6 +4833,19 @@
       "community": null,
       "thread_id": "18128999108316748",
       "reply_id": "18171764059526234"
+    },
+    {
+      "date": "2026-12-13T22:32:02+00:00",
+      "text": "Sunday morning: pastries, toast, or cereal in bed? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Sunday morning: pastries, toast, or cereal in bed?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17938710237146353",
+      "reply_id": null
     }
   ],
   "ghosts": [
