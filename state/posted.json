@@ -1,16 +1,6 @@
 {
-  "counter": 406,
+  "counter": 407,
   "posts": [
-    {
-      "date": "2026-11-25T13:31:07+00:00",
-      "text": "Some weeks the dinner plan works. Other weeks you both stare into the fridge at 8 pm and order something nobody really wanted.\n\nMaybe the problem isn't cooking skill. It might be that deciding is the hardest chore of all, and nobody owns it.\n\nHow do you two handle the \"what's for dinner?\" decision? 🌿",
-      "pillar": "food",
-      "format": "question",
-      "product": null,
-      "community": null,
-      "thread_id": "18183758185441901",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T15:01:39+00:00",
       "text": "A tiny system for holidays with families: the two-list plan 🧡\n\n1. Each of you writes what you want from the visit, and one thing you'd rather skip.\n2. Agree on a code word or gentle signal for \"I need a breather.\" Step outside together, no explanation needed.\n3. Decide in advance who answers which relative's awkward questions, and how much to share.\n\nYou're a team on the way in and the way out. 🔑",
@@ -4845,6 +4835,19 @@
       "product": null,
       "community": "marriage",
       "thread_id": "17938710237146353",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T23:02:25+00:00",
+      "text": "Which appliance sounds the most dramatic at 6am? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Which appliance sounds the most dramatic at 6am?",
+      "product": null,
+      "community": null,
+      "thread_id": "17968624665236541",
       "reply_id": null
     }
   ],
