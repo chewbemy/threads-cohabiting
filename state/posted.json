@@ -1,16 +1,6 @@
 {
-  "counter": 404,
+  "counter": 405,
   "posts": [
-    {
-      "date": "2026-11-24T22:01:22+00:00",
-      "text": "Three things to agree on in your first month together:\n\n1. One \"how's it going?\" talk around week three. The honeymoon glow dips, and that's normal, not a warning sign.\n2. Name one habit each that surprised you. Say it kindly, as information, not a complaint.\n3. Pick one new system and give it 90 days before judging it.\n\nSharing a home is a skill you learn slowly. 🔑 🌿",
-      "pillar": "first_months",
-      "format": "checklist",
-      "product": null,
-      "community": null,
-      "thread_id": "18142405717730551",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T12:01:21+00:00",
       "text": "Tuesday, 7:40 pm. One of you walks in, tired, and says nothing. The other is already holding a mug, and slides it across the counter.\n\nNo speech. No \"how was your day?\" yet.\n\nThat's the ritual: a small arrival gesture. Tea, a hug, a hand on the shoulder. It tells your partner, \"I see you're home.\" Talking can wait ten minutes. 🏡🧡",
@@ -4840,6 +4830,19 @@
       "community": "gay",
       "thread_id": "18162781204591709",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T22:02:25+00:00",
+      "text": "Morning alarm: snooze button, or up at first beep? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Morning alarm: snooze button, or up at first beep?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18128999108316748",
+      "reply_id": "18171764059526234"
     }
   ],
   "ghosts": [
