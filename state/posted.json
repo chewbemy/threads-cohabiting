@@ -1,16 +1,6 @@
 {
-  "counter": 401,
+  "counter": 402,
   "posts": [
-    {
-      "date": "2026-11-24T16:01:20+00:00",
-      "text": "Common mistake: splitting rent 50/50 without ever asking if 50/50 feels fair to both of you.\n\nIt's simple, so it feels neutral. But if your incomes are far apart, one of you may be quietly stretched while the other isn't.\n\nThe fix: say it out loud once. \"Does this split still work for you?\" Then try by income, or 50/50 plus a fun-money amount each. Check again every few months. 🏡",
-      "pillar": "money",
-      "format": "mistake",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18148103305506305",
-      "reply_id": null
-    },
     {
       "date": "2026-11-24T18:01:20+00:00",
       "text": "Say this instead.\n\nInstead of: \"Why are you always in the room when I'm on a call?\"\n\nTry: \"I have a call at 2. Could you take the kitchen or the bedroom for an hour? I'll cover the next one you have.\"\n\nThe first line sounds like blame. The second is a plan, with a trade built in. In a small home, space works better when you book it out loud. 🔑",
@@ -4831,6 +4821,19 @@
       "community": null,
       "thread_id": "17988501530897910",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T20:32:07+00:00",
+      "text": "Hangers: all facing the same way, or free-for-all? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Hangers: all facing the same way, or free-for-all?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "17966253456079876",
+      "reply_id": "18423343672080758"
     }
   ],
   "ghosts": [
