@@ -1,16 +1,6 @@
 {
-  "counter": 402,
+  "counter": 403,
   "posts": [
-    {
-      "date": "2026-11-24T18:01:20+00:00",
-      "text": "Say this instead.\n\nInstead of: \"Why are you always in the room when I'm on a call?\"\n\nTry: \"I have a call at 2. Could you take the kitchen or the bedroom for an hour? I'll cover the next one you have.\"\n\nThe first line sounds like blame. The second is a plan, with a trade built in. In a small home, space works better when you book it out loud. 🔑",
-      "pillar": "space",
-      "format": "script",
-      "product": null,
-      "community": null,
-      "thread_id": "18140572114728668",
-      "reply_id": null
-    },
     {
       "date": "2026-11-24T20:01:17+00:00",
       "text": "Myth: if something small bugs you, let it go. Good partners don't sweat the little stuff.\n\nTruth: small things you swallow don't vanish. They pile up, then leak out as a big fight about something else.\n\nTry this: raise it while it's still tiny. \"Small thing, nothing serious: could we rinse the pans before bed?\"\n\nTen seconds now saves a long night later. 🌿",
@@ -4834,6 +4824,19 @@
       "community": "marriage",
       "thread_id": "17966253456079876",
       "reply_id": "18423343672080758"
+    },
+    {
+      "date": "2026-12-13T21:02:21+00:00",
+      "text": "Left side of the bed, or right side? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Left side of the bed, or right side?",
+      "product": null,
+      "community": null,
+      "thread_id": "18006053307046744",
+      "reply_id": null
     }
   ],
   "ghosts": [
