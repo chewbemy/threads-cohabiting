@@ -1,16 +1,6 @@
 {
-  "counter": 425,
+  "counter": 426,
   "posts": [
-    {
-      "date": "2026-11-27T13:01:26+00:00",
-      "text": "Chore checklist to agree on early 🏡\n\n1. What \"done\" means. Dishes done: in the rack, or dried and put away? Say it once.\n2. The bad-week rule. Sick or swamped? The other covers, no tally.\n3. Rotate the job nobody likes every month, so no one owns it forever.\n4. The fridge chart is a draft. Edit it when life changes. 🌿",
-      "pillar": "chores",
-      "format": "checklist",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18235448905332867",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T14:01:27+00:00",
       "text": "Thursday, 6:30 pm. One of you opens the fridge: three half-eaten containers, a lonely pepper, Monday's rice.\n\n\"Dinner?\" \"Honestly, this.\"\n\nEverything goes on the counter like a tiny buffet. 🌿 No cooking, no spending.\n\nLesson: schedule a use-it-up night in the weekly plan. It cuts waste, saves money, and it's one dinner nobody has to decide. 🧡",
@@ -4903,6 +4893,19 @@
       "community": null,
       "thread_id": "18224597887355410",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T20:32:15+00:00",
+      "text": "Who decides what's for dinner most nights? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Who decides what's for dinner most nights?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18125299358611765",
+      "reply_id": "18086142236768295"
     }
   ],
   "ghosts": [
