@@ -1,16 +1,6 @@
 {
-  "counter": 408,
+  "counter": 409,
   "posts": [
-    {
-      "date": "2026-11-25T16:31:17+00:00",
-      "text": "Common mistake: assuming your home feels safe to both of you without ever asking, especially when a visitor might use the wrong name or pronoun.\n\nThe fix: agree on a plan before they arrive. Who steps in, what you'll say, and a signal for \"I need a minute.\" Your home is allowed to have house rules. 🏡🧡",
-      "pillar": "trans_home",
-      "format": "mistake",
-      "product": null,
-      "community": null,
-      "thread_id": "17912209548355814",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T18:01:16+00:00",
       "text": "Say this instead.\n\nInstead of: \"I always have to ask you to do everything.\"\n\nTry: \"I'm tired of being the one who tracks it all. Can we pick two jobs where you own the remembering too, start to finish?\"\n\nThe first line is a verdict. The second names the real load, which is the noticing, and offers a clear next step. 🌿",
@@ -4852,6 +4842,19 @@
       "community": "gay",
       "thread_id": "17922354213507891",
       "reply_id": "18201140356399664"
+    },
+    {
+      "date": "2026-12-14T12:02:12+00:00",
+      "text": "Shower gel: finished, or one sad drop left? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Shower gel: finished, or one sad drop left?",
+      "product": null,
+      "community": null,
+      "thread_id": "18126382312941536",
+      "reply_id": null
     }
   ],
   "ghosts": [
