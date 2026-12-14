@@ -1,16 +1,6 @@
 {
-  "counter": 412,
+  "counter": 413,
   "posts": [
-    {
-      "date": "2026-11-25T22:31:02+00:00",
-      "text": "9:45 pm. One of you is deep in a show. The other is yawning, reading the same page for the third time, and trying not to sound annoyed about the light.\n\nSmall fix for different sleep schedules: a lamp with a warm dim setting, and a \"good night, I'm not mad, I'm just asleep\" line. Early sleeper and night owl can share a room if the wind-down is planned, not negotiated at midnight. 🌿",
-      "pillar": "space",
-      "format": "story",
-      "product": null,
-      "community": null,
-      "thread_id": "18121504913126060",
-      "reply_id": null
-    },
     {
       "date": "2026-11-26T12:01:26+00:00",
       "text": "Nobody warns you about the tiny habits. Cabinet doors left open. Towels folded in thirds. The last sip left in the carton.\n\nIn the first months, try treating them as news, not verdicts. \"Oh, so that's how you do it\" is a kind first sentence, and it keeps curiosity in the room.\n\nWhat's the smallest habit you only discovered after moving in together? 🏡",
@@ -4863,6 +4853,19 @@
       "product": null,
       "community": "gay",
       "thread_id": "18018097233004347",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T14:02:32+00:00",
+      "text": "Who owns the junk drawer, and what's hiding in it? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Who owns the junk drawer, and what's hiding in it?",
+      "product": null,
+      "community": null,
+      "thread_id": "18019667609994685",
       "reply_id": null
     }
   ],
