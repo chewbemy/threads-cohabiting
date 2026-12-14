@@ -1,16 +1,6 @@
 {
-  "counter": 416,
+  "counter": 417,
   "posts": [
-    {
-      "date": "2026-11-26T15:31:22+00:00",
-      "text": "Say this instead.\n\nInstead of: \"You never eat what I make.\"\n\nTry: \"I'd love to cook something we both enjoy. Can we each pick two dinners for the week, and one night is a free-for-all?\"\n\nThe first line hurts and gets defensive. The second turns a taste difference into a plan, and works for any diet or budget. 🧡🌿",
-      "pillar": "food",
-      "format": "script",
-      "product": null,
-      "community": null,
-      "thread_id": "18659775961021183",
-      "reply_id": null
-    },
     {
       "date": "2026-11-26T16:31:14+00:00",
       "text": "Myth: the tidier partner sets the standard, and the other just needs to try harder.\n\nTruth: \"clean\" is a personal setting, not a fact. Neither of you is wrong.\n\nTry this: each of you names three things that must be done and three you truly don't mind. Start with the overlap. Anything beyond it is a favour or a trade, not a failure. 🏡🌿",
@@ -4876,6 +4866,19 @@
       "community": "gay",
       "thread_id": "18194877634436078",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T16:02:34+00:00",
+      "text": "💚 Fridge door: magnets, photos, or old takeaway menus?",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Fridge door: magnets, photos, or old takeaway menus?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18660560905021027",
+      "reply_id": "18129984310937563"
     }
   ],
   "ghosts": [
