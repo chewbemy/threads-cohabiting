@@ -1,16 +1,6 @@
 {
-  "counter": 421,
+  "counter": 422,
   "posts": [
-    {
-      "date": "2026-11-26T21:01:17+00:00",
-      "text": "Two households of stuff, and no one has decided where anything lives. So keys, chargers and mail wander for weeks. 🔑\n\nTiny fix: the \"no home yet\" basket.\n\n1. Anything without a place goes in the basket. No blame.\n2. Once a week, ten minutes: give each item a home. Whoever uses it most chooses.\n3. Say the new spot out loud once. Hearing it helps it stick. 🌿",
-      "pillar": "first_months",
-      "format": "system",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18142388101725652",
-      "reply_id": null
-    },
     {
       "date": "2026-11-26T22:01:17+00:00",
       "text": "Common mistake: reading alone time as a sign something is wrong.\n\nOne of you goes quiet, puts on headphones or heads out for a long walk. The other starts guessing, and the guessing is where the trouble grows.\n\nThe fix: give it a label and an end time. \"I need an hour to myself. I'm fine. Back by eight.\" Now it's rest, not distance. 💚",
@@ -4890,6 +4880,19 @@
       "product": null,
       "community": null,
       "thread_id": "18031350227852729",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T18:32:05+00:00",
+      "text": "Phone charger: one per room, or one wandering the flat? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Phone charger: one per room, or one wandering the flat?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18123744121755750",
       "reply_id": null
     }
   ],
