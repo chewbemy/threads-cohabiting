@@ -1,16 +1,6 @@
 {
-  "counter": 436,
+  "counter": 437,
   "posts": [
-    {
-      "date": "2026-11-27T22:31:05+00:00",
-      "text": "Common mistake: planning a full week of dinners and then feeling like a failure by Wednesday.\n\nA rigid plan breaks the first time someone works late or craves something else.\n\nThe fix: plan three dinners, not seven. Leave the other nights open for leftovers, swaps or a lazy omelette. Buy for the three, and let the rest be flexible. 🧡🏡",
-      "pillar": "food",
-      "format": "mistake",
-      "product": null,
-      "community": null,
-      "thread_id": "18472707535188784",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T23:31:07+00:00",
       "text": "Say this instead.\n\nInstead of: \"Why did you spend money on that?\"\n\nTry: \"Can we look at this month together? I'd like us both to know where we stand, and I want you to keep some fun money too.\"\n\nThe first line is an accusation about one purchase. The second makes it a shared check-in, with room for both of you to spend. 🧡🔑",
@@ -4935,6 +4925,19 @@
       "product": null,
       "community": "gay",
       "thread_id": "18194670739415170",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T14:02:23+00:00",
+      "text": "Which room only gets cleaned when guests are coming? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Which room only gets cleaned when guests are coming?",
+      "product": null,
+      "community": null,
+      "thread_id": "18183167125386665",
       "reply_id": null
     }
   ],
