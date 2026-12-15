@@ -1,16 +1,6 @@
 {
-  "counter": 437,
+  "counter": 438,
   "posts": [
-    {
-      "date": "2026-11-27T23:31:07+00:00",
-      "text": "Say this instead.\n\nInstead of: \"Why did you spend money on that?\"\n\nTry: \"Can we look at this month together? I'd like us both to know where we stand, and I want you to keep some fun money too.\"\n\nThe first line is an accusation about one purchase. The second makes it a shared check-in, with room for both of you to spend. 🧡🔑",
-      "pillar": "money",
-      "format": "script",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18197935702395418",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T12:01:33+00:00",
       "text": "Myth: mail is just mail. Nobody notices where it lands.\n\nTruth: an envelope with an old name, face up on the counter, can sting. Visitors see it too.\n\nTry this: one closed spot for post, like a drawer or a lidded box. Whoever brings it in sorts it face down, one pile each. Nobody opens or comments on the other's. Paperwork questions? Check local resources. 🔑",
@@ -4939,6 +4929,19 @@
       "community": null,
       "thread_id": "18183167125386665",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T14:32:21+00:00",
+      "text": "Kitchen sponge: swapped weekly, or a living ecosystem? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Kitchen sponge: swapped weekly, or a living ecosystem?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18089601908539890",
+      "reply_id": "18093517076284673"
     }
   ],
   "ghosts": [
