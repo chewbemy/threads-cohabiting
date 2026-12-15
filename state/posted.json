@@ -1,16 +1,6 @@
 {
-  "counter": 454,
+  "counter": 455,
   "posts": [
-    {
-      "date": "2026-11-28T23:31:08+00:00",
-      "text": "Tuesday, 7 pm. The electricity bill lands in one inbox. One of you pays it, mentions it two weeks later, and the other says, \"Wait, how much?\"\n\nNobody hid anything. It just lived in one head.\n\nSmall fix: a shared note listing every bill, its due date and who pays it. Once a month, five minutes, tea in hand, you both read it. Money feels calmer when both of you can see it. 🏡💚",
-      "pillar": "money",
-      "format": "story",
-      "product": null,
-      "community": null,
-      "thread_id": "17969080368226651",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T12:01:24+00:00",
       "text": "The first two minutes after one of you gets home set the tone for the whole evening. Not the dinner, not the plans. Just those two minutes. 🔑\n\nA hug, a real \"hi\" before anyone looks at a phone, a cup of tea handed over. Tiny, but it says \"I'm glad it's you.\"\n\nWhat's the small thing you two do when one of you walks through the door? 🧡",
@@ -4989,6 +4979,19 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18139359709581587",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T23:02:33+00:00",
+      "text": "Snooze button: how many rounds before you actually rise? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Snooze button: how many rounds before you actually rise?",
+      "product": null,
+      "community": null,
+      "thread_id": "17948171772092845",
       "reply_id": null
     }
   ],
