@@ -1,16 +1,6 @@
 {
-  "counter": 442,
+  "counter": 443,
   "posts": [
-    {
-      "date": "2026-11-28T15:01:36+00:00",
-      "text": "Two laptops, one small home, and a lot of tiptoeing. 🏡\n\nTry the headphone rule:\n\n1. Headphones on means \"deep focus, talk only if it's urgent.\" Off means \"chat away.\"\n2. Meet at two set break times, say 11 and 3, for tea and real talk.\n3. Close the laptops at an agreed hour, then take a ten-minute walk to leave the office together. 🌿",
-      "pillar": "space",
-      "format": "system",
-      "product": null,
-      "community": null,
-      "thread_id": "17920952022526272",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T15:31:29+00:00",
       "text": "Common mistake: assuming you two are out to the same people, in the same way.\n\nOne of you posts a cosy photo of the flat. The other's boss, aunt or old neighbour sees it first.\n\nThe fix: a quick \"who knows what\" talk. Ask before you post, tag or invite someone over. Update it as things change. Being out is a pace, not a rule, and home is where you each set yours. 💚",
@@ -4953,6 +4943,19 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18122596954796437",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T17:02:32+00:00",
+      "text": "Which mug is nobody allowed to touch? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Which mug is nobody allowed to touch?",
+      "product": null,
+      "community": null,
+      "thread_id": "18139037812775493",
       "reply_id": null
     }
   ],
