@@ -1,16 +1,6 @@
 {
-  "counter": 444,
+  "counter": 445,
   "posts": [
-    {
-      "date": "2026-11-28T16:31:11+00:00",
-      "text": "Say this instead.\n\nInstead of: \"I'm sorry you feel that way.\"\n\nTry: \"I'm sorry I snapped. I was tired, but that's not an excuse. How did it sound on your side?\"\n\nThe first line sounds like an apology but hands the problem back. The second owns your part and then listens. Short, no speech needed. 🧡🌿",
-      "pillar": "communication",
-      "format": "script",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18031842239922995",
-      "reply_id": "17980619967129754"
-    },
     {
       "date": "2026-11-28T17:01:31+00:00",
       "text": "Myth: splitting rent 50/50 is the only fair way to share a home.\n\nTruth: equal can feel tight for one of you and easy for the other. Fair is a split you both can live with.\n\nTry this: add your take-home pay together and see what share each of you brings in. Split rent and bills in those shares for three months, then review. Switching back is allowed. 🏡🌿",
@@ -4960,6 +4950,19 @@
       "community": "gay",
       "thread_id": "18354966571281705",
       "reply_id": "18357547654269948"
+    },
+    {
+      "date": "2026-12-15T18:02:34+00:00",
+      "text": "Slippers: by the door, or somewhere under the sofa? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Slippers: by the door, or somewhere under the sofa?",
+      "product": null,
+      "community": null,
+      "thread_id": "18298623982289366",
+      "reply_id": null
     }
   ],
   "ghosts": [
