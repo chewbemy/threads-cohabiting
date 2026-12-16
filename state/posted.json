@@ -1,16 +1,6 @@
 {
-  "counter": 478,
+  "counter": 479,
   "posts": [
-    {
-      "date": "2026-11-30T13:31:19+00:00",
-      "text": "Common mistake: letting one partner become the household explainer.\n\nThe repair visit, the landlord call, the cousin who keeps getting a name wrong. Soon one of you is correcting everyone while just trying to live.\n\nThe fix: ask each other, \"Do you want to handle this, or shall I?\" Decide case by case. Sometimes support is simply taking the awkward call. 🌿🧡",
-      "pillar": "trans_home",
-      "format": "mistake",
-      "product": null,
-      "community": null,
-      "thread_id": "17878711866594908",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T14:01:35+00:00",
       "text": "Say this instead, for starting a hard talk 🌿\n\nInstead of: \"We need to talk.\"\n\nTry: \"Nothing's wrong between us. There's one thing about the bills I'd like to sort out. Is tonight or Saturday better?\"\n\nThe first line sets off alarms before you've said a word. The second says you're safe, names the topic and lets you both choose the time. 🔑",
@@ -5081,6 +5071,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "17970946782237091",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T23:02:29+00:00",
+      "text": "Ketchup bottle: upside down, or shaking it for ages? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Ketchup bottle: upside down, or shaking it for ages?",
+      "product": null,
+      "community": null,
+      "thread_id": "18143205964637991",
       "reply_id": null
     }
   ],
