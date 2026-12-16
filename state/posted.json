@@ -1,16 +1,6 @@
 {
-  "counter": 456,
+  "counter": 457,
   "posts": [
-    {
-      "date": "2026-11-29T13:01:27+00:00",
-      "text": "Tiny system for nights when \"what's for dinner?\" feels too big: the backup dinner 🌿\n\n1. Each of you picks one meal you can make in 15 minutes from the pantry. Pasta, eggs on toast, a tin of something good.\n2. Keep its ingredients stocked. Use the last of one, and it goes on the shared list.\n3. On a hopeless night, say \"backup?\" and that's dinner. No debate, no guilt. 🧡",
-      "pillar": "food",
-      "format": "system",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18407677468206843",
-      "reply_id": "18105031529394088"
-    },
     {
       "date": "2026-11-29T13:31:14+00:00",
       "text": "Common mistake: leaving mornings to chance in the first months.\n\nOne of you wakes up chatty. The other needs silence and a hot drink. Each thinks the other is being rude.\n\nThe fix: say out loud what you need from the first 30 minutes. Bathroom order, talk or no talk, who makes the coffee. Try it for two weeks, then tweak. Mornings stop being a guessing game. 💚",
@@ -4996,6 +4986,19 @@
       "community": "gay",
       "thread_id": "18134632582845872",
       "reply_id": "18173720998414388"
+    },
+    {
+      "date": "2026-12-16T12:02:37+00:00",
+      "text": "Thermostat: who secretly nudges it up at night? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Thermostat: who secretly nudges it up at night?",
+      "product": null,
+      "community": null,
+      "thread_id": "17925854727460033",
+      "reply_id": null
     }
   ],
   "ghosts": [
