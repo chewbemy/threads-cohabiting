@@ -1,16 +1,6 @@
 {
-  "counter": 479,
+  "counter": 480,
   "posts": [
-    {
-      "date": "2026-11-30T14:01:35+00:00",
-      "text": "Say this instead, for starting a hard talk 🌿\n\nInstead of: \"We need to talk.\"\n\nTry: \"Nothing's wrong between us. There's one thing about the bills I'd like to sort out. Is tonight or Saturday better?\"\n\nThe first line sets off alarms before you've said a word. The second says you're safe, names the topic and lets you both choose the time. 🔑",
-      "pillar": "communication",
-      "format": "script",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18115494377336173",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T14:31:17+00:00",
       "text": "Myth: a no-phones dinner only counts if it's every night, for the whole meal.\n\nTruth: rules that strict tend to last a week. A smaller one sticks.\n\nTry the first ten minutes. Phones go in another room, and you each share one thing from your day. After that, check what you need to check.\n\nA ritual you actually keep beats a perfect one you drop. 🌿🧡",
@@ -5086,6 +5076,20 @@
       "community": null,
       "thread_id": "18143205964637991",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T23:32:10+00:00",
+      "text": "Who gets the remote, and who loses it? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Who gets the remote, and who loses it?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18408288760204160",
+      "reply_id": "18212463949375011"
     }
   ],
   "ghosts": [
