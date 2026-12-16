@@ -1,16 +1,6 @@
 {
-  "counter": 459,
+  "counter": 460,
   "posts": [
-    {
-      "date": "2026-11-29T14:31:13+00:00",
-      "text": "Myth: being out to the neighbours takes a big announcement, or total silence.\n\nTruth: it can be small and at your own pace. A wave on the stairs. \"This is my partner, Sam.\" Two mugs on the balcony.\n\nAgree together who you'll introduce each other to, and how. If a neighbour or landlord ever makes home feel unsafe, local LGBTQ+ support services can help. 🏡🧡",
-      "pillar": "lgbtq_home",
-      "format": "myth",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "18041501111846346",
-      "reply_id": "17887323861524279"
-    },
     {
       "date": "2026-11-29T15:01:27+00:00",
       "text": "Mini checklist for different cleaning standards 🌿\n\n1. Each name your top three \"can't ignore\" spots. Sink, bed, floor.\n2. Each name one spot you truly don't mind. No eye-rolling.\n3. Don't redo a job while your partner can see. Ask for a tweak instead.\n4. Say thanks for ordinary chores. Out loud, no tally. 🧡\n\nStandards can differ. Respect doesn't have to.",
@@ -5006,6 +4996,20 @@
       "community": null,
       "thread_id": "18077210528788750",
       "reply_id": "18087331322390226"
+    },
+    {
+      "date": "2026-12-16T13:32:18+00:00",
+      "text": "Plughole hair: whose job is it, really? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Plughole hair: whose job is it, really?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17916921837666634",
+      "reply_id": null
     }
   ],
   "ghosts": [
