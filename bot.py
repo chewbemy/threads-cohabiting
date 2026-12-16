@@ -243,8 +243,38 @@ def build_prompt(pillar, fmt, product, recent_texts):
     return system, "\n\n".join(user)
 
 
-def call_claude(system, user):
-    model = os.environ.get("ANTHROPIC_MODEL") or CONFIG["model"]
+LAST_MODEL = None
+
+
+def call_openrouter(system, user, model):
+    resp = None
+    for attempt in range(2):
+        resp = requests.post(
+            "https://openrouter.ai/api/v1/chat/completions",
+            headers={
+                "Authorization": f"Bearer {os.environ['OPENROUTER_API_KEY']}",
+                "content-type": "application/json",
+            },
+            json={
+                "model": model,
+                "max_tokens": 1500,
+                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+            },
+            timeout=90,
+        )
+        if resp.status_code in (429, 502, 503):
+            time.sleep(8)
+            continue
+        break
+    if resp.status_code != 200:
+        raise RuntimeError(f"OpenRouter error {resp.status_code}: {resp.text[:300]}")
+    data = resp.json()
+    if data.get("error"):
+        raise RuntimeError(f"OpenRouter error: {str(data['error'])[:300]}")
+    return data["choices"][0]["message"].get("content") or ""
+
+
+def call_anthropic(system, user, model):
     resp = requests.post(
         "https://api.anthropic.com/v1/messages",
         headers={
@@ -266,6 +296,26 @@ def call_claude(system, user):
     if data.get("stop_reason") not in (None, "end_turn"):
         log(f"model stop_reason: {data.get('stop_reason')}")
     return "".join(b.get("text", "") for b in data["content"] if b.get("type") == "text")
+
+
+def call_claude(system, user):
+    """Text model: tries the OpenRouter models in config "openrouter_models" first
+    (GLM via OpenRouter, much cheaper), then falls back to Claude so posting never stops."""
+    global LAST_MODEL
+    if os.environ.get("OPENROUTER_API_KEY"):
+        for model in CONFIG.get("openrouter_models", []):
+            try:
+                text = call_openrouter(system, user, model)
+                if text.strip():
+                    LAST_MODEL = model
+                    log(f"text model: {model}")
+                    return text
+            except Exception as exc:  # noqa: BLE001
+                log(f"{model} failed, trying the next model: {exc}")
+    model = os.environ.get("ANTHROPIC_MODEL") or CONFIG["model"]
+    LAST_MODEL = model
+    log(f"text model: {model}")
+    return call_anthropic(system, user, model)
 
 
 def parse_json(raw):
@@ -593,6 +643,7 @@ def main():
         "text": post,
         "pillar": pillar["id"],
         "format": fmt["id"],
+        "model": LAST_MODEL,
         "media": kind,
         "figure": figure,
         "card": card,

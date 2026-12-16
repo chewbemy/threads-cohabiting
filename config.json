@@ -1,5 +1,9 @@
 {
   "model": "claude-haiku-5-5",
+  "openrouter_models": [
+    "z-ai/glm-5.3-flash",
+    "z-ai/glm-5.3:free"
+  ],
   "active_hours_utc": {
     "start": 12,
     "end": 24
