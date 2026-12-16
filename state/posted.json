@@ -1,16 +1,6 @@
 {
-  "counter": 476,
+  "counter": 477,
   "posts": [
-    {
-      "date": "2026-11-30T12:31:20+00:00",
-      "text": "Two people, one fridge, the same loop at 6 pm. \"What do you fancy?\" \"I don't mind, you choose.\"\n\nSometimes that's kindness. Sometimes it's tiredness, and one of you quietly carries every dinner decision. Offering two options instead of an open question can help. 🌿\n\nWhat does your home do when neither of you has an opinion about dinner? 🧡",
-      "pillar": "food",
-      "format": "question",
-      "product": null,
-      "community": null,
-      "thread_id": "17991350826108381",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T13:01:34+00:00",
       "text": "Tiny system for chores without a tally: the shared timer 🔑\n\n1. Pick one weekly slot, say 30 minutes, and do chores at the same time. Same music, same clock.\n2. Grab jobs as they come. Don't track who did what. You both worked, so that's the count.\n3. When the timer rings, stop. Anything unfinished goes first on next week's round. 💚",
@@ -5074,6 +5064,20 @@
       "community": "gay",
       "thread_id": "18109010423572171",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T22:02:33+00:00",
+      "text": "Window open or shut at night? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Window open or shut at night?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18106228436385223",
+      "reply_id": "17918407905591346"
     }
   ],
   "ghosts": [
