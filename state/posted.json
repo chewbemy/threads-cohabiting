@@ -1,16 +1,6 @@
 {
-  "counter": 472,
+  "counter": 473,
   "posts": [
-    {
-      "date": "2026-11-29T22:31:03+00:00",
-      "text": "Say this instead, for when you need a night to yourself.\n\nInstead of: \"I just need you to leave me alone.\"\n\nTry: \"I'm running low on people-energy. Can I have the living room for an hour? Then I'm all yours, and I'd love to hear about your day.\"\n\nThe first line sounds like a rejection. The second says it's about your battery, and it comes with a return time. 🌿🔑",
-      "pillar": "space",
-      "format": "script",
-      "product": null,
-      "community": null,
-      "thread_id": "17919255981549670",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T23:01:33+00:00",
       "text": "Myth: if you love each other, all your money belongs in one account.\n\nTruth: how much you merge says nothing about how much you care. Plenty of couples run three pots: one shared account for rent, bills and groceries, and one personal account each.\n\nTry this: agree what the shared pot covers, decide what each of you adds on payday, and keep the rest yours, no questions asked. 🔑🏡",
@@ -5057,6 +5047,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18150873607605983",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T20:02:18+00:00",
+      "text": "Pillows in bed: how many, and who steals them? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Pillows in bed: how many, and who steals them?",
+      "product": null,
+      "community": null,
+      "thread_id": "18205336702383269",
       "reply_id": null
     }
   ],
