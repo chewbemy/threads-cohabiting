@@ -1,16 +1,6 @@
 {
-  "counter": 469,
+  "counter": 470,
   "posts": [
-    {
-      "date": "2026-11-29T20:31:13+00:00",
-      "text": "A chore chart doesn't have to be a schedule. Try a menu: write every job on a sticky note, put them on the fridge, and each of you picks the ones you mind least. 🏡\n\nJobs nobody picks get a talk, not a silent standoff. Trade, lower the bar, or pay someone.\n\nWhich job would you happily do forever if it meant never touching another one? 🌿",
-      "pillar": "chores",
-      "format": "question",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18151694773491857",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T21:01:30+00:00",
       "text": "The two-day rule for small annoyances 🌿\n\n1. Something bugs you? Give it two days. Plenty of things fade on their own.\n2. Still there on day three? Say it while it's small: \"Tiny thing, not a crisis. Can I mention the wet towels?\"\n3. Your partner offers one thing they can try. You say thanks. Done.\n\nSmall things said early stay small. Said in month six, they show up with interest. 🧡",
@@ -5045,6 +5035,20 @@
       "product": null,
       "community": null,
       "thread_id": "18479403475136387",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T18:32:11+00:00",
+      "text": "Who makes the cuppa for both of you without asking? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Who makes the cuppa for both of you without asking?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18100658510196954",
       "reply_id": null
     }
   ],
