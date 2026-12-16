@@ -1,16 +1,6 @@
 {
-  "counter": 464,
+  "counter": 465,
   "posts": [
-    {
-      "date": "2026-11-29T17:31:18+00:00",
-      "text": "Common mistake: saving \"whatever is left\" for your shared goal.\n\nMost months nothing is left. The goal stays a nice idea, and nobody feels good about it.\n\nThe fix: give the goal a name, like \"first trip\" or \"sofa fund\". Move a small fixed amount into its own pot on payday, before the spending starts. Start so small it's almost silly. Raise it when it feels easy. 🔑🌿",
-      "pillar": "money",
-      "format": "mistake",
-      "product": null,
-      "community": null,
-      "thread_id": "18025764041934487",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T18:01:20+00:00",
       "text": "Say this instead.\n\nInstead of: \"Why do you always do it like that?\"\n\nTry: \"We load the dishwasher differently. Want to try your way this week and mine next, then pick what works?\"\n\nThe first line makes a habit sound like a flaw. The second treats it as two methods worth testing. In the first months, most clashes are just two old routines meeting. 🏡",
@@ -5026,6 +5016,20 @@
       "community": "gay",
       "thread_id": "18122437405803876",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T16:02:30+00:00",
+      "text": "Socks after the wash: paired, or one-sock mystery? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Socks after the wash: paired, or one-sock mystery?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17929604202445958",
+      "reply_id": "18224820877345659"
     }
   ],
   "ghosts": [
