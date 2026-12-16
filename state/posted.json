@@ -1,16 +1,6 @@
 {
-  "counter": 463,
+  "counter": 464,
   "posts": [
-    {
-      "date": "2026-11-29T17:01:34+00:00",
-      "text": "A tiny system for celebrating small wins: the win jar 🏡\n\n1. Put a jar and some paper where you both pass. A kitchen shelf works.\n2. When either of you does something small but hard, write one line and drop it in. \"Made the awkward phone call.\"\n3. Once a month, tip it out and read them aloud over a snack.\n\nMost of what you two get through is invisible to everyone else. The jar remembers it. 💚",
-      "pillar": "rituals",
-      "format": "system",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18149884585598983",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T17:31:18+00:00",
       "text": "Common mistake: saving \"whatever is left\" for your shared goal.\n\nMost months nothing is left. The goal stays a nice idea, and nobody feels good about it.\n\nThe fix: give the goal a name, like \"first trip\" or \"sofa fund\". Move a small fixed amount into its own pot on payday, before the spending starts. Start so small it's almost silly. Raise it when it feels easy. 🔑🌿",
@@ -5021,6 +5011,20 @@
       "product": null,
       "community": null,
       "thread_id": "18107713127419353",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T15:32:13+00:00",
+      "text": "Kettle: filled to the top, or just enough for one? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Kettle: filled to the top, or just enough for one?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18122437405803876",
       "reply_id": null
     }
   ],
