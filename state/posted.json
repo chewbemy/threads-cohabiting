@@ -1,16 +1,6 @@
 {
-  "counter": 466,
+  "counter": 467,
   "posts": [
-    {
-      "date": "2026-11-29T19:01:19+00:00",
-      "text": "Myth: if you two eat different ways, you need two separate dinners every night.\n\nTruth: you usually just need one shared base. Cook the rice, the pasta or the roasted veg together, then let each plate get its own topping. Beans or cheese. Tofu or chicken. Hot sauce for one, none for the other.\n\nOne pot, two plates, nobody cooks twice. 🌿🧡",
-      "pillar": "food",
-      "format": "myth",
-      "product": null,
-      "community": null,
-      "thread_id": "18646319503008063",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T19:31:12+00:00",
       "text": "Holidays with birth family and chosen family? Four things to agree on early 🧡\n\n1. Who we see and for how long. Settle it before invitations pile up.\n2. Where we sleep, and a no-guilt exit: 'we're heading home tonight.'\n3. What each relative knows, and what we'd rather not explain at the table.\n4. One quiet hour a day that's just ours.\n\nChosen family is a real plan, not a leftover slot. 🏡",
@@ -5033,6 +5023,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "17949296973085364",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T17:02:24+00:00",
+      "text": "Phone charger: one per side of bed, or one shared? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Phone charger: one per side of bed, or one shared?",
+      "product": null,
+      "community": null,
+      "thread_id": "17936377188167249",
       "reply_id": null
     }
   ],
