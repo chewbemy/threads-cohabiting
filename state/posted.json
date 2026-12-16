@@ -1,16 +1,6 @@
 {
-  "counter": 458,
+  "counter": 459,
   "posts": [
-    {
-      "date": "2026-11-29T14:01:23+00:00",
-      "text": "Say this instead, for the evening after a big appointment.\n\nInstead of: \"So? What did they say? Tell me everything.\"\n\nTry: \"I'm glad you're home. Share as much or as little as you like, tonight or later. Want a hug, a snack, or a quiet sofa?\"\n\nThe first line, however loving, can feel like a quiz. The second lets the person who went set the pace. 🏡🧡",
-      "pillar": "trans_home",
-      "format": "script",
-      "product": null,
-      "community": null,
-      "thread_id": "18120883345810626",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T14:31:13+00:00",
       "text": "Myth: being out to the neighbours takes a big announcement, or total silence.\n\nTruth: it can be small and at your own pace. A wave on the stairs. \"This is my partner, Sam.\" Two mugs on the balcony.\n\nAgree together who you'll introduce each other to, and how. If a neighbour or landlord ever makes home feel unsafe, local LGBTQ+ support services can help. 🏡🧡",
@@ -5002,6 +4992,20 @@
       "community": "marriage",
       "thread_id": "18109846799369672",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T13:02:33+00:00",
+      "text": "Fridge door: magnets, notes, or completely bare? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Fridge door: magnets, notes, or completely bare?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18077210528788750",
+      "reply_id": "18087331322390226"
     }
   ],
   "ghosts": [
