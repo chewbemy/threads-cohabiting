@@ -1,16 +1,6 @@
 {
-  "counter": 460,
+  "counter": 461,
   "posts": [
-    {
-      "date": "2026-11-29T15:01:27+00:00",
-      "text": "Mini checklist for different cleaning standards 🌿\n\n1. Each name your top three \"can't ignore\" spots. Sink, bed, floor.\n2. Each name one spot you truly don't mind. No eye-rolling.\n3. Don't redo a job while your partner can see. Ask for a tweak instead.\n4. Say thanks for ordinary chores. Out loud, no tally. 🧡\n\nStandards can differ. Respect doesn't have to.",
-      "pillar": "chores",
-      "format": "checklist",
-      "product": null,
-      "community": null,
-      "thread_id": "18141977299730423",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T16:01:46+00:00",
       "text": "Friday, 9 pm. One of you snaps about a charger left unplugged. The other goes quiet. Dinner happens in polite silence. 🌿\n\nTry the redo. \"Can I try that again?\" Then say it the way you meant it: \"I'm tired, and the charger got to me. I'm not upset with you.\"\n\nA redo isn't weakness. It keeps a small snap small, before it turns into a long evening. 🧡",
@@ -5009,6 +4999,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "17916921837666634",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T14:02:34+00:00",
+      "text": "Bin night: whose turn is it, honestly? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Bin night: whose turn is it, honestly?",
+      "product": null,
+      "community": null,
+      "thread_id": "18235293640334534",
       "reply_id": null
     }
   ],
