@@ -1,16 +1,6 @@
 {
-  "counter": 467,
+  "counter": 468,
   "posts": [
-    {
-      "date": "2026-11-29T19:31:12+00:00",
-      "text": "Holidays with birth family and chosen family? Four things to agree on early 🧡\n\n1. Who we see and for how long. Settle it before invitations pile up.\n2. Where we sleep, and a no-guilt exit: 'we're heading home tonight.'\n3. What each relative knows, and what we'd rather not explain at the table.\n4. One quiet hour a day that's just ours.\n\nChosen family is a real plan, not a leftover slot. 🏡",
-      "pillar": "lgbtq_home",
-      "format": "checklist",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18213114892369726",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T20:01:28+00:00",
       "text": "Thursday, 6 pm. One of you is on the sofa, coat still on, after a week of forms, calls and explaining yourself to strangers. The other is eyeing the bins and dinner.\n\nSmall fix: agree a \"low battery\" phrase on a good day. Say it, and your partner takes the next two chores. No questions, no proof. Return the favour when it's your turn, no tally. 🏡🧡",
@@ -5038,6 +5028,20 @@
       "community": null,
       "thread_id": "17936377188167249",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T17:32:13+00:00",
+      "text": "Toothpaste: squeezed from the end, or the middle? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Toothpaste: squeezed from the end, or the middle?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18126779284946310",
+      "reply_id": "18104150753387428"
     }
   ],
   "ghosts": [
