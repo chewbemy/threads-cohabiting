@@ -1,16 +1,6 @@
 {
-  "counter": 473,
+  "counter": 474,
   "posts": [
-    {
-      "date": "2026-11-29T23:01:33+00:00",
-      "text": "Myth: if you love each other, all your money belongs in one account.\n\nTruth: how much you merge says nothing about how much you care. Plenty of couples run three pots: one shared account for rent, bills and groceries, and one personal account each.\n\nTry this: agree what the shared pot covers, decide what each of you adds on payday, and keep the rest yours, no questions asked. 🔑🏡",
-      "pillar": "money",
-      "format": "myth",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18111588215245889",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T23:31:16+00:00",
       "text": "Mini checklist for the week-three dip 🔑\n\nAround week three the glow fades and socks on the floor start to feel personal. It's common, and it passes.\n\n1. Say it out loud: \"This is the dip, not the verdict.\"\n2. Pick one irritation to raise this week. Only one.\n3. Plan one evening that isn't about the home. Go out, or see friends solo.\n4. Let \"good enough\" be fine for now. 💚",
@@ -5062,6 +5052,20 @@
       "community": null,
       "thread_id": "18205336702383269",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T20:32:22+00:00",
+      "text": "Tea towel: folded neatly, or hung over the oven door? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Tea towel: folded neatly, or hung over the oven door?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18127265710734211",
+      "reply_id": "18105899798646130"
     }
   ],
   "ghosts": [
