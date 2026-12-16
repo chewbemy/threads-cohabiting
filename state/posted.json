@@ -1,16 +1,6 @@
 {
-  "counter": 470,
+  "counter": 471,
   "posts": [
-    {
-      "date": "2026-11-29T21:01:30+00:00",
-      "text": "The two-day rule for small annoyances 🌿\n\n1. Something bugs you? Give it two days. Plenty of things fade on their own.\n2. Still there on day three? Say it while it's small: \"Tiny thing, not a crisis. Can I mention the wet towels?\"\n3. Your partner offers one thing they can try. You say thanks. Done.\n\nSmall things said early stay small. Said in month six, they show up with interest. 🧡",
-      "pillar": "communication",
-      "format": "system",
-      "product": null,
-      "community": null,
-      "thread_id": "18121656911277911",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T22:01:24+00:00",
       "text": "Common mistake: one of you becomes the keeper of all the little rituals. 🌿\n\nThe Friday film, the Sunday pancakes, the toast for good news. Soon the planner feels like a social director, and the other feels like a guest.\n\nThe fix: each of you owns one ritual. The owner picks the when and how. The other just shows up, happily. Swap every month if you like. 🧡",
@@ -5050,6 +5040,20 @@
       "community": "marriage",
       "thread_id": "18100658510196954",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T19:02:16+00:00",
+      "text": "Bread bag: twist tie, clip, or just folded? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Bread bag: twist tie, clip, or just folded?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18020126099994675",
+      "reply_id": "18121442503816430"
     }
   ],
   "ghosts": [
