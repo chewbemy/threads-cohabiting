@@ -1,16 +1,6 @@
 {
-  "counter": 465,
+  "counter": 466,
   "posts": [
-    {
-      "date": "2026-11-29T18:01:20+00:00",
-      "text": "Say this instead.\n\nInstead of: \"Why do you always do it like that?\"\n\nTry: \"We load the dishwasher differently. Want to try your way this week and mine next, then pick what works?\"\n\nThe first line makes a habit sound like a flaw. The second treats it as two methods worth testing. In the first months, most clashes are just two old routines meeting. 🏡",
-      "pillar": "first_months",
-      "format": "script",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "18211306792369610",
-      "reply_id": "18643487698044096"
-    },
     {
       "date": "2026-11-29T19:01:19+00:00",
       "text": "Myth: if you two eat different ways, you need two separate dinners every night.\n\nTruth: you usually just need one shared base. Cook the rice, the pasta or the roasted veg together, then let each plate get its own topping. Beans or cheese. Tofu or chicken. Hot sauce for one, none for the other.\n\nOne pot, two plates, nobody cooks twice. 🌿🧡",
@@ -5030,6 +5020,20 @@
       "community": null,
       "thread_id": "17929604202445958",
       "reply_id": "18224820877345659"
+    },
+    {
+      "date": "2026-12-16T16:31:57+00:00",
+      "text": "Who sings loudest while cooking when nobody's listening? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Who sings loudest while cooking when nobody's listening?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17949296973085364",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5142,6 +5146,11 @@
       "date": "2026-12-15T16:31:21+00:00",
       "text": "🧡 Takeaway night: who always does the ordering, and who swears they're not hungry, then quietly steals the last dumpling?",
       "thread_id": "18226536766345146"
+    },
+    {
+      "date": "2026-12-16T16:31:14+00:00",
+      "text": "🌿 Hot water check: who takes the longest shower in your home, and who has secretly timed it? One line, no judgment.",
+      "thread_id": "18419194426094938"
     }
   ],
   "started": "2026-11-24"
