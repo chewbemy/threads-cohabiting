@@ -1,16 +1,6 @@
 {
-  "counter": 474,
+  "counter": 475,
   "posts": [
-    {
-      "date": "2026-11-29T23:31:16+00:00",
-      "text": "Mini checklist for the week-three dip 🔑\n\nAround week three the glow fades and socks on the floor start to feel personal. It's common, and it passes.\n\n1. Say it out loud: \"This is the dip, not the verdict.\"\n2. Pick one irritation to raise this week. Only one.\n3. Plan one evening that isn't about the home. Go out, or see friends solo.\n4. Let \"good enough\" be fine for now. 💚",
-      "pillar": "first_months",
-      "format": "checklist",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "17958225753295265",
-      "reply_id": "17961033594335735"
-    },
     {
       "date": "2026-11-30T12:01:35+00:00",
       "text": "Saturday, 5 pm. Friends are coming at seven. One of you is polishing glasses, the other is counting chairs and sighing. 🌿\n\nNobody expects a showroom. Chosen family comes for you two.\n\nTry this: each pick the hosting job you enjoy, not the one that's \"expected.\" Door and drinks, or food and music. Ask guests to bring one thing. Spare chairs can be floor cushions. 🧡",
@@ -5066,6 +5056,20 @@
       "community": "marriage",
       "thread_id": "18127265710734211",
       "reply_id": "18105899798646130"
+    },
+    {
+      "date": "2026-12-16T21:02:37+00:00",
+      "text": "Ice tray: refilled, or one cube and a prayer? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Ice tray: refilled, or one cube and a prayer?",
+      "product": null,
+      "community": null,
+      "thread_id": "18121287200002716",
+      "reply_id": null
     }
   ],
   "ghosts": [
