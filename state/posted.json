@@ -1,16 +1,6 @@
 {
-  "counter": 500,
+  "counter": 501,
   "posts": [
-    {
-      "date": "2026-12-01T12:31:09+00:00",
-      "text": "Say this instead, for when one of you wants to buy something big.\n\nInstead of: \"Why do you get to decide that?\"\n\nTry: \"That's more than our usual 'tell me first' amount. Can we look at it together tonight and see where it fits this month?\"\n\nThe first line is about power. The second is about the plan, and it lets you both think before answering. 🧡🔑",
-      "pillar": "money",
-      "format": "script",
-      "product": null,
-      "community": null,
-      "thread_id": "18110098505626465",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T13:01:28+00:00",
       "text": "Myth: once the boxes are unpacked, you've moved in.\n\nTruth: boxes take a weekend. Routines take about three months. Until then, a lot of friction is just two systems learning each other. 🏡\n\nTry three dates in your phone. Day 30: note what works. Day 60: change one thing. Day 90: keep, swap or drop each system. Judge it after a full trial, not a rough Tuesday. 🌿",
@@ -5170,6 +5160,20 @@
       "community": "gay",
       "thread_id": "17949100974384431",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T22:02:43+00:00",
+      "text": "Who knows where the spare keys live? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Who knows where the spare keys live?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17961977034289111",
+      "reply_id": "18441122794149514"
     }
   ],
   "ghosts": [
