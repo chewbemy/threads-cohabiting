@@ -1,16 +1,6 @@
 {
-  "counter": 503,
+  "counter": 504,
   "posts": [
-    {
-      "date": "2026-12-01T14:01:28+00:00",
-      "text": "Tuesday, 9 pm. One of you is washing up, and the plates are very loud. 🌿\nThe other asks, \"You okay?\" \"Fine.\"\n\nTry a softer opener: \"That sounded like a loud fine. Want to tell me now, or after tea?\"\n\nChoosing the timing keeps it from feeling like an interrogation. And \"not yet, ask me in an hour\" is a perfectly good answer. 🧡",
-      "pillar": "communication",
-      "format": "story",
-      "product": null,
-      "community": "gay",
-      "thread_id": "17921311386258093",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T14:31:16+00:00",
       "text": "Two people, two ideas of \"clean.\" One sees crumbs on the counter from across the room. The other sees a counter that's perfectly fine. 🌿\n\nNeither is lazy or fussy. You just have different alarms. Try this: each name the three spots that bother you most. Both of you keep those up. The rest can be \"good enough.\"\n\nWhich spot in your home sets off your alarm? 🏡",
@@ -5182,6 +5172,20 @@
       "community": null,
       "thread_id": "17930288322204788",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T23:32:29+00:00",
+      "text": "Empty milk carton: back in the fridge, or the bin? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Empty milk carton: back in the fridge, or the bin?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18151347826605023",
+      "reply_id": "17950579236376337"
     }
   ],
   "ghosts": [
