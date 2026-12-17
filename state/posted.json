@@ -1,16 +1,6 @@
 {
-  "counter": 501,
+  "counter": 502,
   "posts": [
-    {
-      "date": "2026-12-01T13:01:28+00:00",
-      "text": "Myth: once the boxes are unpacked, you've moved in.\n\nTruth: boxes take a weekend. Routines take about three months. Until then, a lot of friction is just two systems learning each other. 🏡\n\nTry three dates in your phone. Day 30: note what works. Day 60: change one thing. Day 90: keep, swap or drop each system. Judge it after a full trial, not a rough Tuesday. 🌿",
-      "pillar": "first_months",
-      "format": "myth",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "18005293380042580",
-      "reply_id": "18113981879189721"
-    },
     {
       "date": "2026-12-01T13:31:12+00:00",
       "text": "Mini checklist for sharing a small space 🌿\n\n1. One spot that's each person's own. A chair, a desk corner, a shelf. Nobody tidies it or sits there uninvited.\n2. A door-closed signal. It means \"I'm recharging, not upset.\"\n3. Furniture and stuff. Keep, store or let go, one box at a time, no pressure.\n4. A weekly hour apart. Out of the house, or just in different rooms. 🔑",
@@ -5174,6 +5164,20 @@
       "community": null,
       "thread_id": "17961977034289111",
       "reply_id": "18441122794149514"
+    },
+    {
+      "date": "2026-12-17T22:32:17+00:00",
+      "text": "Fridge door: magnet collection, or bare and minimal? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Fridge door: magnet collection, or bare and minimal?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18057769454811868",
+      "reply_id": null
     }
   ],
   "ghosts": [
