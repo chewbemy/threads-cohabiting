@@ -1,16 +1,6 @@
 {
-  "counter": 502,
+  "counter": 503,
   "posts": [
-    {
-      "date": "2026-12-01T13:31:12+00:00",
-      "text": "Mini checklist for sharing a small space 🌿\n\n1. One spot that's each person's own. A chair, a desk corner, a shelf. Nobody tidies it or sits there uninvited.\n2. A door-closed signal. It means \"I'm recharging, not upset.\"\n3. Furniture and stuff. Keep, store or let go, one box at a time, no pressure.\n4. A weekly hour apart. Out of the house, or just in different rooms. 🔑",
-      "pillar": "space",
-      "format": "checklist",
-      "product": null,
-      "community": null,
-      "thread_id": "18508003984100223",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T14:01:28+00:00",
       "text": "Tuesday, 9 pm. One of you is washing up, and the plates are very loud. 🌿\nThe other asks, \"You okay?\" \"Fine.\"\n\nTry a softer opener: \"That sounded like a loud fine. Want to tell me now, or after tea?\"\n\nChoosing the timing keeps it from feeling like an interrogation. And \"not yet, ask me in an hour\" is a perfectly good answer. 🧡",
@@ -5177,6 +5167,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18057769454811868",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T23:02:33+00:00",
+      "text": "Cold feet in bed: who gets warmed up first? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Cold feet in bed: who gets warmed up first?",
+      "product": null,
+      "community": null,
+      "thread_id": "17930288322204788",
       "reply_id": null
     }
   ],
