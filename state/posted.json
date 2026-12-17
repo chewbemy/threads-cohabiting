@@ -1,16 +1,6 @@
 {
-  "counter": 483,
+  "counter": 484,
   "posts": [
-    {
-      "date": "2026-11-30T16:01:47+00:00",
-      "text": "Plenty of couples inherit a script for who cooks, who fixes things, who calls the relatives. Build a home without one and every job is an open question. That's freedom, and also a lot of deciding. 🔑\n\nTry noticing which jobs you drifted into and which you actually chose. Drifting isn't wrong. It just deserves a second look.\n\nWhich job in your home did you pick on purpose? 🧡",
-      "pillar": "lgbtq_home",
-      "format": "question",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "17915351373560771",
-      "reply_id": "18112972409104812"
-    },
     {
       "date": "2026-11-30T16:31:16+00:00",
       "text": "Where do your keys live? In the first months, the entrance is where two sets of habits collide. Coat on a chair, post on the stairs, a frantic search at 8 am. 🔑\n\nTiny system: the landing spot\n\n1. One hook and one small tray each, for keys and wallet.\n2. One shared basket for post. Empty it every Sunday.\n3. Expect slips for a few weeks. Habits take time to move house too. 🧡",
@@ -5102,6 +5092,20 @@
       "community": null,
       "thread_id": "18003742709824821",
       "reply_id": "18121010078019722"
+    },
+    {
+      "date": "2026-12-17T13:32:18+00:00",
+      "text": "Sofa cushions: plumped up, or flattened for good? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Sofa cushions: plumped up, or flattened for good?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17997072156067933",
+      "reply_id": null
     }
   ],
   "ghosts": [
