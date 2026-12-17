@@ -1,16 +1,6 @@
 {
-  "counter": 499,
+  "counter": 500,
   "posts": [
-    {
-      "date": "2026-12-01T12:01:29+00:00",
-      "text": "Common mistake: one of you quietly hides the signs of \"us\" before a visitor arrives. Photos in a drawer, one toothbrush in a cupboard. 🏡\n\nSometimes that's a fair, safe choice. Just make it together, not in a last-minute panic. Agree what stays out and what can move, and put it all back after they leave. Home should feel like yours again by bedtime. 🧡",
-      "pillar": "lgbtq_home",
-      "format": "mistake",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18043807454839219",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T12:31:09+00:00",
       "text": "Say this instead, for when one of you wants to buy something big.\n\nInstead of: \"Why do you get to decide that?\"\n\nTry: \"That's more than our usual 'tell me first' amount. Can we look at it together tonight and see where it fits this month?\"\n\nThe first line is about power. The second is about the plan, and it lets you both think before answering. 🧡🔑",
@@ -5165,6 +5155,20 @@
       "product": null,
       "community": null,
       "thread_id": "17935045782440555",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T21:32:32+00:00",
+      "text": "Sunday morning: lie-in, or up with the birds? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Sunday morning: lie-in, or up with the birds?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17949100974384431",
       "reply_id": null
     }
   ],
