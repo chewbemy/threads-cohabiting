@@ -1,16 +1,6 @@
 {
-  "counter": 514,
+  "counter": 515,
   "posts": [
-    {
-      "date": "2026-12-01T19:31:15+00:00",
-      "text": "Say this instead, for when a tiny win goes unnoticed 🏡\n\nInstead of: \"Does anyone notice what I do around here?\"\n\nTry: \"I finally sent that email I'd been avoiding. Can we do a mini celebration? Tea on the sofa counts.\"\n\nThe first line is a complaint dressed up as a question. The second asks for a cheer and gives your partner an easy way to give one. 💚",
-      "pillar": "rituals",
-      "format": "script",
-      "product": null,
-      "community": null,
-      "thread_id": "18112376795262216",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T20:01:31+00:00",
       "text": "Myth: when you move in, you owe your landlord and neighbours a proper coming-out talk.\n\nTruth: you choose how much to share, and when. \"My partner and I just moved in\" is friendly and complete. Say it out loud once together, so it comes easily on the stairs. 🔑\n\nIf you're unsure about safety or tenant rights, a local LGBTQ+ service can advise. 🧡",
@@ -5225,6 +5215,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "17968574814216887",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T17:03:43+00:00",
+      "text": "Dishwasher loaded: plates facing in, or anyhow? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Dishwasher loaded: plates facing in, or anyhow?",
+      "product": null,
+      "community": null,
+      "thread_id": "17999663046050719",
       "reply_id": null
     }
   ],
