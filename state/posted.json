@@ -1,16 +1,6 @@
 {
-  "counter": 504,
+  "counter": 505,
   "posts": [
-    {
-      "date": "2026-12-01T14:31:16+00:00",
-      "text": "Two people, two ideas of \"clean.\" One sees crumbs on the counter from across the room. The other sees a counter that's perfectly fine. 🌿\n\nNeither is lazy or fussy. You just have different alarms. Try this: each name the three spots that bother you most. Both of you keep those up. The rest can be \"good enough.\"\n\nWhich spot in your home sets off your alarm? 🏡",
-      "pillar": "chores",
-      "format": "question",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18134314915856576",
-      "reply_id": "18113753848921773"
-    },
     {
       "date": "2026-12-01T15:01:25+00:00",
       "text": "Tiny system for coffee in bed, even on busy mornings 🌿\n\n1. Take turns. One of you makes both cups on odd days, the other on even days. No keeping score.\n2. Ten minutes, phones left in another room. Talk, or just sit.\n3. Short on time? Shrink it to five. A smaller ritual still counts.\n\nIt costs almost nothing, and it says: we start the day together. 🧡",
@@ -5186,6 +5176,20 @@
       "community": "gay",
       "thread_id": "18151347826605023",
       "reply_id": "17950579236376337"
+    },
+    {
+      "date": "2026-12-18T12:02:41+00:00",
+      "text": "Bins night: who remembers to take them out? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Bins night: who remembers to take them out?",
+      "product": null,
+      "community": null,
+      "thread_id": "18137377264745451",
+      "reply_id": null
     }
   ],
   "ghosts": [
