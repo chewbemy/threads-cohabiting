@@ -1,16 +1,6 @@
 {
-  "counter": 515,
+  "counter": 516,
   "posts": [
-    {
-      "date": "2026-12-01T20:01:31+00:00",
-      "text": "Myth: when you move in, you owe your landlord and neighbours a proper coming-out talk.\n\nTruth: you choose how much to share, and when. \"My partner and I just moved in\" is friendly and complete. Say it out loud once together, so it comes easily on the stairs. 🔑\n\nIf you're unsure about safety or tenant rights, a local LGBTQ+ service can advise. 🧡",
-      "pillar": "lgbtq_home",
-      "format": "myth",
-      "product": null,
-      "community": "gay",
-      "thread_id": "17938410750143300",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T20:31:14+00:00",
       "text": "Mini checklist for eating together 🏡\n\n1. Food facts. Allergies, hard no's, diets. Say them plainly and without eye-rolling.\n2. Cook or clean. Whoever cooks doesn't wash up. Swap nights when life gets messy.\n3. One base, two toppings. Different diets can share the same rice, pasta or soup.\n4. Two cheap go-to dinners each. Save them in your phone for tired nights. 🧡",
@@ -5230,6 +5220,20 @@
       "community": null,
       "thread_id": "17999663046050719",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T17:32:33+00:00",
+      "text": "Hot water: who used it all up this morning? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Hot water: who used it all up this morning?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18021628478748773",
+      "reply_id": "17969852793214922"
     }
   ],
   "ghosts": [
