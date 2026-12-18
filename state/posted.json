@@ -1,16 +1,6 @@
 {
-  "counter": 508,
+  "counter": 509,
   "posts": [
-    {
-      "date": "2026-12-01T16:31:18+00:00",
-      "text": "Myth: an affirming home just happens once you live together.\n\nTruth: it's built in small, boring ways. Agree which name goes on the door, the post and the shared calendar, and who may open what. Rules differ by place, so check local resources. 🏡\n\nThen decide how you'll handle a visitor who gets a name wrong. A calm line, ready in advance, means neither of you improvises while tense. 🧡",
-      "pillar": "trans_home",
-      "format": "myth",
-      "product": null,
-      "community": null,
-      "thread_id": "17892461250478647",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T17:01:28+00:00",
       "text": "Mini checklist for the first month of shared bills 🏡\n\n1. Write every regular cost in one list: rent, power, internet. Add due dates and who pays.\n2. A 20-minute money chat each month. Same slot, tea included.\n3. One shared goal, like a trip or a better mattress, with a rough date.\n4. What happens to leftovers in the shared pot. Decide it before there are any. 💚",
@@ -5201,6 +5191,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18501986227107936",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T14:02:37+00:00",
+      "text": "Toothpaste: squeezed from the end, or the middle? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Toothpaste: squeezed from the end, or the middle?",
+      "product": null,
+      "community": null,
+      "thread_id": "18117425837237551",
       "reply_id": null
     }
   ],
