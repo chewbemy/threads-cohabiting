@@ -1,19 +1,6 @@
 {
-  "counter": 524,
+  "counter": 525,
   "posts": [
-    {
-      "date": "2026-12-02T12:33:18+00:00",
-      "text": "Blanket hog or thermostat fighter? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "TEXT",
-      "figure": null,
-      "card": "Blanket hog or thermostat fighter?",
-      "product": null,
-      "community": null,
-      "thread_id": "18102639551100250",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T13:02:21+00:00",
       "text": "Do you fold towels in thirds or halves? 🧡",
@@ -5266,6 +5253,20 @@
       "community": "gay",
       "thread_id": "18388957990238326",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T22:02:49+00:00",
+      "text": "Hairs in the plughole: who unclogs it? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Hairs in the plughole: who unclogs it?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18651822988026790",
+      "reply_id": "17879756631594160"
     }
   ],
   "ghosts": [
