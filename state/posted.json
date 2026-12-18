@@ -1,16 +1,6 @@
 {
-  "counter": 505,
+  "counter": 506,
   "posts": [
-    {
-      "date": "2026-12-01T15:01:25+00:00",
-      "text": "Tiny system for coffee in bed, even on busy mornings 🌿\n\n1. Take turns. One of you makes both cups on odd days, the other on even days. No keeping score.\n2. Ten minutes, phones left in another room. Talk, or just sit.\n3. Short on time? Shrink it to five. A smaller ritual still counts.\n\nIt costs almost nothing, and it says: we start the day together. 🧡",
-      "pillar": "rituals",
-      "format": "system",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "17925594108449841",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T15:31:16+00:00",
       "text": "Common mistake: planning seven dinners for seven nights. 🌿\n\nBy Wednesday one of you is tired, a meeting runs late, and the plan starts to feel like failed homework.\n\nThe fix: plan five. Keep one night for leftovers and one for \"easy, no rules.\" Shop for five, and the week can bend without breaking. 🧡",
@@ -5189,6 +5179,20 @@
       "product": null,
       "community": null,
       "thread_id": "18137377264745451",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T12:32:15+00:00",
+      "text": "Who falls asleep first during the film? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Who falls asleep first during the film?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17933873469182733",
       "reply_id": null
     }
   ],
