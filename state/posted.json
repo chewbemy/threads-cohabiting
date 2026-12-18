@@ -1,16 +1,6 @@
 {
-  "counter": 521,
+  "counter": 522,
   "posts": [
-    {
-      "date": "2026-12-01T23:01:27+00:00",
-      "text": "Say this instead, for when the sink is full and you're running low 🌿\n\nInstead of: \"I've done the dishes three nights in a row.\"\n\nTry: \"I'm wiped this week. Can you take the kitchen tonight? I'll take it back Thursday.\"\n\nThe first line starts a tally and invites one back. The second asks for what you need and gives it an end date. 🏡",
-      "pillar": "chores",
-      "format": "script",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "17981287149168205",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T23:31:10+00:00",
       "text": "Myth: if you love each other, you shouldn't need time apart. 🏡\n\nTruth: needing space is upkeep, not distance. The trick is to say it with an end time.\n\n\"I'm going to read in the other room until eight. Then let's cook together.\"\n\nNow your partner knows it isn't about them, and knows when you're back. 🌿",
@@ -5254,6 +5244,20 @@
       "community": null,
       "thread_id": "18139189852673781",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T20:32:27+00:00",
+      "text": "Remote control: always lost, or glued to one hand? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Remote control: always lost, or glued to one hand?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "17982105300179067",
+      "reply_id": "18654390397004514"
     }
   ],
   "ghosts": [
