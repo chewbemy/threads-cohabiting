@@ -1,16 +1,6 @@
 {
-  "counter": 506,
+  "counter": 507,
   "posts": [
-    {
-      "date": "2026-12-01T15:31:16+00:00",
-      "text": "Common mistake: planning seven dinners for seven nights. 🌿\n\nBy Wednesday one of you is tired, a meeting runs late, and the plan starts to feel like failed homework.\n\nThe fix: plan five. Keep one night for leftovers and one for \"easy, no rules.\" Shop for five, and the week can bend without breaking. 🧡",
-      "pillar": "food",
-      "format": "mistake",
-      "product": null,
-      "community": null,
-      "thread_id": "17884832967630897",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T16:01:44+00:00",
       "text": "Say this instead, for when one of you is more out than the other 🌿\n\nInstead of: \"Why are you still hiding us from your family?\"\n\nTry: \"I want to feel included, and I know the pace is yours. What feels okay this visit, and what's a not-yet?\"\n\nThe first line is an accusation. The second respects the pace and leaves room for a plan. Safety comes first, always. 🧡",
@@ -5194,6 +5184,20 @@
       "community": "marriage",
       "thread_id": "17933873469182733",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T13:02:28+00:00",
+      "text": "Fridge: leftovers labelled, or mystery containers? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Fridge: leftovers labelled, or mystery containers?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18123562529098010",
+      "reply_id": "18065294669802607"
     }
   ],
   "ghosts": [
