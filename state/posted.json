@@ -1,16 +1,6 @@
 {
-  "counter": 509,
+  "counter": 510,
   "posts": [
-    {
-      "date": "2026-12-01T17:01:28+00:00",
-      "text": "Mini checklist for the first month of shared bills 🏡\n\n1. Write every regular cost in one list: rent, power, internet. Add due dates and who pays.\n2. A 20-minute money chat each month. Same slot, tea included.\n3. One shared goal, like a trip or a better mattress, with a rough date.\n4. What happens to leftovers in the shared pot. Decide it before there are any. 💚",
-      "pillar": "money",
-      "format": "checklist",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18153080950486403",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T17:31:18+00:00",
       "text": "Thursday, 10:40 pm. One of you is in bed with the lamp on, pretending to read. The other is on the sofa, pretending not to notice the time. Both think the other is a little annoyed. 🏡\n\nNobody warns you about bedtime clashes.\n\nTry this: pick two nights a week to go to bed together. On the other nights, share a two-minute goodnight first, then each do your own thing. 💚",
@@ -5206,6 +5196,20 @@
       "community": null,
       "thread_id": "18117425837237551",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T14:32:14+00:00",
+      "text": "Pen for the shopping list: always there, or never found? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Pen for the shopping list: always there, or never found?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18165239233503159",
+      "reply_id": "18163923172502974"
     }
   ],
   "ghosts": [
