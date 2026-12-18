@@ -1,16 +1,6 @@
 {
-  "counter": 518,
+  "counter": 519,
   "posts": [
-    {
-      "date": "2026-12-01T21:31:18+00:00",
-      "text": "Some days the outside world asks one or both of you to explain, correct and wait. Forms, phone calls, kind people who still get it wrong. 🌿\n\nTry making home a no-explaining zone. After a heavy day, the first hour is quiet. No debriefs unless one of you wants to. Lamp low, tea on.\n\nWhat's one small thing in your home that lets you both feel fully yourselves? 🧡",
-      "pillar": "trans_home",
-      "format": "question",
-      "product": null,
-      "community": null,
-      "thread_id": "17987685762131854",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T22:01:27+00:00",
       "text": "Tiny system for when a talk heats up 🌿\n\n1. Pick a pause word in a calm moment. Something silly works, like \"pineapple.\"\n2. Whoever says it also names a return time. \"Back at 8:30.\" Not \"later,\" and never \"forget it.\"\n3. When you're back, each say what you heard before you reply.\n\nA pause isn't walking away. It's how you stay in the talk. 🧡",
@@ -5242,6 +5232,20 @@
       "community": "marriage",
       "thread_id": "18029929037938840",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T19:02:33+00:00",
+      "text": "Tea bag: squeezed dry, or left swimming? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Tea bag: squeezed dry, or left swimming?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17981694324165081",
+      "reply_id": "18104752667559810"
     }
   ],
   "ghosts": [
