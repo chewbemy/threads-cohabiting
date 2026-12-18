@@ -1,16 +1,6 @@
 {
-  "counter": 513,
+  "counter": 514,
   "posts": [
-    {
-      "date": "2026-12-01T19:01:29+00:00",
-      "text": "Common mistake: quietly redoing a job your partner already finished.\n\nThe dishwasher gets reloaded, the towels get refolded. Nobody says a word, but the message lands: not good enough.\n\nThe fix: name the one or two things that truly matter (\"pans go on the bottom rack\") and let the rest be theirs. Done their way still counts as done. 🏡🌿",
-      "pillar": "chores",
-      "format": "mistake",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "17943184659402584",
-      "reply_id": "17868585516693947"
-    },
     {
       "date": "2026-12-01T19:31:15+00:00",
       "text": "Say this instead, for when a tiny win goes unnoticed 🏡\n\nInstead of: \"Does anyone notice what I do around here?\"\n\nTry: \"I finally sent that email I'd been avoiding. Can we do a mini celebration? Tea on the sofa counts.\"\n\nThe first line is a complaint dressed up as a question. The second asks for a cheer and gives your partner an easy way to give one. 💚",
@@ -5222,6 +5212,20 @@
       "community": null,
       "thread_id": "17985256578160718",
       "reply_id": "17892761052623014"
+    },
+    {
+      "date": "2026-12-18T16:32:41+00:00",
+      "text": "Who answers the door when the doorbell rings? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Who answers the door when the doorbell rings?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17968574814216887",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5344,6 +5348,11 @@
       "date": "2026-12-17T16:31:20+00:00",
       "text": "Who always says 'five more minutes' before leaving, and who has been standing by the door with their shoes on since 8:40? One line is plenty. 💚",
       "thread_id": "18184416817444099"
+    },
+    {
+      "date": "2026-12-18T16:31:55+00:00",
+      "text": "Toothpaste tube: rolled neatly from the bottom, or squeezed from the middle like it owes you money? Who's the squeezer? One line is plenty. 🔑",
+      "thread_id": "18137799058776012"
     }
   ],
   "started": "2026-11-24"
