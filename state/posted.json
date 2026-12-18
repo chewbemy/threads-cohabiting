@@ -1,16 +1,6 @@
 {
-  "counter": 523,
+  "counter": 524,
   "posts": [
-    {
-      "date": "2026-12-02T12:01:25+00:00",
-      "text": "Mini checklist for little rituals worth agreeing on early 🌿\n\n1. One daily touchpoint. Coffee, a walk, a goodnight chat. Pick something that takes ten minutes or less.\n2. One screen-free meal a week. Phones in another room, music on.\n3. A tiny-win habit. When something small goes right, say it out loud.\n4. A swap rule. If a ritual starts to feel like a chore, change it without guilt. 🧡",
-      "pillar": "rituals",
-      "format": "checklist",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18125655244953692",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T12:33:18+00:00",
       "text": "Blanket hog or thermostat fighter? 🌿",
@@ -5261,6 +5251,20 @@
       "product": null,
       "community": null,
       "thread_id": "18116984288220687",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T21:32:24+00:00",
+      "text": "Curtains: drawn at dusk, or open till bedtime? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Curtains: drawn at dusk, or open till bedtime?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18388957990238326",
       "reply_id": null
     }
   ],
