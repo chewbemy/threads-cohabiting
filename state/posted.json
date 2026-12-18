@@ -1,16 +1,6 @@
 {
-  "counter": 511,
+  "counter": 512,
   "posts": [
-    {
-      "date": "2026-12-01T18:01:22+00:00",
-      "text": "Annoyances are easiest to raise when they're small. \"The cupboard door was left open again, and it bugs me a little.\" Said lightly, on the day, it's just information. 🌿\n\nWait three months and that same sentence arrives with every open door you've silently counted. Now it sounds like a verdict.\n\nWhat's the smallest thing you ever raised that turned out to be easy? 🧡",
-      "pillar": "communication",
-      "format": "question",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18064688324798017",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T18:31:15+00:00",
       "text": "Tiny system for different wake-up times 🏡\n\nOne of you is up at six. The other wants every last minute of sleep.\n\n1. The night before, leave the early riser's clothes, charger and shoes outside the bedroom.\n2. Get ready in another room, with low light and the door nearly shut.\n3. When the sleeper gets up, start with a proper hello before any news or tasks. 💚",
@@ -5213,6 +5203,20 @@
       "product": null,
       "community": null,
       "thread_id": "18122446262017499",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T15:32:11+00:00",
+      "text": "Odd socks after laundry: who keeps the strays? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Odd socks after laundry: who keeps the strays?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18139542031798281",
       "reply_id": null
     }
   ],
