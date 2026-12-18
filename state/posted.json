@@ -1,16 +1,6 @@
 {
-  "counter": 520,
+  "counter": 521,
   "posts": [
-    {
-      "date": "2026-12-01T22:31:16+00:00",
-      "text": "Common mistake: reading the week-three dip as a verdict on the move.\n\nThe buzz fades, the boxes are still half full, and everything feels louder. That's normal, not a sign you chose wrong.\n\nThe fix: name it out loud. \"This is the dip.\" Then plan one small treat for the weekend, like a walk or a takeaway you both pick. Give it a few more weeks before you judge. 🌿🧡",
-      "pillar": "first_months",
-      "format": "mistake",
-      "product": null,
-      "community": null,
-      "thread_id": "17938250994145907",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T23:01:27+00:00",
       "text": "Say this instead, for when the sink is full and you're running low 🌿\n\nInstead of: \"I've done the dishes three nights in a row.\"\n\nTry: \"I'm wiped this week. Can you take the kitchen tonight? I'll take it back Thursday.\"\n\nThe first line starts a tally and invites one back. The second asks for what you need and gives it an end date. 🏡",
@@ -5249,6 +5239,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18137847079774825",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T20:02:38+00:00",
+      "text": "Hand towel: folded neatly, or a crumpled hero? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Hand towel: folded neatly, or a crumpled hero?",
+      "product": null,
+      "community": null,
+      "thread_id": "18139189852673781",
       "reply_id": null
     }
   ],
