@@ -1,19 +1,6 @@
 {
-  "counter": 526,
+  "counter": 527,
   "posts": [
-    {
-      "date": "2026-12-02T13:31:56+00:00",
-      "text": "Socks left on the floor: yes or absolutely not? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Socks left on the floor: yes or absolutely not?",
-      "product": null,
-      "community": null,
-      "thread_id": "17923317681496064",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T14:02:30+00:00",
       "text": "Which is worse: cold tea or a lukewarm shower? 🌿",
@@ -5267,6 +5254,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18140332237658437",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T23:02:36+00:00",
+      "text": "Who names the appliances in your home? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Who names the appliances in your home?",
+      "product": null,
+      "community": null,
+      "thread_id": "18108731993375904",
       "reply_id": null
     }
   ],
