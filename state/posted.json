@@ -1,19 +1,6 @@
 {
-  "counter": 525,
+  "counter": 526,
   "posts": [
-    {
-      "date": "2026-12-02T13:02:21+00:00",
-      "text": "Do you fold towels in thirds or halves? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Do you fold towels in thirds or halves?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "18117728411166566",
-      "reply_id": "18134433713497923"
-    },
     {
       "date": "2026-12-02T13:31:56+00:00",
       "text": "Socks left on the floor: yes or absolutely not? 🧡",
@@ -5267,6 +5254,20 @@
       "community": null,
       "thread_id": "18651822988026790",
       "reply_id": "17879756631594160"
+    },
+    {
+      "date": "2026-12-18T22:32:16+00:00",
+      "text": "What's the one snack you'd never share? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "What's the one snack you'd never share?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18140332237658437",
+      "reply_id": null
     }
   ],
   "ghosts": [
