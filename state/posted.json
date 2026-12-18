@@ -1,16 +1,6 @@
 {
-  "counter": 512,
+  "counter": 513,
   "posts": [
-    {
-      "date": "2026-12-01T18:31:15+00:00",
-      "text": "Tiny system for different wake-up times 🏡\n\nOne of you is up at six. The other wants every last minute of sleep.\n\n1. The night before, leave the early riser's clothes, charger and shoes outside the bedroom.\n2. Get ready in another room, with low light and the door nearly shut.\n3. When the sleeper gets up, start with a proper hello before any news or tasks. 💚",
-      "pillar": "space",
-      "format": "system",
-      "product": null,
-      "community": null,
-      "thread_id": "17979332106173385",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T19:01:29+00:00",
       "text": "Common mistake: quietly redoing a job your partner already finished.\n\nThe dishwasher gets reloaded, the towels get refolded. Nobody says a word, but the message lands: not good enough.\n\nThe fix: name the one or two things that truly matter (\"pans go on the bottom rack\") and let the rest be theirs. Done their way still counts as done. 🏡🌿",
@@ -5218,6 +5208,20 @@
       "community": "gay",
       "thread_id": "18139542031798281",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T16:02:49+00:00",
+      "text": "Phone charger: always in the wall, or always missing? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Phone charger: always in the wall, or always missing?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17985256578160718",
+      "reply_id": "17892761052623014"
     }
   ],
   "ghosts": [
