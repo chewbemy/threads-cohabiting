@@ -1,16 +1,6 @@
 {
-  "counter": 510,
+  "counter": 511,
   "posts": [
-    {
-      "date": "2026-12-01T17:31:18+00:00",
-      "text": "Thursday, 10:40 pm. One of you is in bed with the lamp on, pretending to read. The other is on the sofa, pretending not to notice the time. Both think the other is a little annoyed. 🏡\n\nNobody warns you about bedtime clashes.\n\nTry this: pick two nights a week to go to bed together. On the other nights, share a two-minute goodnight first, then each do your own thing. 💚",
-      "pillar": "first_months",
-      "format": "story",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "17909877429604998",
-      "reply_id": "18135297082761322"
-    },
     {
       "date": "2026-12-01T18:01:22+00:00",
       "text": "Annoyances are easiest to raise when they're small. \"The cupboard door was left open again, and it bugs me a little.\" Said lightly, on the day, it's just information. 🌿\n\nWait three months and that same sentence arrives with every open door you've silently counted. Now it sounds like a verdict.\n\nWhat's the smallest thing you ever raised that turned out to be easy? 🧡",
@@ -5210,6 +5200,20 @@
       "community": "marriage",
       "thread_id": "18165239233503159",
       "reply_id": "18163923172502974"
+    },
+    {
+      "date": "2026-12-18T15:02:40+00:00",
+      "text": "Kitchen music: silent, radio, or dancing alone? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Kitchen music: silent, radio, or dancing alone?",
+      "product": null,
+      "community": null,
+      "thread_id": "18122446262017499",
+      "reply_id": null
     }
   ],
   "ghosts": [
