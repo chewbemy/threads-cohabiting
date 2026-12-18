@@ -1,16 +1,6 @@
 {
-  "counter": 517,
+  "counter": 518,
   "posts": [
-    {
-      "date": "2026-12-01T21:01:32+00:00",
-      "text": "Saturday, 11 am. One of you is scrolling the bank app and goes quiet. \"Did we know we pay for two music plans?\" 🌿\n\nNobody did. When two lives merge, both keep their old sign-ups.\n\nTry a ten-minute sweep. List every monthly charge. Each say keep, cancel or \"what is that?\" Add renewal dates to the shared calendar. Duplicates are just clutter, not a character flaw. 🔑",
-      "pillar": "money",
-      "format": "story",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18124395982989191",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T21:31:18+00:00",
       "text": "Some days the outside world asks one or both of you to explain, correct and wait. Forms, phone calls, kind people who still get it wrong. 🌿\n\nTry making home a no-explaining zone. After a heavy day, the first hour is quiet. No debriefs unless one of you wants to. Lamp low, tea on.\n\nWhat's one small thing in your home that lets you both feel fully yourselves? 🧡",
@@ -5237,6 +5227,20 @@
       "product": null,
       "community": null,
       "thread_id": "18172760314468739",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T18:32:28+00:00",
+      "text": "Umbrella by the door: always there, or borrowed forever? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Umbrella by the door: always there, or borrowed forever?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18029929037938840",
       "reply_id": null
     }
   ],
