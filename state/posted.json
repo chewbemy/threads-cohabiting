@@ -1,19 +1,6 @@
 {
-  "counter": 535,
+  "counter": 536,
   "posts": [
-    {
-      "date": "2026-12-02T18:02:21+00:00",
-      "text": "Do you say goodnight before or after brushing teeth? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Do you say goodnight before or after brushing teeth?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18118670489601776",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T18:32:26+00:00",
       "text": "Last drop of milk: finish it, or tell them? 💚",
@@ -5276,6 +5263,20 @@
       "product": null,
       "community": null,
       "thread_id": "17929614420452383",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T15:32:10+00:00",
+      "text": "Shower songs: belted out loud, or only when alone? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Shower songs: belted out loud, or only when alone?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18037857158910722",
       "reply_id": null
     }
   ],
