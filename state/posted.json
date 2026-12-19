@@ -1,19 +1,6 @@
 {
-  "counter": 537,
+  "counter": 538,
   "posts": [
-    {
-      "date": "2026-12-02T19:02:15+00:00",
-      "text": "Who spots the empty toilet roll first? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Who spots the empty toilet roll first?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "18353292661268018",
-      "reply_id": "18017704919988317"
-    },
     {
       "date": "2026-12-02T19:32:09+00:00",
       "text": "Bin bag: change it now, or wait until it splits? 🏡",
@@ -5279,6 +5266,20 @@
       "community": null,
       "thread_id": "18110199770199299",
       "reply_id": "18113520737193843"
+    },
+    {
+      "date": "2026-12-19T16:32:17+00:00",
+      "text": "Junk drawer: tidy treasure chest, or battery graveyard? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Junk drawer: tidy treasure chest, or battery graveyard?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18041369786891729",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5406,6 +5407,11 @@
       "date": "2026-12-18T16:31:55+00:00",
       "text": "Toothpaste tube: rolled neatly from the bottom, or squeezed from the middle like it owes you money? Who's the squeezer? One line is plenty. 🔑",
       "thread_id": "18137799058776012"
+    },
+    {
+      "date": "2026-12-19T16:31:25+00:00",
+      "text": "Which hoodie has quietly become shared property in your home, and whose was it first? One line is plenty. 🧡",
+      "thread_id": "18086069060751718"
     }
   ],
   "started": "2026-11-24"
