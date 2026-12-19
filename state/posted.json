@@ -1,19 +1,6 @@
 {
-  "counter": 550,
+  "counter": 551,
   "posts": [
-    {
-      "date": "2026-12-03T13:32:13+00:00",
-      "text": "Duvet: tucked in tight or wild and loose? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Duvet: tucked in tight or wild and loose?",
-      "product": null,
-      "community": null,
-      "thread_id": "18150077740573894",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T14:02:22+00:00",
       "text": "Pillow: one each, or sharing one lumpy favourite? 🧡",
@@ -5291,6 +5278,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18141472702729031",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T23:02:19+00:00",
+      "text": "Toothpaste: squeezed from the end or the middle? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Toothpaste: squeezed from the end or the middle?",
+      "product": null,
+      "community": null,
+      "thread_id": "18127803802941048",
       "reply_id": null
     }
   ],
