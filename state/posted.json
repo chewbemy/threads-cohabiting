@@ -1,19 +1,6 @@
 {
-  "counter": 528,
+  "counter": 529,
   "posts": [
-    {
-      "date": "2026-12-02T14:32:19+00:00",
-      "text": "Who always finds the TV remote? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Who always finds the TV remote?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18095018927230220",
-      "reply_id": "18106473437170056"
-    },
     {
       "date": "2026-12-02T15:02:21+00:00",
       "text": "Shoes off at the door, or shoes stay on? 🏡",
@@ -5270,6 +5257,20 @@
       "community": "gay",
       "thread_id": "17980551768138559",
       "reply_id": "18187809082437169"
+    },
+    {
+      "date": "2026-12-19T12:02:27+00:00",
+      "text": "Windowsill plant: thriving, or on life support? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Windowsill plant: thriving, or on life support?",
+      "product": null,
+      "community": null,
+      "thread_id": "18388910131244858",
+      "reply_id": null
     }
   ],
   "ghosts": [
