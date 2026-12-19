@@ -1,19 +1,6 @@
 {
-  "counter": 534,
+  "counter": 535,
   "posts": [
-    {
-      "date": "2026-12-02T17:32:09+00:00",
-      "text": "Who wins the bathroom mirror at 7 am? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Who wins the bathroom mirror at 7 am?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18011588361007102",
-      "reply_id": "18098112212163028"
-    },
     {
       "date": "2026-12-02T18:02:21+00:00",
       "text": "Do you say goodnight before or after brushing teeth? 🌿",
@@ -5276,6 +5263,20 @@
       "community": "marriage",
       "thread_id": "18657490348059126",
       "reply_id": "18184706806443770"
+    },
+    {
+      "date": "2026-12-19T15:02:29+00:00",
+      "text": "Mugs: one favourite each, or a shared cupboard? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Mugs: one favourite each, or a shared cupboard?",
+      "product": null,
+      "community": null,
+      "thread_id": "17929614420452383",
+      "reply_id": null
     }
   ],
   "ghosts": [
