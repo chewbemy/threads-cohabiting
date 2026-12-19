@@ -1,19 +1,6 @@
 {
-  "counter": 536,
+  "counter": 537,
   "posts": [
-    {
-      "date": "2026-12-02T18:32:26+00:00",
-      "text": "Last drop of milk: finish it, or tell them? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Last drop of milk: finish it, or tell them?",
-      "product": null,
-      "community": null,
-      "thread_id": "17908786266355678",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T19:02:15+00:00",
       "text": "Who spots the empty toilet roll first? 🌿",
@@ -5278,6 +5265,20 @@
       "community": "gay",
       "thread_id": "18037857158910722",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T16:02:30+00:00",
+      "text": "Bedtime: who turns the lights off last? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Bedtime: who turns the lights off last?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18110199770199299",
+      "reply_id": "18113520737193843"
     }
   ],
   "ghosts": [
