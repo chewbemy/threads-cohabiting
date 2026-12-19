@@ -1,19 +1,6 @@
 {
-  "counter": 539,
+  "counter": 540,
   "posts": [
-    {
-      "date": "2026-12-02T20:02:20+00:00",
-      "text": "Who orders the takeaway when nobody wants to cook? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Who orders the takeaway when nobody wants to cook?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18224100724344743",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T20:32:09+00:00",
       "text": "Sunday night: takeaway, leftovers, or a brave new recipe? 🧡",
@@ -5281,6 +5268,20 @@
       "community": null,
       "thread_id": "18133399669843169",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T17:32:22+00:00",
+      "text": "Supermarket: list in hand, or wing it? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Supermarket: list in hand, or wing it?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18134199818316114",
+      "reply_id": "17985114866917318"
     }
   ],
   "ghosts": [
