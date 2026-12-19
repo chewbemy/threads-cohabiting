@@ -1,19 +1,6 @@
 {
-  "counter": 533,
+  "counter": 534,
   "posts": [
-    {
-      "date": "2026-12-02T17:02:26+00:00",
-      "text": "Do you sleep with the window open or shut? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Do you sleep with the window open or shut?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18131141029847466",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T17:32:09+00:00",
       "text": "Who wins the bathroom mirror at 7 am? 🏡",
@@ -5275,6 +5262,20 @@
       "community": null,
       "thread_id": "17892599124691481",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T14:32:13+00:00",
+      "text": "Sofa seat: same spot always, or musical chairs? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Sofa seat: same spot always, or musical chairs?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18657490348059126",
+      "reply_id": "18184706806443770"
     }
   ],
   "ghosts": [
