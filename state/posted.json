@@ -1,19 +1,6 @@
 {
-  "counter": 551,
+  "counter": 552,
   "posts": [
-    {
-      "date": "2026-12-03T14:02:22+00:00",
-      "text": "Pillow: one each, or sharing one lumpy favourite? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Pillow: one each, or sharing one lumpy favourite?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18001844361102145",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T14:32:21+00:00",
       "text": "Coat on the chair, or straight onto the hook? 🔑",
@@ -5293,6 +5280,20 @@
       "community": null,
       "thread_id": "18127803802941048",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T23:32:27+00:00",
+      "text": "Keys: on the hook, or hunted every morning? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Keys: on the hook, or hunted every morning?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18116834051225920",
+      "reply_id": "18127422695472153"
     }
   ],
   "ghosts": [
