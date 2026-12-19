@@ -1,19 +1,6 @@
 {
-  "counter": 530,
+  "counter": 531,
   "posts": [
-    {
-      "date": "2026-12-02T15:32:05+00:00",
-      "text": "Toothpaste tube: squeezed from the end or the middle? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Toothpaste tube: squeezed from the end or the middle?",
-      "product": null,
-      "community": null,
-      "thread_id": "17886263058652190",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T16:02:09+00:00",
       "text": "Dishwasher: loaded by plan or by vibe? 🌿",
@@ -5272,6 +5259,20 @@
       "community": "marriage",
       "thread_id": "17919143157582983",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T13:02:39+00:00",
+      "text": "Shoes by the door: lined up, or kicked off anywhere? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Shoes by the door: lined up, or kicked off anywhere?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17998651809118717",
+      "reply_id": "18201591814403122"
     }
   ],
   "ghosts": [
