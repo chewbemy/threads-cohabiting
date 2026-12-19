@@ -1,19 +1,6 @@
 {
-  "counter": 531,
+  "counter": 532,
   "posts": [
-    {
-      "date": "2026-12-02T16:02:09+00:00",
-      "text": "Dishwasher: loaded by plan or by vibe? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "TEXT",
-      "figure": null,
-      "card": "Dishwasher: loaded by plan or by vibe?",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "18132257509877238",
-      "reply_id": "18113551034217418"
-    },
     {
       "date": "2026-12-02T16:32:15+00:00",
       "text": "Who names the houseplants, and do they answer back? 🌿",
@@ -5273,6 +5260,20 @@
       "community": null,
       "thread_id": "17998651809118717",
       "reply_id": "18201591814403122"
+    },
+    {
+      "date": "2026-12-19T13:32:29+00:00",
+      "text": "Morning voice: who speaks first, and who only grunts? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Morning voice: who speaks first, and who only grunts?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17886862416627753",
+      "reply_id": null
     }
   ],
   "ghosts": [
