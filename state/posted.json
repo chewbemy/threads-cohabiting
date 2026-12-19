@@ -1,19 +1,6 @@
 {
-  "counter": 532,
+  "counter": 533,
   "posts": [
-    {
-      "date": "2026-12-02T16:32:15+00:00",
-      "text": "Who names the houseplants, and do they answer back? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Who names the houseplants, and do they answer back?",
-      "product": null,
-      "community": null,
-      "thread_id": "18113887556263735",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T17:02:26+00:00",
       "text": "Do you sleep with the window open or shut? 🌿",
@@ -5273,6 +5260,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "17886862416627753",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T14:02:26+00:00",
+      "text": "Toilet roll: over or under, and who changes it? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Toilet roll: over or under, and who changes it?",
+      "product": null,
+      "community": null,
+      "thread_id": "17892599124691481",
       "reply_id": null
     }
   ],
