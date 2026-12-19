@@ -1,19 +1,6 @@
 {
-  "counter": 544,
+  "counter": 545,
   "posts": [
-    {
-      "date": "2026-12-02T22:32:10+00:00",
-      "text": "Mugs: one favourite each, or one shared stack? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Mugs: one favourite each, or one shared stack?",
-      "product": null,
-      "community": null,
-      "thread_id": "18344626306287718",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T23:02:19+00:00",
       "text": "Full song in the shower, or just humming? 💚",
@@ -5285,6 +5272,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18128669725933733",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T20:02:32+00:00",
+      "text": "Sunday mornings: pyjamas all day, or dressed by ten? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Sunday mornings: pyjamas all day, or dressed by ten?",
+      "product": null,
+      "community": null,
+      "thread_id": "18025639610974900",
       "reply_id": null
     }
   ],
