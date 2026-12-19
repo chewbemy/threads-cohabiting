@@ -1,19 +1,6 @@
 {
-  "counter": 546,
+  "counter": 547,
   "posts": [
-    {
-      "date": "2026-12-02T23:32:00+00:00",
-      "text": "Cold pizza for breakfast: brave or basic? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Cold pizza for breakfast: brave or basic?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18223662085359195",
-      "reply_id": "18140234344728973"
-    },
     {
       "date": "2026-12-03T12:02:26+00:00",
       "text": "Which room do you always end up in? 🏡",
@@ -5288,6 +5275,20 @@
       "community": "marriage",
       "thread_id": "17925068073240361",
       "reply_id": "18132937222785707"
+    },
+    {
+      "date": "2026-12-19T21:02:38+00:00",
+      "text": "Kettle: filled for one cup, or boiled to the brim? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Kettle: filled for one cup, or boiled to the brim?",
+      "product": null,
+      "community": null,
+      "thread_id": "18145943923646313",
+      "reply_id": null
     }
   ],
   "ghosts": [
