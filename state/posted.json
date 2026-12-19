@@ -1,19 +1,6 @@
 {
-  "counter": 538,
+  "counter": 539,
   "posts": [
-    {
-      "date": "2026-12-02T19:32:09+00:00",
-      "text": "Bin bag: change it now, or wait until it splits? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Bin bag: change it now, or wait until it splits?",
-      "product": null,
-      "community": null,
-      "thread_id": "18364405510218220",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T20:02:20+00:00",
       "text": "Who orders the takeaway when nobody wants to cook? 🧡",
@@ -5279,6 +5266,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18041369786891729",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T17:02:32+00:00",
+      "text": "Thermostat: one degree up, or a jumper on? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Thermostat: one degree up, or a jumper on?",
+      "product": null,
+      "community": null,
+      "thread_id": "18133399669843169",
       "reply_id": null
     }
   ],
