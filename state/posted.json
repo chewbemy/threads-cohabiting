@@ -1,19 +1,6 @@
 {
-  "counter": 567,
+  "counter": 568,
   "posts": [
-    {
-      "date": "2026-12-03T22:32:08+00:00",
-      "text": "Laundry: wash it weekly, or when the basket overflows? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Laundry: wash it weekly, or when the basket overflows?",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "18092467775288488",
-      "reply_id": "18081851906412320"
-    },
     {
       "date": "2026-12-03T23:02:12+00:00",
       "text": "Kettle: filled to the brim, or just one cup? 🌿",
@@ -5309,6 +5296,20 @@
       "community": null,
       "thread_id": "17927214054529775",
       "reply_id": "18025487216961740"
+    },
+    {
+      "date": "2026-12-20T20:32:23+00:00",
+      "text": "Socks in bed: yes, no, or only in January? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Socks in bed: yes, no, or only in January?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18421801507094825",
+      "reply_id": null
     }
   ],
   "ghosts": [
