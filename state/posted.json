@@ -1,19 +1,6 @@
 {
-  "counter": 566,
+  "counter": 567,
   "posts": [
-    {
-      "date": "2026-12-03T22:02:08+00:00",
-      "text": "Which drawer holds the batteries nobody can find? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Which drawer holds the batteries nobody can find?",
-      "product": null,
-      "community": null,
-      "thread_id": "17914805004666624",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T22:32:08+00:00",
       "text": "Laundry: wash it weekly, or when the basket overflows? 💚",
@@ -5308,6 +5295,20 @@
       "community": "marriage",
       "thread_id": "18007798712796727",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T20:02:09+00:00",
+      "text": "Wine glass: rinsed straight away, or Monday's problem? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Wine glass: rinsed straight away, or Monday's problem?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17876639262643695",
+      "reply_id": "17918667855488497"
     }
   ],
   "ghosts": [
