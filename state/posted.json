@@ -1,19 +1,6 @@
 {
-  "counter": 571,
+  "counter": 572,
   "posts": [
-    {
-      "date": "2026-12-04T12:32:12+00:00",
-      "text": "Toothpaste: squeezed from the bottom or the middle? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Toothpaste: squeezed from the bottom or the middle?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18239218306323101",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T13:02:19+00:00",
       "text": "Shoes off at the door, or shoes on indoors? 💚",
@@ -5312,6 +5299,20 @@
       "product": null,
       "community": null,
       "thread_id": "17948733885391136",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T22:32:25+00:00",
+      "text": "Window open at night: fresh air, or frozen toes? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Window open at night: fresh air, or frozen toes?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17902229334411713",
       "reply_id": null
     }
   ],
