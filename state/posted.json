@@ -1,19 +1,6 @@
 {
-  "counter": 559,
+  "counter": 560,
   "posts": [
-    {
-      "date": "2026-12-03T18:32:13+00:00",
-      "text": "Which chore do you secretly enjoy? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Which chore do you secretly enjoy?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18030983594945576",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T19:02:27+00:00",
       "text": "Bed side: left, right, or the middle? 🏡",
@@ -5300,6 +5287,20 @@
       "product": null,
       "community": null,
       "thread_id": "18186719948513239",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T15:32:07+00:00",
+      "text": "Cereal: milk poured first, or last? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Cereal: milk poured first, or last?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18135398656754068",
       "reply_id": null
     }
   ],
