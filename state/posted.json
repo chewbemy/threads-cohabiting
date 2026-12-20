@@ -1,19 +1,6 @@
 {
-  "counter": 561,
+  "counter": 562,
   "posts": [
-    {
-      "date": "2026-12-03T19:32:13+00:00",
-      "text": "Shopping: who writes the list, and who forgets the milk? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Shopping: who writes the list, and who forgets the milk?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "18135686140758944",
-      "reply_id": "18206032567379324"
-    },
     {
       "date": "2026-12-03T20:02:26+00:00",
       "text": "Sofa corner: whose is it, really? 💚",
@@ -5303,6 +5290,20 @@
       "community": null,
       "thread_id": "18113816650946612",
       "reply_id": "18113664287209101"
+    },
+    {
+      "date": "2026-12-20T16:49:32+00:00",
+      "text": "Hair ties: found in every drawer, or never seen again? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Hair ties: found in every drawer, or never seen again?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18127789816946992",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5435,6 +5436,11 @@
       "date": "2026-12-19T16:31:25+00:00",
       "text": "Which hoodie has quietly become shared property in your home, and whose was it first? One line is plenty. 🧡",
       "thread_id": "18086069060751718"
+    },
+    {
+      "date": "2026-12-20T16:48:48+00:00",
+      "text": "🌿 Who always leaves the washing machine door open, and who finds the damp load two days later? Confess in one line.",
+      "thread_id": "18130375171681167"
     }
   ],
   "started": "2026-11-24"
