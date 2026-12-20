@@ -1,19 +1,6 @@
 {
-  "counter": 562,
+  "counter": 563,
   "posts": [
-    {
-      "date": "2026-12-03T20:02:26+00:00",
-      "text": "Sofa corner: whose is it, really? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Sofa corner: whose is it, really?",
-      "product": null,
-      "community": null,
-      "thread_id": "18040894700890657",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T20:31:55+00:00",
       "text": "Matching bedsheets, or mismatched and proud? 🧡",
@@ -5303,6 +5290,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18127789816946992",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T17:32:21+00:00",
+      "text": "Wet towel: hung up, or draped over the chair? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Wet towel: hung up, or draped over the chair?",
+      "product": null,
+      "community": null,
+      "thread_id": "18003750144099679",
       "reply_id": null
     }
   ],
