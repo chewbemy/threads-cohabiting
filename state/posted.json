@@ -1,19 +1,6 @@
 {
-  "counter": 557,
+  "counter": 558,
   "posts": [
-    {
-      "date": "2026-12-03T17:31:57+00:00",
-      "text": "Fairy lights: all year round, or only in December? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Fairy lights: all year round, or only in December?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "17898520008617248",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T18:02:19+00:00",
       "text": "Fridge door: a list, or all in your heads? 🔑",
@@ -5299,6 +5286,20 @@
       "community": null,
       "thread_id": "18158174050545019",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T14:32:06+00:00",
+      "text": "Who answers the door when the takeaway arrives? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Who answers the door when the takeaway arrives?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18232307857338597",
+      "reply_id": "18121236632119656"
     }
   ],
   "ghosts": [
