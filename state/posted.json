@@ -1,19 +1,6 @@
 {
-  "counter": 563,
+  "counter": 564,
   "posts": [
-    {
-      "date": "2026-12-03T20:31:55+00:00",
-      "text": "Matching bedsheets, or mismatched and proud? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Matching bedsheets, or mismatched and proud?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "17948030028090186",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T21:02:28+00:00",
       "text": "Do you wash up as you cook, or after? 💚",
@@ -5305,6 +5292,20 @@
       "community": null,
       "thread_id": "18003750144099679",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T18:02:29+00:00",
+      "text": "Chore rota: stuck on the fridge, or pure fiction? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Chore rota: stuck on the fridge, or pure fiction?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18236301760327681",
+      "reply_id": "18479918359140540"
     }
   ],
   "ghosts": [
