@@ -1,19 +1,6 @@
 {
-  "counter": 554,
+  "counter": 555,
   "posts": [
-    {
-      "date": "2026-12-03T16:02:02+00:00",
-      "text": "Who gets up first, and who hits snooze the most? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "TEXT",
-      "figure": null,
-      "card": "Who gets up first, and who hits snooze the most?",
-      "product": null,
-      "community": null,
-      "thread_id": "18100358750657251",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T16:32:20+00:00",
       "text": "Do you plan dinners, or decide at 6 pm? 🧡",
@@ -5296,6 +5283,20 @@
       "community": "marriage",
       "thread_id": "18123945059095687",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T13:02:26+00:00",
+      "text": "Post on the hall table: opened same day, or pile? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Post on the hall table: opened same day, or pile?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18142814371651758",
+      "reply_id": "18362090659175048"
     }
   ],
   "ghosts": [
