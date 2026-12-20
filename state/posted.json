@@ -1,19 +1,6 @@
 {
-  "counter": 568,
+  "counter": 569,
   "posts": [
-    {
-      "date": "2026-12-03T23:02:12+00:00",
-      "text": "Kettle: filled to the brim, or just one cup? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Kettle: filled to the brim, or just one cup?",
-      "product": null,
-      "community": null,
-      "thread_id": "18156560086529865",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T23:32:00+00:00",
       "text": "Towel on the bed: fine, or a crime? 🌿",
@@ -5309,6 +5296,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18421801507094825",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T21:02:28+00:00",
+      "text": "Tea bag: left in the mug, or fished out? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Tea bag: left in the mug, or fished out?",
+      "product": null,
+      "community": null,
+      "thread_id": "18136651000833865",
       "reply_id": null
     }
   ],
