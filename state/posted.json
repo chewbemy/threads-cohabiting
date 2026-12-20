@@ -1,19 +1,6 @@
 {
-  "counter": 553,
+  "counter": 554,
   "posts": [
-    {
-      "date": "2026-12-03T15:06:58+00:00",
-      "text": "What's the weirdest thing you've kept in the fridge? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "TEXT",
-      "figure": null,
-      "card": "What's the weirdest thing you've kept in the fridge?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18103550078427929",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T16:02:02+00:00",
       "text": "Who gets up first, and who hits snooze the most? 🔑",
@@ -5294,6 +5281,20 @@
       "product": null,
       "community": null,
       "thread_id": "17974439505238733",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T12:32:06+00:00",
+      "text": "Socks on the floor: yours, mine, or a mystery? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Socks on the floor: yours, mine, or a mystery?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18123945059095687",
       "reply_id": null
     }
   ],
