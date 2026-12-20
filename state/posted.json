@@ -1,19 +1,6 @@
 {
-  "counter": 556,
+  "counter": 557,
   "posts": [
-    {
-      "date": "2026-12-03T17:02:30+00:00",
-      "text": "Morning chat or silent coffee before anyone talks? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Morning chat or silent coffee before anyone talks?",
-      "product": null,
-      "community": null,
-      "thread_id": "18100647974128614",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T17:31:57+00:00",
       "text": "Fairy lights: all year round, or only in December? 💚",
@@ -5297,6 +5284,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18124891040051495",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T14:02:29+00:00",
+      "text": "Dishwasher: a Tetris master, or just shove and hope? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Dishwasher: a Tetris master, or just shove and hope?",
+      "product": null,
+      "community": null,
+      "thread_id": "18158174050545019",
       "reply_id": null
     }
   ],
