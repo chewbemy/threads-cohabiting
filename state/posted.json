@@ -1,19 +1,6 @@
 {
-  "counter": 564,
+  "counter": 565,
   "posts": [
-    {
-      "date": "2026-12-03T21:02:28+00:00",
-      "text": "Do you wash up as you cook, or after? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Do you wash up as you cook, or after?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "17906266671372000",
-      "reply_id": "17872825452662320"
-    },
     {
       "date": "2026-12-03T21:31:59+00:00",
       "text": "Thermostat: one degree up, or jumpers on? 🌿",
@@ -5306,6 +5293,20 @@
       "community": "gay",
       "thread_id": "18236301760327681",
       "reply_id": "18479918359140540"
+    },
+    {
+      "date": "2026-12-20T18:32:34+00:00",
+      "text": "Wardrobe: fifty-fifty split, or one side creeping over? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Wardrobe: fifty-fifty split, or one side creeping over?",
+      "product": null,
+      "community": null,
+      "thread_id": "18135612232698277",
+      "reply_id": null
     }
   ],
   "ghosts": [
