@@ -1,19 +1,6 @@
 {
-  "counter": 558,
+  "counter": 559,
   "posts": [
-    {
-      "date": "2026-12-03T18:02:19+00:00",
-      "text": "Fridge door: a list, or all in your heads? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Fridge door: a list, or all in your heads?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "17923805352245892",
-      "reply_id": "18152311528560826"
-    },
     {
       "date": "2026-12-03T18:32:13+00:00",
       "text": "Which chore do you secretly enjoy? 💚",
@@ -5300,6 +5287,20 @@
       "community": "marriage",
       "thread_id": "18232307857338597",
       "reply_id": "18121236632119656"
+    },
+    {
+      "date": "2026-12-20T15:02:30+00:00",
+      "text": "Phone charger: whose cable is that, anyway? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Phone charger: whose cable is that, anyway?",
+      "product": null,
+      "community": null,
+      "thread_id": "18186719948513239",
+      "reply_id": null
     }
   ],
   "ghosts": [
