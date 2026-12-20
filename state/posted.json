@@ -1,19 +1,6 @@
 {
-  "counter": 569,
+  "counter": 570,
   "posts": [
-    {
-      "date": "2026-12-03T23:32:00+00:00",
-      "text": "Towel on the bed: fine, or a crime? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Towel on the bed: fine, or a crime?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "17979834273150699",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T12:02:25+00:00",
       "text": "🧡 Cereal: milk in first, or cereal first?",
@@ -5311,6 +5298,20 @@
       "community": null,
       "thread_id": "18136651000833865",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T21:32:27+00:00",
+      "text": "Houseplants: watered weekly, or on rescue watch? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Houseplants: watered weekly, or on rescue watch?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18180058054457305",
+      "reply_id": "18101752118138496"
     }
   ],
   "ghosts": [
