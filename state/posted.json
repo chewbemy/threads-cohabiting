@@ -1,19 +1,6 @@
 {
-  "counter": 573,
+  "counter": 574,
   "posts": [
-    {
-      "date": "2026-12-04T13:32:05+00:00",
-      "text": "Dishwasher: loaded like a puzzle, or just shoved in? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Dishwasher: loaded like a puzzle, or just shoved in?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "17912703402328072",
-      "reply_id": "18124513429947833"
-    },
     {
       "date": "2026-12-04T14:02:23+00:00",
       "text": "Houseplant: thriving, or quietly giving up? 🔑",
@@ -5315,6 +5302,20 @@
       "community": null,
       "thread_id": "18668131303056529",
       "reply_id": "18427313407156586"
+    },
+    {
+      "date": "2026-12-20T23:32:18+00:00",
+      "text": "What's the one thing you always hide in the freezer? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "What's the one thing you always hide in the freezer?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18119741855173654",
+      "reply_id": null
     }
   ],
   "ghosts": [
