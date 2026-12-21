@@ -1,19 +1,6 @@
 {
-  "counter": 596,
+  "counter": 597,
   "posts": [
-    {
-      "date": "2026-12-05T13:32:07+00:00",
-      "text": "Takeaway night: same order every time, or a new one? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Takeaway night: same order every time, or a new one?",
-      "product": null,
-      "community": null,
-      "thread_id": "17915406537574752",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T14:02:14+00:00",
       "text": "🌿 Do you say goodnight to each other out loud?",
@@ -5338,6 +5325,20 @@
       "community": "gay",
       "thread_id": "18136307119809745",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T23:02:24+00:00",
+      "text": "Lights left on: crime scene, or a helpful beacon? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Lights left on: crime scene, or a helpful beacon?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18117599624181930",
+      "reply_id": "18082773920766940"
     }
   ],
   "ghosts": [
