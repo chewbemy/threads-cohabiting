@@ -1,19 +1,6 @@
 {
-  "counter": 575,
+  "counter": 576,
   "posts": [
-    {
-      "date": "2026-12-04T14:32:11+00:00",
-      "text": "Remote control: who always knows where it is? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Remote control: who always knows where it is?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "17870203518677662",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T15:02:22+00:00",
       "text": "Kitchen sponge: fresh weekly, or 'still fine' for weeks? 🔑",
@@ -5317,6 +5304,20 @@
       "community": null,
       "thread_id": "18145807390711729",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T12:32:35+00:00",
+      "text": "Sofa cushions: plumped daily, or left as they fell? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Sofa cushions: plumped daily, or left as they fell?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18029714996717776",
+      "reply_id": "18129909955915828"
     }
   ],
   "ghosts": [
