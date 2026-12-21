@@ -1,19 +1,6 @@
 {
-  "counter": 586,
+  "counter": 587,
   "posts": [
-    {
-      "date": "2026-12-04T20:02:32+00:00",
-      "text": "Ice tray: refill it or leave it empty? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Ice tray: refill it or leave it empty?",
-      "product": null,
-      "community": null,
-      "thread_id": "18182856310385253",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T20:32:05+00:00",
       "text": "Mugs: own favourite each, or grab any? 🧡",
@@ -5327,6 +5314,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18083320034781012",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T18:02:25+00:00",
+      "text": "💚 Do you say goodnight out loud, even from another room?",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Do you say goodnight out loud, even from another room?",
+      "product": null,
+      "community": null,
+      "thread_id": "17920084635554574",
       "reply_id": null
     }
   ],
