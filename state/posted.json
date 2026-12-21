@@ -1,19 +1,6 @@
 {
-  "counter": 574,
+  "counter": 575,
   "posts": [
-    {
-      "date": "2026-12-04T14:02:23+00:00",
-      "text": "Houseplant: thriving, or quietly giving up? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Houseplant: thriving, or quietly giving up?",
-      "product": null,
-      "community": null,
-      "thread_id": "17984695239135416",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T14:32:11+00:00",
       "text": "Remote control: who always knows where it is? 🧡",
@@ -5315,6 +5302,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18119741855173654",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T12:02:39+00:00",
+      "text": "Blinds up at dawn, or still shut at noon? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Blinds up at dawn, or still shut at noon?",
+      "product": null,
+      "community": null,
+      "thread_id": "18145807390711729",
       "reply_id": null
     }
   ],
