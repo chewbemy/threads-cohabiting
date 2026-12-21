@@ -1,19 +1,6 @@
 {
-  "counter": 577,
+  "counter": 578,
   "posts": [
-    {
-      "date": "2026-12-04T15:32:04+00:00",
-      "text": "Socks on the floor: rescue them or leave them? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Socks on the floor: rescue them or leave them?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "17939587707421181",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T16:02:13+00:00",
       "text": "Toilet roll: over the top, or under? 🏡",
@@ -5318,6 +5305,20 @@
       "product": null,
       "community": null,
       "thread_id": "18118743316874894",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T13:32:19+00:00",
+      "text": "Ketchup bottle: banged, shaken, or upside down? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Ketchup bottle: banged, shaken, or upside down?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18110979590133393",
       "reply_id": null
     }
   ],
