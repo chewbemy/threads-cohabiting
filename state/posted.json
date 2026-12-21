@@ -1,19 +1,6 @@
 {
-  "counter": 578,
+  "counter": 579,
   "posts": [
-    {
-      "date": "2026-12-04T16:02:13+00:00",
-      "text": "Toilet roll: over the top, or under? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "TEXT",
-      "figure": null,
-      "card": "Toilet roll: over the top, or under?",
-      "product": null,
-      "community": null,
-      "thread_id": "18656700700001228",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T16:32:11+00:00",
       "text": "Who remembers bin day without being reminded? 🌿",
@@ -5320,6 +5307,20 @@
       "community": "marriage",
       "thread_id": "18110979590133393",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T14:02:21+00:00",
+      "text": "Butter: fridge-cold for toast, or soft on the counter? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Butter: fridge-cold for toast, or soft on the counter?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18118833566162334",
+      "reply_id": "18079146494774228"
     }
   ],
   "ghosts": [
