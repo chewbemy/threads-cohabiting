@@ -1,19 +1,6 @@
 {
-  "counter": 593,
+  "counter": 594,
   "posts": [
-    {
-      "date": "2026-12-05T12:02:20+00:00",
-      "text": "Duvet: tight burrito, or fair share? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Duvet: tight burrito, or fair share?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18233355382334527",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T12:32:15+00:00",
       "text": "Phone charger: one per room, or one shared? 🏡",
@@ -5335,6 +5322,20 @@
       "community": null,
       "thread_id": "17919746592489937",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T21:32:11+00:00",
+      "text": "Coffee first thing, or silence until the second cup? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Coffee first thing, or silence until the second cup?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18046508852639634",
+      "reply_id": "18227948410338618"
     }
   ],
   "ghosts": [
