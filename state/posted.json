@@ -1,19 +1,6 @@
 {
-  "counter": 595,
+  "counter": 596,
   "posts": [
-    {
-      "date": "2026-12-05T13:02:19+00:00",
-      "text": "Alarm snooze: one press, or five? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Alarm snooze: one press, or five?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18104795888409499",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T13:32:07+00:00",
       "text": "Takeaway night: same order every time, or a new one? 🔑",
@@ -5336,6 +5323,20 @@
       "product": null,
       "community": null,
       "thread_id": "18420619837084218",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T22:32:38+00:00",
+      "text": "Who names the houseplants, and what are they called? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Who names the houseplants, and what are they called?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18136307119809745",
       "reply_id": null
     }
   ],
