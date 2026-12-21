@@ -1,19 +1,6 @@
 {
-  "counter": 579,
+  "counter": 580,
   "posts": [
-    {
-      "date": "2026-12-04T16:32:11+00:00",
-      "text": "Who remembers bin day without being reminded? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Who remembers bin day without being reminded?",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "18084173795718823",
-      "reply_id": "18111905267339533"
-    },
     {
       "date": "2026-12-04T17:02:24+00:00",
       "text": "Sunday mornings: pyjamas all day, or dressed by ten? 🌿",
@@ -5321,6 +5308,20 @@
       "community": null,
       "thread_id": "18118833566162334",
       "reply_id": "18079146494774228"
+    },
+    {
+      "date": "2026-12-21T14:32:30+00:00",
+      "text": "Thermostat: 19 degrees, or 22 in your socks? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Thermostat: 19 degrees, or 22 in your socks?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18138676822748612",
+      "reply_id": null
     }
   ],
   "ghosts": [
