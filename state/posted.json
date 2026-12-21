@@ -1,19 +1,6 @@
 {
-  "counter": 587,
+  "counter": 588,
   "posts": [
-    {
-      "date": "2026-12-04T20:32:05+00:00",
-      "text": "Mugs: own favourite each, or grab any? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Mugs: own favourite each, or grab any?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18075844595785746",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T21:32:15+00:00",
       "text": "Bathroom light: left on, or off as you leave? 🏡",
@@ -5329,6 +5316,20 @@
       "community": null,
       "thread_id": "17920084635554574",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T18:32:24+00:00",
+      "text": "Grocery run: planned list, or buy whatever looks good? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Grocery run: planned list, or buy whatever looks good?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18142653406648988",
+      "reply_id": "18041456342659296"
     }
   ],
   "ghosts": [
