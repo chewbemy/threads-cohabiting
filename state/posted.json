@@ -1,19 +1,6 @@
 {
-  "counter": 590,
+  "counter": 591,
   "posts": [
-    {
-      "date": "2026-12-04T22:32:13+00:00",
-      "text": "Shower length: quick rinse, or long thinking time? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Shower length: quick rinse, or long thinking time?",
-      "product": null,
-      "community": null,
-      "thread_id": "18145786117616061",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T23:02:13+00:00",
       "text": "Spare key: with a neighbour, or lost in a coat? 🌿",
@@ -5332,6 +5319,20 @@
       "community": "marriage",
       "thread_id": "18149574274594895",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T20:02:50+00:00",
+      "text": "Where do you hide when you need five quiet minutes? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Where do you hide when you need five quiet minutes?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17902013142414830",
+      "reply_id": "18654218203034093"
     }
   ],
   "ghosts": [
