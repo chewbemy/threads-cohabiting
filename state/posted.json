@@ -1,19 +1,6 @@
 {
-  "counter": 589,
+  "counter": 590,
   "posts": [
-    {
-      "date": "2026-12-04T22:02:45+00:00",
-      "text": "Umbrella: by the door, or vanished forever? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Umbrella: by the door, or vanished forever?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18135287107881622",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T22:32:13+00:00",
       "text": "Shower length: quick rinse, or long thinking time? 🔑",
@@ -5330,6 +5317,20 @@
       "product": null,
       "community": null,
       "thread_id": "18041810798899639",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T19:32:25+00:00",
+      "text": "Is there a mug nobody else dares touch? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Is there a mug nobody else dares touch?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18149574274594895",
       "reply_id": null
     }
   ],
