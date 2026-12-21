@@ -1,19 +1,6 @@
 {
-  "counter": 594,
+  "counter": 595,
   "posts": [
-    {
-      "date": "2026-12-05T12:32:15+00:00",
-      "text": "Phone charger: one per room, or one shared? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Phone charger: one per room, or one shared?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "17884615194543765",
-      "reply_id": "18109369307367849"
-    },
     {
       "date": "2026-12-05T13:02:19+00:00",
       "text": "Alarm snooze: one press, or five? 💚",
@@ -5336,6 +5323,20 @@
       "community": "marriage",
       "thread_id": "18046508852639634",
       "reply_id": "18227948410338618"
+    },
+    {
+      "date": "2026-12-21T22:02:40+00:00",
+      "text": "Hoodie: yours, mine, or whoever got cold first? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Hoodie: yours, mine, or whoever got cold first?",
+      "product": null,
+      "community": null,
+      "thread_id": "18420619837084218",
+      "reply_id": null
     }
   ],
   "ghosts": [
