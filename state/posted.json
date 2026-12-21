@@ -1,19 +1,6 @@
 {
-  "counter": 580,
+  "counter": 581,
   "posts": [
-    {
-      "date": "2026-12-04T17:02:24+00:00",
-      "text": "Sunday mornings: pyjamas all day, or dressed by ten? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Sunday mornings: pyjamas all day, or dressed by ten?",
-      "product": null,
-      "community": null,
-      "thread_id": "17941730742128132",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T17:32:11+00:00",
       "text": "Window open in winter: fresh air or a fight? 🌿",
@@ -5321,6 +5308,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18138676822748612",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T15:02:46+00:00",
+      "text": "Shower singing: full concerts, or only when alone? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Shower singing: full concerts, or only when alone?",
+      "product": null,
+      "community": null,
+      "thread_id": "18018790304994595",
       "reply_id": null
     }
   ],
