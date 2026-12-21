@@ -1,19 +1,6 @@
 {
-  "counter": 591,
+  "counter": 592,
   "posts": [
-    {
-      "date": "2026-12-04T23:02:13+00:00",
-      "text": "Spare key: with a neighbour, or lost in a coat? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Spare key: with a neighbour, or lost in a coat?",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "18582160132079860",
-      "reply_id": "18125581226074841"
-    },
     {
       "date": "2026-12-04T23:32:07+00:00",
       "text": "Do you name your kettle or washing machine? 🏡",
@@ -5333,6 +5320,20 @@
       "community": null,
       "thread_id": "17902013142414830",
       "reply_id": "18654218203034093"
+    },
+    {
+      "date": "2026-12-21T20:32:25+00:00",
+      "text": "Toothpaste: squeezed from the end, or the middle? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Toothpaste: squeezed from the end, or the middle?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17960266959304561",
+      "reply_id": null
     }
   ],
   "ghosts": [
