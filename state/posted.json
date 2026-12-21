@@ -1,19 +1,6 @@
 {
-  "counter": 588,
+  "counter": 589,
   "posts": [
-    {
-      "date": "2026-12-04T21:32:15+00:00",
-      "text": "Bathroom light: left on, or off as you leave? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Bathroom light: left on, or off as you leave?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18113396360193767",
-      "reply_id": "18117708040857751"
-    },
     {
       "date": "2026-12-04T22:02:45+00:00",
       "text": "Umbrella: by the door, or vanished forever? 💚",
@@ -5330,6 +5317,20 @@
       "community": "gay",
       "thread_id": "18142653406648988",
       "reply_id": "18041456342659296"
+    },
+    {
+      "date": "2026-12-21T19:02:29+00:00",
+      "text": "Bin night: remembered by you, or by the smell? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Bin night: remembered by you, or by the smell?",
+      "product": null,
+      "community": null,
+      "thread_id": "18041810798899639",
+      "reply_id": null
     }
   ],
   "ghosts": [
