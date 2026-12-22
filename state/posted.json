@@ -1,19 +1,6 @@
 {
-  "counter": 602,
+  "counter": 603,
   "posts": [
-    {
-      "date": "2026-12-05T16:32:04+00:00",
-      "text": "Ketchup: on the side, or on everything? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Ketchup: on the side, or on everything?",
-      "product": null,
-      "community": null,
-      "thread_id": "18356697025253334",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T17:02:21+00:00",
       "text": "🌿 Shopping list: paper, app, or inside your head?",
@@ -5344,6 +5331,20 @@
       "community": "marriage",
       "thread_id": "18131328745907203",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T14:02:19+00:00",
+      "text": "Name one chore you secretly enjoy. 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Name one chore you secretly enjoy.",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18447581092178750",
+      "reply_id": "18034451759876670"
     }
   ],
   "ghosts": [
