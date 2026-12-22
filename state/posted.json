@@ -1,19 +1,6 @@
 {
-  "counter": 598,
+  "counter": 599,
   "posts": [
-    {
-      "date": "2026-12-05T14:31:59+00:00",
-      "text": "Spices: alphabetical, by cuisine, or total chaos? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Spices: alphabetical, by cuisine, or total chaos?",
-      "product": null,
-      "community": null,
-      "thread_id": "18200857261349482",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T15:02:03+00:00",
       "text": "Bread bag: twist tie, clip, or just folded over? 🧡",
@@ -5339,6 +5326,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "17978542671192245",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T12:02:35+00:00",
+      "text": "Do you two have a secret handshake yet? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Do you two have a secret handshake yet?",
+      "product": null,
+      "community": null,
+      "thread_id": "18118893905272916",
       "reply_id": null
     }
   ],
