@@ -1,19 +1,6 @@
 {
-  "counter": 616,
+  "counter": 617,
   "posts": [
-    {
-      "date": "2026-12-05T23:32:08+00:00",
-      "text": "🔑 Who ends up sleeping in the middle of the bed?",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Who ends up sleeping in the middle of the bed?",
-      "product": null,
-      "community": null,
-      "thread_id": "18660544558056713",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T12:02:05+00:00",
       "text": "Bedtime reading: lamp on, or lights out together? 🌿",
@@ -5357,6 +5344,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18141081166758748",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T21:02:35+00:00",
+      "text": "Sunday mornings: pyjamas all day, or out by ten? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Sunday mornings: pyjamas all day, or out by ten?",
+      "product": null,
+      "community": null,
+      "thread_id": "17979772347177204",
       "reply_id": null
     }
   ],
