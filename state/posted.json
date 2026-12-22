@@ -1,19 +1,6 @@
 {
-  "counter": 614,
+  "counter": 615,
   "posts": [
-    {
-      "date": "2026-12-05T22:32:05+00:00",
-      "text": "Pizza crust: eaten first, or saved for last? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Pizza crust: eaten first, or saved for last?",
-      "product": null,
-      "community": null,
-      "thread_id": "18064600793546353",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T23:02:08+00:00",
       "text": "What's the first thing you unpack in a new home? 💚",
@@ -5356,6 +5343,20 @@
       "community": "marriage",
       "thread_id": "18132747019912183",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T20:02:38+00:00",
+      "text": "Laundry: sorted by colour, or everything in one heap? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Laundry: sorted by colour, or everything in one heap?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18380800585246757",
+      "reply_id": "18362484424280870"
     }
   ],
   "ghosts": [
