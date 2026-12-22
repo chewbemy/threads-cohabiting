@@ -1,19 +1,6 @@
 {
-  "counter": 617,
+  "counter": 618,
   "posts": [
-    {
-      "date": "2026-12-06T12:02:05+00:00",
-      "text": "Bedtime reading: lamp on, or lights out together? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Bedtime reading: lamp on, or lights out together?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18106880210375715",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T12:32:09+00:00",
       "text": "Who sings in the shower, and how badly? 💚",
@@ -5359,6 +5346,20 @@
       "community": null,
       "thread_id": "17979772347177204",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T21:32:05+00:00",
+      "text": "Bathroom door: fully shut, or left ajar for company? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Bathroom door: fully shut, or left ajar for company?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18119319725116825",
+      "reply_id": "17986092755914312"
     }
   ],
   "ghosts": [
