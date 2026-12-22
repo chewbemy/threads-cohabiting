@@ -1,19 +1,6 @@
 {
-  "counter": 604,
+  "counter": 605,
   "posts": [
-    {
-      "date": "2026-12-05T17:32:10+00:00",
-      "text": "Who always wins the hot water race? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Who always wins the hot water race?",
-      "product": null,
-      "community": null,
-      "thread_id": "17898449832435310",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T18:02:21+00:00",
       "text": "Mornings: silent until coffee, or instant chatter? 🧡",
@@ -5345,6 +5332,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18137342983744609",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T15:02:39+00:00",
+      "text": "First thing you say when you walk through the door? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "First thing you say when you walk through the door?",
+      "product": null,
+      "community": null,
+      "thread_id": "18118950947197174",
       "reply_id": null
     }
   ],
