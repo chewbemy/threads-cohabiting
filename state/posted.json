@@ -1,19 +1,6 @@
 {
-  "counter": 599,
+  "counter": 600,
   "posts": [
-    {
-      "date": "2026-12-05T15:02:03+00:00",
-      "text": "Bread bag: twist tie, clip, or just folded over? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Bread bag: twist tie, clip, or just folded over?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18014849799005097",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T15:32:03+00:00",
       "text": "Fridge door: covered in notes, or bare and clean? 🏡",
@@ -5341,6 +5328,20 @@
       "community": null,
       "thread_id": "18118893905272916",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T12:32:23+00:00",
+      "text": "Which sofa spot is officially yours, no discussion? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Which sofa spot is officially yours, no discussion?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18115123022263003",
+      "reply_id": "18141992299644780"
     }
   ],
   "ghosts": [
