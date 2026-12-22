@@ -1,19 +1,6 @@
 {
-  "counter": 621,
+  "counter": 622,
   "posts": [
-    {
-      "date": "2026-12-06T14:02:19+00:00",
-      "text": "Houseplants: whose job, or does everyone just hope they survive? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Houseplants: whose job, or does everyone just hope they survive?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "18141970219649811",
-      "reply_id": "18217071247365930"
-    },
     {
       "date": "2026-12-06T14:32:08+00:00",
       "text": "Remote control: always lost, or has a permanent home? 🧡",
@@ -5363,6 +5350,20 @@
       "community": null,
       "thread_id": "18088306607713783",
       "reply_id": "18130565881922312"
+    },
+    {
+      "date": "2026-12-22T23:32:11+00:00",
+      "text": "Sheets: changed weekly, or when someone finally complains? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Sheets: changed weekly, or when someone finally complains?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18392284885234397",
+      "reply_id": null
     }
   ],
   "ghosts": [
