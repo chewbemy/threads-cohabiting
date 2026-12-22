@@ -1,19 +1,6 @@
 {
-  "counter": 606,
+  "counter": 607,
   "posts": [
-    {
-      "date": "2026-12-05T18:32:11+00:00",
-      "text": "Thermostat: one person decides, or a quiet tug-of-war? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Thermostat: one person decides, or a quiet tug-of-war?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18136849879795993",
-      "reply_id": "17897873478435986"
-    },
     {
       "date": "2026-12-05T19:02:15+00:00",
       "text": "Sofa: claimed seat, or whoever sits first? 🏡",
@@ -5348,6 +5335,20 @@
       "community": "marriage",
       "thread_id": "18034844882919313",
       "reply_id": "18129723275514202"
+    },
+    {
+      "date": "2026-12-22T16:02:37+00:00",
+      "text": "Who wakes first on weekends, and who pretends not to? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Who wakes first on weekends, and who pretends not to?",
+      "product": null,
+      "community": null,
+      "thread_id": "17943743808128317",
+      "reply_id": null
     }
   ],
   "ghosts": [
