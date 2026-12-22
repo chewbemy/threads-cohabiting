@@ -1,19 +1,6 @@
 {
-  "counter": 605,
+  "counter": 606,
   "posts": [
-    {
-      "date": "2026-12-05T18:02:21+00:00",
-      "text": "Mornings: silent until coffee, or instant chatter? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Mornings: silent until coffee, or instant chatter?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "17960601594293892",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T18:32:11+00:00",
       "text": "Thermostat: one person decides, or a quiet tug-of-war? 🔑",
@@ -5347,6 +5334,20 @@
       "community": null,
       "thread_id": "18118950947197174",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T15:32:36+00:00",
+      "text": "Fridge door: magnets, notes, or nothing but condiments? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Fridge door: magnets, notes, or nothing but condiments?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18034844882919313",
+      "reply_id": "18129723275514202"
     }
   ],
   "ghosts": [
