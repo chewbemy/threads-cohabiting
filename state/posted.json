@@ -1,19 +1,6 @@
 {
-  "counter": 619,
+  "counter": 620,
   "posts": [
-    {
-      "date": "2026-12-06T13:02:21+00:00",
-      "text": "Which drawer hides the batteries nobody can find? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Which drawer hides the batteries nobody can find?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18120318122016199",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T13:32:13+00:00",
       "text": "Bin lid: up, down, or no lid at all? 🏡",
@@ -5360,6 +5347,20 @@
       "product": null,
       "community": null,
       "thread_id": "17920904001514994",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T22:32:53+00:00",
+      "text": "Radio on in the kitchen: pop, talk, or total silence? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Radio on in the kitchen: pop, talk, or total silence?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18382263712208142",
       "reply_id": null
     }
   ],
