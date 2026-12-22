@@ -1,19 +1,6 @@
 {
-  "counter": 601,
+  "counter": 602,
   "posts": [
-    {
-      "date": "2026-12-05T16:02:07+00:00",
-      "text": "Pillows: two each, or one shared heap? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "TEXT",
-      "figure": null,
-      "card": "Pillows: two each, or one shared heap?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18379668565244745",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T16:32:04+00:00",
       "text": "Ketchup: on the side, or on everything? 🧡",
@@ -5342,6 +5329,20 @@
       "product": null,
       "community": null,
       "thread_id": "18007853754045026",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T13:32:31+00:00",
+      "text": "Who always knows where the spare keys went? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Who always knows where the spare keys went?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18131328745907203",
       "reply_id": null
     }
   ],
