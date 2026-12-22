@@ -1,19 +1,6 @@
 {
-  "counter": 609,
+  "counter": 610,
   "posts": [
-    {
-      "date": "2026-12-05T20:02:17+00:00",
-      "text": "Teabag: left in the mug, or squeezed out and binned? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Teabag: left in the mug, or squeezed out and binned?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "17957006559344083",
-      "reply_id": "18079946072584874"
-    },
     {
       "date": "2026-12-05T20:32:02+00:00",
       "text": "💚 Cold feet in bed: warm up, or pure shock?",
@@ -5351,6 +5338,20 @@
       "community": null,
       "thread_id": "18135638423479596",
       "reply_id": "18650754613023263"
+    },
+    {
+      "date": "2026-12-22T17:32:26+00:00",
+      "text": "Towels: hung back up, or draped over the chair? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Towels: hung back up, or draped over the chair?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18405528340201048",
+      "reply_id": null
     }
   ],
   "ghosts": [
