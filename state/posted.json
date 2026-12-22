@@ -1,19 +1,6 @@
 {
-  "counter": 611,
+  "counter": 612,
   "posts": [
-    {
-      "date": "2026-12-05T21:02:17+00:00",
-      "text": "🔑 Borrowed hoodie: still yours, or officially theirs now?",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Borrowed hoodie: still yours, or officially theirs now?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18035891588857747",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T21:32:04+00:00",
       "text": "Toothpaste: squeezed from the end, or the middle? 🧡",
@@ -5353,6 +5340,20 @@
       "community": null,
       "thread_id": "18110528441428404",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T18:32:25+00:00",
+      "text": "Takeaway night: same order every time, or a new one? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Takeaway night: same order every time, or a new one?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "17917759728562976",
+      "reply_id": "18094661408274602"
     }
   ],
   "ghosts": [
