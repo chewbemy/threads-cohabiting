@@ -1,19 +1,6 @@
 {
-  "counter": 607,
+  "counter": 608,
   "posts": [
-    {
-      "date": "2026-12-05T19:02:15+00:00",
-      "text": "Sofa: claimed seat, or whoever sits first? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Sofa: claimed seat, or whoever sits first?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "17893818540624659",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T19:32:04+00:00",
       "text": "Laundry: basket, chair, or floor mountain? 💚",
@@ -5348,6 +5335,20 @@
       "product": null,
       "community": null,
       "thread_id": "17943743808128317",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T16:32:26+00:00",
+      "text": "Name the one drawer that holds everything nobody claims? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Name the one drawer that holds everything nobody claims?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18109353587652597",
       "reply_id": null
     }
   ],
