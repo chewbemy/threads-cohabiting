@@ -1,19 +1,6 @@
 {
-  "counter": 612,
+  "counter": 613,
   "posts": [
-    {
-      "date": "2026-12-05T21:32:04+00:00",
-      "text": "Toothpaste: squeezed from the end, or the middle? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Toothpaste: squeezed from the end, or the middle?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18121271741591057",
-      "reply_id": "18004759274813454"
-    },
     {
       "date": "2026-12-05T22:02:23+00:00",
       "text": "Who ate the last cookie and blamed the cat? 🧡",
@@ -5354,6 +5341,20 @@
       "community": "gay",
       "thread_id": "17917759728562976",
       "reply_id": "18094661408274602"
+    },
+    {
+      "date": "2026-12-22T19:02:31+00:00",
+      "text": "Milk in the tea: first, or last? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Milk in the tea: first, or last?",
+      "product": null,
+      "community": null,
+      "thread_id": "17923855788559397",
+      "reply_id": null
     }
   ],
   "ghosts": [
