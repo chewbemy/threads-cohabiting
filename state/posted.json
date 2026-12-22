@@ -1,19 +1,6 @@
 {
-  "counter": 618,
+  "counter": 619,
   "posts": [
-    {
-      "date": "2026-12-06T12:32:09+00:00",
-      "text": "Who sings in the shower, and how badly? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Who sings in the shower, and how badly?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "17921194377498583",
-      "reply_id": "18102506333421908"
-    },
     {
       "date": "2026-12-06T13:02:21+00:00",
       "text": "Which drawer hides the batteries nobody can find? 🔑",
@@ -5360,6 +5347,20 @@
       "community": "marriage",
       "thread_id": "18119319725116825",
       "reply_id": "17986092755914312"
+    },
+    {
+      "date": "2026-12-22T22:02:33+00:00",
+      "text": "Window open at night: fresh air, or a cold draught? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Window open at night: fresh air, or a cold draught?",
+      "product": null,
+      "community": null,
+      "thread_id": "17920904001514994",
+      "reply_id": null
     }
   ],
   "ghosts": [
