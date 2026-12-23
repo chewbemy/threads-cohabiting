@@ -1,19 +1,6 @@
 {
-  "counter": 623,
+  "counter": 624,
   "posts": [
-    {
-      "date": "2026-12-06T15:02:16+00:00",
-      "text": "Pyjamas: full set, old T-shirt, or nothing at all? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Pyjamas: full set, old T-shirt, or nothing at all?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18106649861630718",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T15:31:59+00:00",
       "text": "Dishes: rinse straight away, or pile up till Sunday? 💚",
@@ -5365,6 +5352,20 @@
       "community": null,
       "thread_id": "18108423224560900",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T12:32:23+00:00",
+      "text": "Shower length: quick rinse, or long thinking time? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Shower length: quick rinse, or long thinking time?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18122842505175619",
+      "reply_id": "18126677350949470"
     }
   ],
   "ghosts": [
