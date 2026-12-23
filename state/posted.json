@@ -1,19 +1,6 @@
 {
-  "counter": 631,
+  "counter": 632,
   "posts": [
-    {
-      "date": "2026-12-06T19:02:17+00:00",
-      "text": "Lights left on in empty rooms: guilty or innocent? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Lights left on in empty rooms: guilty or innocent?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18018761774991640",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T19:32:05+00:00",
       "text": "Which room do you both end up in by accident? 💚",
@@ -5372,6 +5359,20 @@
       "product": null,
       "community": null,
       "thread_id": "18621339235066874",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T16:32:41+00:00",
+      "text": "Who takes the bins out without being asked? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Who takes the bins out without being asked?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18112897925200900",
       "reply_id": null
     }
   ],
