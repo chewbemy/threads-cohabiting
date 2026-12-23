@@ -1,19 +1,6 @@
 {
-  "counter": 629,
+  "counter": 630,
   "posts": [
-    {
-      "date": "2026-12-06T18:02:17+00:00",
-      "text": "Window at night: cracked open, or fully shut? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Window at night: cracked open, or fully shut?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18337189276263565",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T18:32:20+00:00",
       "text": "Socks: paired up, or one big lonely drawer? 🌿",
@@ -5371,6 +5358,20 @@
       "community": null,
       "thread_id": "18112724312364005",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T15:32:13+00:00",
+      "text": "Last yogurt in the fridge: finished, or fought over? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Last yogurt in the fridge: finished, or fought over?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18110981306643486",
+      "reply_id": "18085913435545547"
     }
   ],
   "ghosts": [
