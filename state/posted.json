@@ -1,19 +1,6 @@
 {
-  "counter": 630,
+  "counter": 631,
   "posts": [
-    {
-      "date": "2026-12-06T18:32:20+00:00",
-      "text": "Socks: paired up, or one big lonely drawer? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Socks: paired up, or one big lonely drawer?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18009727089008394",
-      "reply_id": "18152597092574583"
-    },
     {
       "date": "2026-12-06T19:02:17+00:00",
       "text": "Lights left on in empty rooms: guilty or innocent? 🔑",
@@ -5372,6 +5359,20 @@
       "community": "marriage",
       "thread_id": "18110981306643486",
       "reply_id": "18085913435545547"
+    },
+    {
+      "date": "2026-12-23T16:02:42+00:00",
+      "text": "Shopping list: paper, phone app, or pure memory? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Shopping list: paper, phone app, or pure memory?",
+      "product": null,
+      "community": null,
+      "thread_id": "18621339235066874",
+      "reply_id": null
     }
   ],
   "ghosts": [
