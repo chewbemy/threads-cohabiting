@@ -1,19 +1,6 @@
 {
-  "counter": 644,
+  "counter": 645,
   "posts": [
-    {
-      "date": "2026-12-07T13:32:11+00:00",
-      "text": "Which of you is the official taste-tester while cooking? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Which of you is the official taste-tester while cooking?",
-      "product": null,
-      "community": null,
-      "thread_id": "18029532608935693",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T14:02:26+00:00",
       "text": "Fridge door: magnets, takeaway menus, or bare and shiny? 💚",
@@ -5386,6 +5373,20 @@
       "community": "gay",
       "thread_id": "18108296204376383",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T23:02:38+00:00",
+      "text": "Cushions: straightened every morning, or left wherever they landed? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Cushions: straightened every morning, or left wherever they landed?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18118298708218610",
+      "reply_id": "18104547494453685"
     }
   ],
   "ghosts": [
