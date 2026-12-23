@@ -1,19 +1,6 @@
 {
-  "counter": 632,
+  "counter": 633,
   "posts": [
-    {
-      "date": "2026-12-06T19:32:05+00:00",
-      "text": "Which room do you both end up in by accident? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Which room do you both end up in by accident?",
-      "product": null,
-      "community": null,
-      "thread_id": "17965928246996705",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T20:02:21+00:00",
       "text": "Wi-Fi password: memorised, or on a sticky note? 🌿",
@@ -5374,6 +5361,20 @@
       "community": "gay",
       "thread_id": "18112897925200900",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T17:02:24+00:00",
+      "text": "Toothpaste: squeezed from the end, or the middle? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Toothpaste: squeezed from the end, or the middle?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17981786441934609",
+      "reply_id": "17960586183316550"
     }
   ],
   "ghosts": [
@@ -5521,6 +5522,11 @@
       "date": "2026-12-22T17:01:37+00:00",
       "text": "Secret snack stash 🏡 Where do you hide your treats so they last longer, and has the person you live with ever found them? One line is plenty.",
       "thread_id": "18029313593928368"
+    },
+    {
+      "date": "2026-12-23T17:01:41+00:00",
+      "text": "Ghost question 🔑 Who sets the alarm, and who hits snooze four times, then swears they were awake since six? Confess in one line.",
+      "thread_id": "18102629627674851"
     }
   ],
   "started": "2026-11-24"
