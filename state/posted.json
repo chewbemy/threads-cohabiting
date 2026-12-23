@@ -1,19 +1,6 @@
 {
-  "counter": 634,
+  "counter": 635,
   "posts": [
-    {
-      "date": "2026-12-06T20:32:18+00:00",
-      "text": "Who hides the good scissors from everyone? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Who hides the good scissors from everyone?",
-      "product": null,
-      "community": null,
-      "thread_id": "18113504573576308",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T21:02:17+00:00",
       "text": "Blanket hog: confessed, or still denied? 🧡",
@@ -5375,6 +5362,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18231323920340945",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T18:02:27+00:00",
+      "text": "Your go-to midnight snack when nobody's watching? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Your go-to midnight snack when nobody's watching?",
+      "product": null,
+      "community": null,
+      "thread_id": "17881046214588238",
       "reply_id": null
     }
   ],
