@@ -1,19 +1,6 @@
 {
-  "counter": 638,
+  "counter": 639,
   "posts": [
-    {
-      "date": "2026-12-06T22:32:07+00:00",
-      "text": "🌿 Keys: same hook every time, or a daily treasure hunt?",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Keys: same hook every time, or a daily treasure hunt?",
-      "product": null,
-      "community": null,
-      "thread_id": "17879446806588225",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T23:02:22+00:00",
       "text": "Mugs: favourite one each, or whatever is clean? 🏡",
@@ -5380,6 +5367,20 @@
       "community": "marriage",
       "thread_id": "18225475972350444",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T20:02:29+00:00",
+      "text": "Hair ties: always on your wrist, or lost forever? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Hair ties: always on your wrist, or lost forever?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18080042720756871",
+      "reply_id": "18130447075937121"
     }
   ],
   "ghosts": [
