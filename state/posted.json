@@ -1,19 +1,6 @@
 {
-  "counter": 635,
+  "counter": 636,
   "posts": [
-    {
-      "date": "2026-12-06T21:02:17+00:00",
-      "text": "Blanket hog: confessed, or still denied? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Blanket hog: confessed, or still denied?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "17902962024611298",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T21:32:08+00:00",
       "text": "🌿 Bath mat: folded, flat, or flung over the tub?",
@@ -5377,6 +5364,20 @@
       "community": null,
       "thread_id": "17881046214588238",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T18:32:30+00:00",
+      "text": "Mugs: one shared, or everyone has their own? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Mugs: one shared, or everyone has their own?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "17953483416072546",
+      "reply_id": "18150717286575479"
     }
   ],
   "ghosts": [
