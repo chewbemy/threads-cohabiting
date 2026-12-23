@@ -1,19 +1,6 @@
 {
-  "counter": 622,
+  "counter": 623,
   "posts": [
-    {
-      "date": "2026-12-06T14:32:08+00:00",
-      "text": "Remote control: always lost, or has a permanent home? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Remote control: always lost, or has a permanent home?",
-      "product": null,
-      "community": null,
-      "thread_id": "18127498237936703",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T15:02:16+00:00",
       "text": "Pyjamas: full set, old T-shirt, or nothing at all? 💚",
@@ -5363,6 +5350,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18392284885234397",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T12:02:22+00:00",
+      "text": "Who gets the last word in every small debate? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Who gets the last word in every small debate?",
+      "product": null,
+      "community": null,
+      "thread_id": "18108423224560900",
       "reply_id": null
     }
   ],
