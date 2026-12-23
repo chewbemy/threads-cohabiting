@@ -1,19 +1,6 @@
 {
-  "counter": 624,
+  "counter": 625,
   "posts": [
-    {
-      "date": "2026-12-06T15:31:59+00:00",
-      "text": "Dishes: rinse straight away, or pile up till Sunday? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Dishes: rinse straight away, or pile up till Sunday?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "17963069925269504",
-      "reply_id": "18108185882531397"
-    },
     {
       "date": "2026-12-06T16:02:19+00:00",
       "text": "Morning playlist: yours, theirs, or just birdsong? 🌿",
@@ -5366,6 +5353,20 @@
       "community": "gay",
       "thread_id": "18122842505175619",
       "reply_id": "18126677350949470"
+    },
+    {
+      "date": "2026-12-23T13:02:25+00:00",
+      "text": "Remote control: always found, or always lost? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Remote control: always found, or always lost?",
+      "product": null,
+      "community": null,
+      "thread_id": "17974192431244837",
+      "reply_id": null
     }
   ],
   "ghosts": [
