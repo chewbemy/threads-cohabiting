@@ -1,19 +1,6 @@
 {
-  "counter": 627,
+  "counter": 628,
   "posts": [
-    {
-      "date": "2026-12-06T17:02:23+00:00",
-      "text": "🏡 Toilet roll: over the top, or under?",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Toilet roll: over the top, or under?",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "18122594314779235",
-      "reply_id": "18100112198142842"
-    },
     {
       "date": "2026-12-06T17:31:59+00:00",
       "text": "Cereal: milk first, or cereal first? 🧡",
@@ -5369,6 +5356,20 @@
       "community": null,
       "thread_id": "18216141685367384",
       "reply_id": "18132475549898593"
+    },
+    {
+      "date": "2026-12-23T14:32:31+00:00",
+      "text": "Which of you hides the good chocolate, and where? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Which of you hides the good chocolate, and where?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18069411821659212",
+      "reply_id": null
     }
   ],
   "ghosts": [
