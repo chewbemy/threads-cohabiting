@@ -1,19 +1,6 @@
 {
-  "counter": 640,
+  "counter": 641,
   "posts": [
-    {
-      "date": "2026-12-06T23:32:09+00:00",
-      "text": "Bread: bread bin, paper bag, or the fridge? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Bread: bread bin, paper bag, or the fridge?",
-      "product": null,
-      "community": null,
-      "thread_id": "17995068995861018",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T12:02:13+00:00",
       "text": "Leftovers: labelled container, or mystery tupperware? 🧡",
@@ -5381,6 +5368,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "17997179049069755",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T21:02:18+00:00",
+      "text": "What song does your kitchen play on cleaning day? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "What song does your kitchen play on cleaning day?",
+      "product": null,
+      "community": null,
+      "thread_id": "18355627939251939",
       "reply_id": null
     }
   ],
