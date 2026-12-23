@@ -1,19 +1,6 @@
 {
-  "counter": 633,
+  "counter": 634,
   "posts": [
-    {
-      "date": "2026-12-06T20:02:21+00:00",
-      "text": "Wi-Fi password: memorised, or on a sticky note? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Wi-Fi password: memorised, or on a sticky note?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "17964044238258148",
-      "reply_id": "17919501993478994"
-    },
     {
       "date": "2026-12-06T20:32:18+00:00",
       "text": "Who hides the good scissors from everyone? 🏡",
@@ -5375,6 +5362,20 @@
       "community": null,
       "thread_id": "17981786441934609",
       "reply_id": "17960586183316550"
+    },
+    {
+      "date": "2026-12-23T17:32:39+00:00",
+      "text": "Bed made every day, or only when guests visit? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Bed made every day, or only when guests visit?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18231323920340945",
+      "reply_id": null
     }
   ],
   "ghosts": [
