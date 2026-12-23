@@ -1,19 +1,6 @@
 {
-  "counter": 642,
+  "counter": 643,
   "posts": [
-    {
-      "date": "2026-12-07T12:32:19+00:00",
-      "text": "Sponge: rinsed and dried, or squelching forever? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Sponge: rinsed and dried, or squelching forever?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18164088034507041",
-      "reply_id": "18133658464831621"
-    },
     {
       "date": "2026-12-07T13:02:20+00:00",
       "text": "Snooze button: one press, or five more minutes forever? 🏡",
@@ -5384,6 +5371,20 @@
       "community": "marriage",
       "thread_id": "18246029404316270",
       "reply_id": "17910705738354156"
+    },
+    {
+      "date": "2026-12-23T22:02:39+00:00",
+      "text": "Weekend plans: booked weeks ahead, or decided over breakfast? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Weekend plans: booked weeks ahead, or decided over breakfast?",
+      "product": null,
+      "community": null,
+      "thread_id": "18102660995109823",
+      "reply_id": null
     }
   ],
   "ghosts": [
