@@ -1,19 +1,6 @@
 {
-  "counter": 628,
+  "counter": 629,
   "posts": [
-    {
-      "date": "2026-12-06T17:31:59+00:00",
-      "text": "Cereal: milk first, or cereal first? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Cereal: milk first, or cereal first?",
-      "product": null,
-      "community": null,
-      "thread_id": "17917545213591751",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T18:02:17+00:00",
       "text": "Window at night: cracked open, or fully shut? 💚",
@@ -5369,6 +5356,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18069411821659212",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T15:02:25+00:00",
+      "text": "Which appliance do you two argue about most? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Which appliance do you two argue about most?",
+      "product": null,
+      "community": null,
+      "thread_id": "18112724312364005",
       "reply_id": null
     }
   ],
