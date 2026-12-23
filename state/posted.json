@@ -1,19 +1,6 @@
 {
-  "counter": 639,
+  "counter": 640,
   "posts": [
-    {
-      "date": "2026-12-06T23:02:22+00:00",
-      "text": "Mugs: favourite one each, or whatever is clean? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Mugs: favourite one each, or whatever is clean?",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "18140632615642121",
-      "reply_id": "18086752754418126"
-    },
     {
       "date": "2026-12-06T23:32:09+00:00",
       "text": "Bread: bread bin, paper bag, or the fridge? 🧡",
@@ -5381,6 +5368,20 @@
       "community": null,
       "thread_id": "18080042720756871",
       "reply_id": "18130447075937121"
+    },
+    {
+      "date": "2026-12-23T20:32:16+00:00",
+      "text": "Ketchup: on everything, or only on chips? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Ketchup: on everything, or only on chips?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17997179049069755",
+      "reply_id": null
     }
   ],
   "ghosts": [
