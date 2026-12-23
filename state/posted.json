@@ -1,19 +1,6 @@
 {
-  "counter": 636,
+  "counter": 637,
   "posts": [
-    {
-      "date": "2026-12-06T21:32:08+00:00",
-      "text": "🌿 Bath mat: folded, flat, or flung over the tub?",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Bath mat: folded, flat, or flung over the tub?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18133587320474429",
-      "reply_id": "18138329905830626"
-    },
     {
       "date": "2026-12-06T22:02:17+00:00",
       "text": "Phone charger: always by the bed, or wandering the house? 💚",
@@ -5378,6 +5365,20 @@
       "community": "gay",
       "thread_id": "17953483416072546",
       "reply_id": "18150717286575479"
+    },
+    {
+      "date": "2026-12-23T19:02:22+00:00",
+      "text": "Plants: thriving, or quietly wilting on the windowsill? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Plants: thriving, or quietly wilting on the windowsill?",
+      "product": null,
+      "community": null,
+      "thread_id": "17973292041246493",
+      "reply_id": null
     }
   ],
   "ghosts": [
