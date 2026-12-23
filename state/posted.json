@@ -1,19 +1,6 @@
 {
-  "counter": 645,
+  "counter": 646,
   "posts": [
-    {
-      "date": "2026-12-07T14:02:26+00:00",
-      "text": "Fridge door: magnets, takeaway menus, or bare and shiny? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Fridge door: magnets, takeaway menus, or bare and shiny?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "18108189719531483",
-      "reply_id": "18093700280263806"
-    },
     {
       "date": "2026-12-07T14:32:05+00:00",
       "text": "Towels: hung up neatly, or a damp heap somewhere? 🧡",
@@ -5387,6 +5374,20 @@
       "community": null,
       "thread_id": "18118298708218610",
       "reply_id": "18104547494453685"
+    },
+    {
+      "date": "2026-12-23T23:32:18+00:00",
+      "text": "Bread: freezer slices, or a sad stale heel? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Bread: freezer slices, or a sad stale heel?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18118213922140433",
+      "reply_id": null
     }
   ],
   "ghosts": [
