@@ -1,19 +1,6 @@
 {
-  "counter": 643,
+  "counter": 644,
   "posts": [
-    {
-      "date": "2026-12-07T13:02:20+00:00",
-      "text": "Snooze button: one press, or five more minutes forever? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Snooze button: one press, or five more minutes forever?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18075035909772715",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T13:32:11+00:00",
       "text": "Which of you is the official taste-tester while cooking? 🌿",
@@ -5384,6 +5371,20 @@
       "product": null,
       "community": null,
       "thread_id": "18102660995109823",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T22:32:18+00:00",
+      "text": "Lights off: last one out, or whoever's nearest the switch? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Lights off: last one out, or whoever's nearest the switch?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18108296204376383",
       "reply_id": null
     }
   ],
