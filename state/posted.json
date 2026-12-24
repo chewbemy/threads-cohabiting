@@ -1,19 +1,6 @@
 {
-  "counter": 656,
+  "counter": 657,
   "posts": [
-    {
-      "date": "2026-12-07T20:02:22+00:00",
-      "text": "Spice rack: alphabetical, or whatever fits anywhere? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Spice rack: alphabetical, or whatever fits anywhere?",
-      "product": null,
-      "community": null,
-      "thread_id": "17882231199635522",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T20:31:55+00:00",
       "text": "🧡 Coffee: one shared pot, or everyone brews their own?",
@@ -5398,6 +5385,20 @@
       "community": "gay",
       "thread_id": "17879248596601992",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T17:02:17+00:00",
+      "text": "Batteries: always in one drawer, or hunted down at midnight? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Batteries: always in one drawer, or hunted down at midnight?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18134453888311531",
+      "reply_id": "18134041294850605"
     }
   ],
   "ghosts": [
@@ -5550,6 +5551,11 @@
       "date": "2026-12-23T17:01:41+00:00",
       "text": "Ghost question 🔑 Who sets the alarm, and who hits snooze four times, then swears they were awake since six? Confess in one line.",
       "thread_id": "18102629627674851"
+    },
+    {
+      "date": "2026-12-24T17:01:30+00:00",
+      "text": "🔑 Guests due in ten minutes: who does the frantic sweep, and who is shoving the laundry into the oven? One line is plenty.",
+      "thread_id": "17914976058606443"
     }
   ],
   "started": "2026-11-24"
