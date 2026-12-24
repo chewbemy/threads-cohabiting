@@ -1,19 +1,6 @@
 {
-  "counter": 659,
+  "counter": 660,
   "posts": [
-    {
-      "date": "2026-12-07T21:32:13+00:00",
-      "text": "Shower length: quick rinse, or thinking time? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Shower length: quick rinse, or thinking time?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18510798118096165",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T22:02:25+00:00",
       "text": "Sofa seat: claimed for life, or first come, first served? 💚",
@@ -5401,6 +5388,20 @@
       "community": null,
       "thread_id": "18043918940650216",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T18:32:27+00:00",
+      "text": "Fridge door: covered in notes, or completely bare? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Fridge door: covered in notes, or completely bare?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18122797487523130",
+      "reply_id": "18156344452555963"
     }
   ],
   "ghosts": [
