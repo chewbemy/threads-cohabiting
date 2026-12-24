@@ -1,19 +1,6 @@
 {
-  "counter": 668,
+  "counter": 669,
   "posts": [
-    {
-      "date": "2026-12-08T14:02:28+00:00",
-      "text": "Who sings loudest in the shower? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Who sings loudest in the shower?",
-      "product": null,
-      "community": null,
-      "thread_id": "18219339928361652",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T14:32:22+00:00",
       "text": "Pillows: two each, or one shared heap? 🔑",
@@ -5410,6 +5397,20 @@
       "community": "gay",
       "thread_id": "18352187389256318",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T23:02:30+00:00",
+      "text": "Sunday tidy-up: first thing, or after lunch? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Sunday tidy-up: first thing, or after lunch?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18101165435152589",
+      "reply_id": "18394447957235517"
     }
   ],
   "ghosts": [
