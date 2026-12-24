@@ -1,19 +1,6 @@
 {
-  "counter": 669,
+  "counter": 670,
   "posts": [
-    {
-      "date": "2026-12-08T14:32:22+00:00",
-      "text": "Pillows: two each, or one shared heap? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Pillows: two each, or one shared heap?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "18037813442675042",
-      "reply_id": "18123080794986589"
-    },
     {
       "date": "2026-12-08T15:02:26+00:00",
       "text": "Toilet roll: over or under, no cheating? 💚",
@@ -5411,6 +5398,20 @@
       "community": null,
       "thread_id": "18101165435152589",
       "reply_id": "18394447957235517"
+    },
+    {
+      "date": "2026-12-24T23:32:13+00:00",
+      "text": "Shoes by the door: lined up, or everywhere? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Shoes by the door: lined up, or everywhere?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18097329161287515",
+      "reply_id": null
     }
   ],
   "ghosts": [
