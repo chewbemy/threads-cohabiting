@@ -1,19 +1,6 @@
 {
-  "counter": 655,
+  "counter": 656,
   "posts": [
-    {
-      "date": "2026-12-07T19:35:11+00:00",
-      "text": "Bed made every morning, or only when guests arrive? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Bed made every morning, or only when guests arrive?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "17951716551071106",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T20:02:22+00:00",
       "text": "Spice rack: alphabetical, or whatever fits anywhere? 🧡",
@@ -5396,6 +5383,20 @@
       "product": null,
       "community": null,
       "thread_id": "17922952269513913",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T16:32:24+00:00",
+      "text": "Alarm snooze: one press, or five more minutes? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Alarm snooze: one press, or five more minutes?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17879248596601992",
       "reply_id": null
     }
   ],
