@@ -1,19 +1,6 @@
 {
-  "counter": 667,
+  "counter": 668,
   "posts": [
-    {
-      "date": "2026-12-08T13:32:18+00:00",
-      "text": "Shoes by the door: lined up, or scattered everywhere? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Shoes by the door: lined up, or scattered everywhere?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18182598049445328",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T14:02:28+00:00",
       "text": "Who sings loudest in the shower? 🧡",
@@ -5408,6 +5395,20 @@
       "product": null,
       "community": null,
       "thread_id": "18033957929914614",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T22:32:02+00:00",
+      "text": "Sofa seat: claimed for life, or taken in turns? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Sofa seat: claimed for life, or taken in turns?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18352187389256318",
       "reply_id": null
     }
   ],
