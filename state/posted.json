@@ -1,19 +1,6 @@
 {
-  "counter": 647,
+  "counter": 648,
   "posts": [
-    {
-      "date": "2026-12-07T15:02:24+00:00",
-      "text": "Thermostat: one degree up, or grab a jumper? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Thermostat: one degree up, or grab a jumper?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18157245580547510",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T15:36:38+00:00",
       "text": "Which mystery jar has lived in your fridge longest? 🌿",
@@ -5389,6 +5376,20 @@
       "community": null,
       "thread_id": "18409795402161826",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T12:32:20+00:00",
+      "text": "Phone charger: one per room, or one wandering cable? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Phone charger: one per room, or one wandering cable?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18134659544481015",
+      "reply_id": "18394458130224297"
     }
   ],
   "ghosts": [
