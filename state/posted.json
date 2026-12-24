@@ -1,19 +1,6 @@
 {
-  "counter": 649,
+  "counter": 650,
   "posts": [
-    {
-      "date": "2026-12-07T16:32:02+00:00",
-      "text": "Who reads the instructions when flat-pack furniture arrives? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "TEXT",
-      "figure": null,
-      "card": "Who reads the instructions when flat-pack furniture arrives?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18135087166790626",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T17:02:21+00:00",
       "text": "Kettle: filled to the brim, or just one cup? 🏡",
@@ -5390,6 +5377,20 @@
       "product": null,
       "community": null,
       "thread_id": "17888358189630193",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T13:32:24+00:00",
+      "text": "Which room is always the coldest in your place? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Which room is always the coldest in your place?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18123899375582355",
       "reply_id": null
     }
   ],
