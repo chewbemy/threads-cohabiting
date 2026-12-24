@@ -1,19 +1,6 @@
 {
-  "counter": 664,
+  "counter": 665,
   "posts": [
-    {
-      "date": "2026-12-08T12:02:22+00:00",
-      "text": "Ice tray: refilled straight away, or empty for someone else? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Ice tray: refilled straight away, or empty for someone else?",
-      "product": null,
-      "community": null,
-      "thread_id": "18023053037973412",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T12:31:59+00:00",
       "text": "Takeaway night: same order every time, or menu roulette? 🧡",
@@ -5405,6 +5392,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "17973516795212130",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T21:02:34+00:00",
+      "text": "Morning chat: full sentences, or grunts until coffee? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Morning chat: full sentences, or grunts until coffee?",
+      "product": null,
+      "community": null,
+      "thread_id": "18121881173167075",
       "reply_id": null
     }
   ],
