@@ -1,19 +1,6 @@
 {
-  "counter": 658,
+  "counter": 659,
   "posts": [
-    {
-      "date": "2026-12-07T21:02:05+00:00",
-      "text": "Tea bags: squeezed, binned, or left in the mug? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Tea bags: squeezed, binned, or left in the mug?",
-      "product": null,
-      "community": null,
-      "thread_id": "18160405522532229",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T21:32:13+00:00",
       "text": "Shower length: quick rinse, or thinking time? 🧡",
@@ -5399,6 +5386,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18006587921813159",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T18:02:32+00:00",
+      "text": "Kettle: filled to the brim, or just enough for one? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Kettle: filled to the brim, or just enough for one?",
+      "product": null,
+      "community": null,
+      "thread_id": "18043918940650216",
       "reply_id": null
     }
   ],
