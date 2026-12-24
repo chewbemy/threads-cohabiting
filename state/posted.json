@@ -1,19 +1,6 @@
 {
-  "counter": 657,
+  "counter": 658,
   "posts": [
-    {
-      "date": "2026-12-07T20:31:55+00:00",
-      "text": "🧡 Coffee: one shared pot, or everyone brews their own?",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Coffee: one shared pot, or everyone brews their own?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "18122741459586259",
-      "reply_id": "17999405559021339"
-    },
     {
       "date": "2026-12-07T21:02:05+00:00",
       "text": "Tea bags: squeezed, binned, or left in the mug? 💚",
@@ -5399,6 +5386,20 @@
       "community": null,
       "thread_id": "18134453888311531",
       "reply_id": "18134041294850605"
+    },
+    {
+      "date": "2026-12-24T17:32:14+00:00",
+      "text": "Clean laundry: folded straight away, or living in the basket? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Clean laundry: folded straight away, or living in the basket?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18006587921813159",
+      "reply_id": null
     }
   ],
   "ghosts": [
