@@ -1,19 +1,6 @@
 {
-  "counter": 652,
+  "counter": 653,
   "posts": [
-    {
-      "date": "2026-12-07T18:02:26+00:00",
-      "text": "Who falls asleep first during film night? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Who falls asleep first during film night?",
-      "product": null,
-      "community": null,
-      "thread_id": "18111194474248248",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T18:32:04+00:00",
       "text": "Toothpaste: squeezed from the bottom, or the middle? 🌿",
@@ -5393,6 +5380,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18038848415882785",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T15:02:18+00:00",
+      "text": "Who knows where the spare key is? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Who knows where the spare key is?",
+      "product": null,
+      "community": null,
+      "thread_id": "17973063045218446",
       "reply_id": null
     }
   ],
