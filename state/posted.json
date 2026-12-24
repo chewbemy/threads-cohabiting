@@ -1,19 +1,6 @@
 {
-  "counter": 654,
+  "counter": 655,
   "posts": [
-    {
-      "date": "2026-12-07T19:02:21+00:00",
-      "text": "Hangers: all facing one way, or total chaos? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Hangers: all facing one way, or total chaos?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "17961429726271437",
-      "reply_id": "17900471061418429"
-    },
     {
       "date": "2026-12-07T19:35:11+00:00",
       "text": "Bed made every morning, or only when guests arrive? 🧡",
@@ -5396,6 +5383,20 @@
       "community": "marriage",
       "thread_id": "18664889593021488",
       "reply_id": "17941417710414907"
+    },
+    {
+      "date": "2026-12-24T16:02:27+00:00",
+      "text": "What's in the drawer nobody dares to open? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "What's in the drawer nobody dares to open?",
+      "product": null,
+      "community": null,
+      "thread_id": "17922952269513913",
+      "reply_id": null
     }
   ],
   "ghosts": [
