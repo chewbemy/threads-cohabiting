@@ -1,19 +1,6 @@
 {
-  "counter": 666,
+  "counter": 667,
   "posts": [
-    {
-      "date": "2026-12-08T13:02:19+00:00",
-      "text": "Dishwasher: expert Tetris, or whatever fits? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Dishwasher: expert Tetris, or whatever fits?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18486311410118760",
-      "reply_id": "18147272839609462"
-    },
     {
       "date": "2026-12-08T13:32:18+00:00",
       "text": "Shoes by the door: lined up, or scattered everywhere? 💚",
@@ -5408,6 +5395,20 @@
       "community": "marriage",
       "thread_id": "17945862885400780",
       "reply_id": "18121582202041717"
+    },
+    {
+      "date": "2026-12-24T22:02:28+00:00",
+      "text": "Who steals the duvet in the night? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Who steals the duvet in the night?",
+      "product": null,
+      "community": null,
+      "thread_id": "18033957929914614",
+      "reply_id": null
     }
   ],
   "ghosts": [
