@@ -1,19 +1,6 @@
 {
-  "counter": 650,
+  "counter": 651,
   "posts": [
-    {
-      "date": "2026-12-07T17:02:21+00:00",
-      "text": "Kettle: filled to the brim, or just one cup? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Kettle: filled to the brim, or just one cup?",
-      "product": null,
-      "community": null,
-      "thread_id": "18087168377541467",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T17:32:19+00:00",
       "text": "Who always forgets to buy the milk? 🏡",
@@ -5392,6 +5379,20 @@
       "community": "marriage",
       "thread_id": "18123899375582355",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T14:02:32+00:00",
+      "text": "🏡 What's the first thing you two bought together?",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "What's the first thing you two bought together?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "17977578957018599",
+      "reply_id": "18032605277939857"
     }
   ],
   "ghosts": [
