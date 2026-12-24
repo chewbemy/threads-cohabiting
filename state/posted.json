@@ -1,19 +1,6 @@
 {
-  "counter": 660,
+  "counter": 661,
   "posts": [
-    {
-      "date": "2026-12-07T22:02:25+00:00",
-      "text": "Sofa seat: claimed for life, or first come, first served? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Sofa seat: claimed for life, or first come, first served?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "17915651427571806",
-      "reply_id": "17971230063217179"
-    },
     {
       "date": "2026-12-07T22:32:04+00:00",
       "text": "Bin bag: changed when full, or when it bursts? 🌿",
@@ -5402,6 +5389,20 @@
       "community": "gay",
       "thread_id": "18122797487523130",
       "reply_id": "18156344452555963"
+    },
+    {
+      "date": "2026-12-24T19:02:38+00:00",
+      "text": "Who sings off-key while cooking in your place? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Who sings off-key while cooking in your place?",
+      "product": null,
+      "community": null,
+      "thread_id": "18135152647699817",
+      "reply_id": null
     }
   ],
   "ghosts": [
