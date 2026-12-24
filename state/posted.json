@@ -1,19 +1,6 @@
 {
-  "counter": 663,
+  "counter": 664,
   "posts": [
-    {
-      "date": "2026-12-07T23:32:16+00:00",
-      "text": "Remote control: always lost, or magically in one spot? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Remote control: always lost, or magically in one spot?",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "17999528694077405",
-      "reply_id": "18426188407152820"
-    },
     {
       "date": "2026-12-08T12:02:22+00:00",
       "text": "Ice tray: refilled straight away, or empty for someone else? 💚",
@@ -5405,6 +5392,20 @@
       "community": null,
       "thread_id": "18171930013472138",
       "reply_id": "18235452421336728"
+    },
+    {
+      "date": "2026-12-24T20:32:15+00:00",
+      "text": "Thermostat: secretly nudged up, or hands off? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Thermostat: secretly nudged up, or hands off?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17973516795212130",
+      "reply_id": null
     }
   ],
   "ghosts": [
