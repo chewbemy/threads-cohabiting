@@ -1,19 +1,6 @@
 {
-  "counter": 665,
+  "counter": 666,
   "posts": [
-    {
-      "date": "2026-12-08T12:31:59+00:00",
-      "text": "Takeaway night: same order every time, or menu roulette? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Takeaway night: same order every time, or menu roulette?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "17887822755525078",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T13:02:19+00:00",
       "text": "Dishwasher: expert Tetris, or whatever fits? 🔑",
@@ -5407,6 +5394,20 @@
       "community": null,
       "thread_id": "18121881173167075",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T21:32:24+00:00",
+      "text": "Which chore does everyone quietly avoid in your place? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Which chore does everyone quietly avoid in your place?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "17945862885400780",
+      "reply_id": "18121582202041717"
     }
   ],
   "ghosts": [
