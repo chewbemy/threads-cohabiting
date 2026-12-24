@@ -1,19 +1,6 @@
 {
-  "counter": 646,
+  "counter": 647,
   "posts": [
-    {
-      "date": "2026-12-07T14:32:05+00:00",
-      "text": "Towels: hung up neatly, or a damp heap somewhere? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Towels: hung up neatly, or a damp heap somewhere?",
-      "product": null,
-      "community": null,
-      "thread_id": "18199663663399616",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T15:02:24+00:00",
       "text": "Thermostat: one degree up, or grab a jumper? 🧡",
@@ -5387,6 +5374,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18118213922140433",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T12:02:37+00:00",
+      "text": "Do you say goodnight out loud, or just wave? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Do you say goodnight out loud, or just wave?",
+      "product": null,
+      "community": null,
+      "thread_id": "18409795402161826",
       "reply_id": null
     }
   ],
