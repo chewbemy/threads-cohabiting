@@ -1,19 +1,6 @@
 {
-  "counter": 661,
+  "counter": 662,
   "posts": [
-    {
-      "date": "2026-12-07T22:32:04+00:00",
-      "text": "Bin bag: changed when full, or when it bursts? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Bin bag: changed when full, or when it bursts?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18141020653638064",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T23:02:20+00:00",
       "text": "Houseplants: one carer, or everyone secretly hoping? 🏡",
@@ -5402,6 +5389,20 @@
       "product": null,
       "community": null,
       "thread_id": "18135152647699817",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T19:32:19+00:00",
+      "text": "Movie night: popcorn before the film, or during? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Movie night: popcorn before the film, or during?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18125150113969127",
       "reply_id": null
     }
   ],
