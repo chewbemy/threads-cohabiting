@@ -1,19 +1,6 @@
 {
-  "counter": 651,
+  "counter": 652,
   "posts": [
-    {
-      "date": "2026-12-07T17:32:19+00:00",
-      "text": "Who always forgets to buy the milk? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Who always forgets to buy the milk?",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "18113879822223400",
-      "reply_id": "17921400273538544"
-    },
     {
       "date": "2026-12-07T18:02:26+00:00",
       "text": "Who falls asleep first during film night? 🧡",
@@ -5393,6 +5380,20 @@
       "community": null,
       "thread_id": "17977578957018599",
       "reply_id": "18032605277939857"
+    },
+    {
+      "date": "2026-12-24T14:32:25+00:00",
+      "text": "Lonely socks: binned, or kept for a someday pair? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Lonely socks: binned, or kept for a someday pair?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18038848415882785",
+      "reply_id": null
     }
   ],
   "ghosts": [
