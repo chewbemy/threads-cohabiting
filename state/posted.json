@@ -1,19 +1,6 @@
 {
-  "counter": 676,
+  "counter": 677,
   "posts": [
-    {
-      "date": "2026-12-08T18:02:17+00:00",
-      "text": "Night light: on all night, or total darkness? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Night light: on all night, or total darkness?",
-      "product": null,
-      "community": null,
-      "thread_id": "18133723559510993",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T18:32:18+00:00",
       "text": "Window open at night: fresh air or cold feet? 🏡",
@@ -5417,6 +5404,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "17939444304145912",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T15:02:29+00:00",
+      "text": "Sponge: squeezed dry, or sitting in a puddle? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Sponge: squeezed dry, or sitting in a puddle?",
+      "product": null,
+      "community": null,
+      "thread_id": "18001376436059048",
       "reply_id": null
     }
   ],
