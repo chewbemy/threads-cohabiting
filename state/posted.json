@@ -1,19 +1,6 @@
 {
-  "counter": 672,
+  "counter": 673,
   "posts": [
-    {
-      "date": "2026-12-08T16:02:26+00:00",
-      "text": "Shopping list: on paper, phone, or in your heads? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Shopping list: on paper, phone, or in your heads?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18459951106192766",
-      "reply_id": "18092319497321718"
-    },
     {
       "date": "2026-12-08T16:32:08+00:00",
       "text": "Laundry: washed weekly, or when the socks run out? 🧡",
@@ -5414,6 +5401,20 @@
       "community": "gay",
       "thread_id": "18104175518413652",
       "reply_id": "18099880394170800"
+    },
+    {
+      "date": "2026-12-25T13:02:33+00:00",
+      "text": "Which appliance in your place has the most drama? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Which appliance in your place has the most drama?",
+      "product": null,
+      "community": null,
+      "thread_id": "18083740700734790",
+      "reply_id": null
     }
   ],
   "ghosts": [
