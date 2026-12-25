@@ -1,19 +1,6 @@
 {
-  "counter": 678,
+  "counter": 679,
   "posts": [
-    {
-      "date": "2026-12-08T19:02:20+00:00",
-      "text": "Cushions: plumped up on the sofa, or left flat? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Cushions: plumped up on the sofa, or left flat?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18136770019826587",
-      "reply_id": "18133431853868165"
-    },
     {
       "date": "2026-12-08T19:32:17+00:00",
       "text": "Charger: always in the wrong room, or neatly plugged in? 💚",
@@ -5420,6 +5407,20 @@
       "community": "marriage",
       "thread_id": "18023002583957895",
       "reply_id": "17983603509150371"
+    },
+    {
+      "date": "2026-12-25T16:02:32+00:00",
+      "text": "Mugs: one favourite each, or a shared pile? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Mugs: one favourite each, or a shared pile?",
+      "product": null,
+      "community": null,
+      "thread_id": "18105881096545313",
+      "reply_id": null
     }
   ],
   "ghosts": [
