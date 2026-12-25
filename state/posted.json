@@ -1,19 +1,6 @@
 {
-  "counter": 679,
+  "counter": 680,
   "posts": [
-    {
-      "date": "2026-12-08T19:32:17+00:00",
-      "text": "Charger: always in the wrong room, or neatly plugged in? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Charger: always in the wrong room, or neatly plugged in?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18111468188458961",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T20:02:10+00:00",
       "text": "Odd socks: kept hopefully, or thrown out? 🌿",
@@ -5420,6 +5407,20 @@
       "product": null,
       "community": null,
       "thread_id": "18105881096545313",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T16:32:24+00:00",
+      "text": "Houseplants: thriving, or a graveyard on the windowsill? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Houseplants: thriving, or a graveyard on the windowsill?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18382471252214711",
       "reply_id": null
     }
   ],
