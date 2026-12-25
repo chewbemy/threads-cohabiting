@@ -1,19 +1,6 @@
 {
-  "counter": 675,
+  "counter": 676,
   "posts": [
-    {
-      "date": "2026-12-08T17:32:10+00:00",
-      "text": "Biscuits in bed: allowed, banned, or only on Sundays? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Biscuits in bed: allowed, banned, or only on Sundays?",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "18192757186420429",
-      "reply_id": "17918710236489447"
-    },
     {
       "date": "2026-12-08T18:02:17+00:00",
       "text": "Night light: on all night, or total darkness? 🔑",
@@ -5417,6 +5404,20 @@
       "community": null,
       "thread_id": "18125667283750213",
       "reply_id": "17897381511686981"
+    },
+    {
+      "date": "2026-12-25T14:32:27+00:00",
+      "text": "Blinds: open all night, or fully shut like a cave? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Blinds: open all night, or fully shut like a cave?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17939444304145912",
+      "reply_id": null
     }
   ],
   "ghosts": [
