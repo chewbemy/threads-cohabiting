@@ -1,19 +1,6 @@
 {
-  "counter": 681,
+  "counter": 682,
   "posts": [
-    {
-      "date": "2026-12-08T20:32:15+00:00",
-      "text": "Who wins the duvet tug-of-war at night? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Who wins the duvet tug-of-war at night?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "17962075809275180",
-      "reply_id": "18102477308394463"
-    },
     {
       "date": "2026-12-08T21:02:31+00:00",
       "text": "Which room gets the most unplanned naps? 🌿",
@@ -5423,6 +5410,20 @@
       "community": null,
       "thread_id": "18109832393016476",
       "reply_id": "17969903334252220"
+    },
+    {
+      "date": "2026-12-25T17:32:23+00:00",
+      "text": "Which noise at 3am makes you both sit up? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Which noise at 3am makes you both sit up?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18153564538564775",
+      "reply_id": null
     }
   ],
   "ghosts": [
