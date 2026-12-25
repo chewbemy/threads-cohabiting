@@ -1,19 +1,6 @@
 {
-  "counter": 689,
+  "counter": 690,
   "posts": [
-    {
-      "date": "2026-12-09T12:32:14+00:00",
-      "text": "Bath towels: hung up, or draped over the chair? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Bath towels: hung up, or draped over the chair?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "17880910815636707",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T13:02:26+00:00",
       "text": "Dinner plan: decided on Sunday, or at 6pm panic? 🔑",
@@ -5431,6 +5418,20 @@
       "community": null,
       "thread_id": "18089631554713849",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T21:32:21+00:00",
+      "text": "Lights left on in empty rooms: forgiven, or fined? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Lights left on in empty rooms: forgiven, or fined?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18091416308706870",
+      "reply_id": "18114647708524540"
     }
   ],
   "ghosts": [
