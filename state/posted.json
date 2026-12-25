@@ -1,19 +1,6 @@
 {
-  "counter": 683,
+  "counter": 684,
   "posts": [
-    {
-      "date": "2026-12-08T21:31:58+00:00",
-      "text": "Wi-Fi password: written down, or shouted across the room? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Wi-Fi password: written down, or shouted across the room?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18114691442242222",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T22:02:21+00:00",
       "text": "Lights off: who does the final room check? 🔑",
@@ -5425,6 +5412,20 @@
       "community": null,
       "thread_id": "18148886980610116",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T18:32:21+00:00",
+      "text": "Dishwasher: loaded your way, or a team sport? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Dishwasher: loaded your way, or a team sport?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "18150188314591830",
+      "reply_id": "18162426286513194"
     }
   ],
   "ghosts": [
