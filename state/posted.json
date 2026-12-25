@@ -1,19 +1,6 @@
 {
-  "counter": 680,
+  "counter": 681,
   "posts": [
-    {
-      "date": "2026-12-08T20:02:10+00:00",
-      "text": "Odd socks: kept hopefully, or thrown out? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Odd socks: kept hopefully, or thrown out?",
-      "product": null,
-      "community": null,
-      "thread_id": "18084890753717492",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T20:32:15+00:00",
       "text": "Who wins the duvet tug-of-war at night? 🔑",
@@ -5422,6 +5409,20 @@
       "community": "gay",
       "thread_id": "18382471252214711",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T17:02:29+00:00",
+      "text": "Who wins the remote control fight most nights? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Who wins the remote control fight most nights?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18109832393016476",
+      "reply_id": "17969903334252220"
     }
   ],
   "ghosts": [
@@ -5579,6 +5580,11 @@
       "date": "2026-12-24T17:01:30+00:00",
       "text": "🔑 Guests due in ten minutes: who does the frantic sweep, and who is shoving the laundry into the oven? One line is plenty.",
       "thread_id": "17914976058606443"
+    },
+    {
+      "date": "2026-12-25T17:01:43+00:00",
+      "text": "Which household chore would you happily trade away forever, and what would you offer in exchange? One line is plenty 🌿",
+      "thread_id": "18421052008089428"
     }
   ],
   "started": "2026-11-24"
