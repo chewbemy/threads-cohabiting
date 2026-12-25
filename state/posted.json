@@ -1,19 +1,6 @@
 {
-  "counter": 688,
+  "counter": 689,
   "posts": [
-    {
-      "date": "2026-12-09T12:02:11+00:00",
-      "text": "Cereal first, or milk first? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Cereal first, or milk first?",
-      "product": null,
-      "community": null,
-      "thread_id": "17951967876072098",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T12:32:14+00:00",
       "text": "Bath towels: hung up, or draped over the chair? 🌿",
@@ -5429,6 +5416,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18365892709219207",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T21:02:31+00:00",
+      "text": "Phone charger: one cable, or three living in different rooms? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Phone charger: one cable, or three living in different rooms?",
+      "product": null,
+      "community": null,
+      "thread_id": "18089631554713849",
       "reply_id": null
     }
   ],
