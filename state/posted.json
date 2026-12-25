@@ -1,19 +1,6 @@
 {
-  "counter": 670,
+  "counter": 671,
   "posts": [
-    {
-      "date": "2026-12-08T15:02:26+00:00",
-      "text": "Toilet roll: over or under, no cheating? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Toilet roll: over or under, no cheating?",
-      "product": null,
-      "community": null,
-      "thread_id": "17920795824494527",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T15:32:21+00:00",
       "text": "Chocolate stash: hidden well, shared, or already gone? 🧡",
@@ -5411,6 +5398,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18097329161287515",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T12:02:29+00:00",
+      "text": "Shower: quick rinse, or long thinking session? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Shower: quick rinse, or long thinking session?",
+      "product": null,
+      "community": null,
+      "thread_id": "17907658344374100",
       "reply_id": null
     }
   ],
