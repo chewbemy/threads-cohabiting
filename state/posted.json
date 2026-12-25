@@ -1,19 +1,6 @@
 {
-  "counter": 677,
+  "counter": 678,
   "posts": [
-    {
-      "date": "2026-12-08T18:32:18+00:00",
-      "text": "Window open at night: fresh air or cold feet? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Window open at night: fresh air or cold feet?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18120678026626594",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T19:02:20+00:00",
       "text": "Cushions: plumped up on the sofa, or left flat? 🔑",
@@ -5419,6 +5406,20 @@
       "community": null,
       "thread_id": "18001376436059048",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T15:32:19+00:00",
+      "text": "Bin day: remembered in time, or chased down the street? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Bin day: remembered in time, or chased down the street?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18023002583957895",
+      "reply_id": "17983603509150371"
     }
   ],
   "ghosts": [
