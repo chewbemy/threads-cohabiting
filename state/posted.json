@@ -1,19 +1,6 @@
 {
-  "counter": 692,
+  "counter": 693,
   "posts": [
-    {
-      "date": "2026-12-09T14:02:22+00:00",
-      "text": "Butter: left out on the counter, or fridge-cold always? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Butter: left out on the counter, or fridge-cold always?",
-      "product": null,
-      "community": null,
-      "thread_id": "18107929505347074",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T14:32:02+00:00",
       "text": "Who notices the bins are full first? 💚",
@@ -5434,6 +5421,20 @@
       "community": "gay",
       "thread_id": "18123988685061090",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T23:02:39+00:00",
+      "text": "Toilet roll: swapped when empty, or a bare cardboard tube? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Toilet roll: swapped when empty, or a bare cardboard tube?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18137558911747328",
+      "reply_id": "17907352998609885"
     }
   ],
   "ghosts": [
