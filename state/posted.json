@@ -1,19 +1,6 @@
 {
-  "counter": 674,
+  "counter": 675,
   "posts": [
-    {
-      "date": "2026-12-08T17:02:14+00:00",
-      "text": "💚 First words of the morning: chatty, grunts or silence?",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "First words of the morning: chatty, grunts or silence?",
-      "product": null,
-      "community": null,
-      "thread_id": "17990952297107873",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T17:32:10+00:00",
       "text": "Biscuits in bed: allowed, banned, or only on Sundays? 🏡",
@@ -5416,6 +5403,20 @@
       "community": "marriage",
       "thread_id": "17943720474407436",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T14:02:30+00:00",
+      "text": "Shopping list: paper, phone, or in someone's head? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Shopping list: paper, phone, or in someone's head?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18125667283750213",
+      "reply_id": "17897381511686981"
     }
   ],
   "ghosts": [
