@@ -1,19 +1,6 @@
 {
-  "counter": 684,
+  "counter": 685,
   "posts": [
-    {
-      "date": "2026-12-08T22:02:21+00:00",
-      "text": "Lights off: who does the final room check? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Lights off: who does the final room check?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18364492162217487",
-      "reply_id": "18000976620100510"
-    },
     {
       "date": "2026-12-08T22:32:06+00:00",
       "text": "Alarm: one snooze, or five more minutes forever? 🔑",
@@ -5426,6 +5413,20 @@
       "community": "gay",
       "thread_id": "18150188314591830",
       "reply_id": "18162426286513194"
+    },
+    {
+      "date": "2026-12-25T19:02:16+00:00",
+      "text": "Who eats the last yoghurt and pretends it wasn't them? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Who eats the last yoghurt and pretends it wasn't them?",
+      "product": null,
+      "community": null,
+      "thread_id": "18002586749833826",
+      "reply_id": null
     }
   ],
   "ghosts": [
