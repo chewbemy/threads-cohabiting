@@ -1,19 +1,6 @@
 {
-  "counter": 691,
+  "counter": 692,
   "posts": [
-    {
-      "date": "2026-12-09T13:32:13+00:00",
-      "text": "Thermostat: 19 degrees, or wrapped in blankets? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Thermostat: 19 degrees, or wrapped in blankets?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18135991708686114",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T14:02:22+00:00",
       "text": "Butter: left out on the counter, or fridge-cold always? 🔑",
@@ -5432,6 +5419,20 @@
       "product": null,
       "community": null,
       "thread_id": "17982188454157339",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T22:32:18+00:00",
+      "text": "What did you two cook on night one? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "What did you two cook on night one?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18123988685061090",
       "reply_id": null
     }
   ],
