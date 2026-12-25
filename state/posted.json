@@ -1,19 +1,6 @@
 {
-  "counter": 673,
+  "counter": 674,
   "posts": [
-    {
-      "date": "2026-12-08T16:32:08+00:00",
-      "text": "Laundry: washed weekly, or when the socks run out? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "TEXT",
-      "figure": null,
-      "card": "Laundry: washed weekly, or when the socks run out?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18134725031484834",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T17:02:14+00:00",
       "text": "💚 First words of the morning: chatty, grunts or silence?",
@@ -5414,6 +5401,20 @@
       "product": null,
       "community": null,
       "thread_id": "18083740700734790",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T13:32:08+00:00",
+      "text": "Toothpaste: squeezed from the bottom, or the tube's middle? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Toothpaste: squeezed from the bottom, or the tube's middle?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "17943720474407436",
       "reply_id": null
     }
   ],
