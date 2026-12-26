@@ -1,19 +1,6 @@
 {
-  "counter": 714,
+  "counter": 715,
   "posts": [
-    {
-      "date": "2026-12-10T13:02:13+00:00",
-      "text": "Sponge: rinsed and reused, or retired after one wipe? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Sponge: rinsed and reused, or retired after one wipe?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18184845988431506",
-      "reply_id": "18657420499039458"
-    },
     {
       "date": "2026-12-10T13:32:14+00:00",
       "text": "Spices: alphabetical, by cuisine, or total chaos? 🧡",
@@ -5456,6 +5443,20 @@
       "community": "marriage",
       "thread_id": "17916220959309279",
       "reply_id": "17971399355983785"
+    },
+    {
+      "date": "2026-12-26T22:02:31+00:00",
+      "text": "Which appliance gets blamed first when something goes wrong? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Which appliance gets blamed first when something goes wrong?",
+      "product": null,
+      "community": null,
+      "thread_id": "18124600061006235",
+      "reply_id": null
     }
   ],
   "ghosts": [
