@@ -1,19 +1,6 @@
 {
-  "counter": 701,
+  "counter": 702,
   "posts": [
-    {
-      "date": "2026-12-09T18:32:15+00:00",
-      "text": "Tea bag: squeezed dry, or left to drown? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Tea bag: squeezed dry, or left to drown?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18135475204885710",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T19:02:29+00:00",
       "text": "🧡 Hangers: all facing one way, or total chaos?",
@@ -5443,6 +5430,20 @@
       "community": null,
       "thread_id": "17899349775619395",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T15:32:30+00:00",
+      "text": "Fairy lights up all year, or packed away in January? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Fairy lights up all year, or packed away in January?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "18135080330480241",
+      "reply_id": "18146098891714371"
     }
   ],
   "ghosts": [
