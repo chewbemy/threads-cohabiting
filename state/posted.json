@@ -1,19 +1,6 @@
 {
-  "counter": 710,
+  "counter": 711,
   "posts": [
-    {
-      "date": "2026-12-09T23:02:23+00:00",
-      "text": "🧡 Ice tray: refilled, or the next person's problem?",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Ice tray: refilled, or the next person's problem?",
-      "product": null,
-      "community": null,
-      "thread_id": "18137402173834014",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T23:32:08+00:00",
       "text": "Empty toilet roll: replaced instantly, or a silent gift? 🔑",
@@ -5452,6 +5439,20 @@
       "community": "marriage",
       "thread_id": "18132667982489173",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T20:02:41+00:00",
+      "text": "Sunday: duvet day, or chore day? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Sunday: duvet day, or chore day?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18007496244034427",
+      "reply_id": "18119417297147459"
     }
   ],
   "ghosts": [
