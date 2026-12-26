@@ -1,19 +1,6 @@
 {
-  "counter": 713,
+  "counter": 714,
   "posts": [
-    {
-      "date": "2026-12-10T12:32:16+00:00",
-      "text": "Bathroom door: locked, closed, or wide open? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Bathroom door: locked, closed, or wide open?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18124833374586000",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T13:02:13+00:00",
       "text": "Sponge: rinsed and reused, or retired after one wipe? 🧡",
@@ -5455,6 +5442,20 @@
       "community": null,
       "thread_id": "18149573695608401",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T21:32:22+00:00",
+      "text": "Chore chart: ignored, followed, or laminated? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Chore chart: ignored, followed, or laminated?",
+      "product": "free_printables",
+      "community": "marriage",
+      "thread_id": "17916220959309279",
+      "reply_id": "17971399355983785"
     }
   ],
   "ghosts": [
