@@ -1,19 +1,6 @@
 {
-  "counter": 707,
+  "counter": 708,
   "posts": [
-    {
-      "date": "2026-12-09T21:32:17+00:00",
-      "text": "Dishwasher: loaded by theory, or by vibes? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "sofa",
-      "card": "Dishwasher: loaded by theory, or by vibes?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18347123398256630",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T22:02:20+00:00",
       "text": "Shoes at the door: off instantly, or later? 🌿",
@@ -5449,6 +5436,20 @@
       "community": null,
       "thread_id": "18150678937588656",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T18:32:29+00:00",
+      "text": "What's stuck to your fridge right now? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "What's stuck to your fridge right now?",
+      "product": "free_printables",
+      "community": "gay",
+      "thread_id": "17962215051330391",
+      "reply_id": "18120248813594168"
     }
   ],
   "ghosts": [
