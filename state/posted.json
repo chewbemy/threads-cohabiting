@@ -1,19 +1,6 @@
 {
-  "counter": 711,
+  "counter": 712,
   "posts": [
-    {
-      "date": "2026-12-09T23:32:08+00:00",
-      "text": "Empty toilet roll: replaced instantly, or a silent gift? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Empty toilet roll: replaced instantly, or a silent gift?",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "18092845268278896",
-      "reply_id": "18422336341085655"
-    },
     {
       "date": "2026-12-10T12:02:13+00:00",
       "text": "Shower singing: yes, no, or only when nobody is home? 🧡",
@@ -5453,6 +5440,20 @@
       "community": null,
       "thread_id": "18007496244034427",
       "reply_id": "18119417297147459"
+    },
+    {
+      "date": "2026-12-26T20:32:22+00:00",
+      "text": "Spare key: under the mat, in a drawer, or lost? 🔑",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Spare key: under the mat, in a drawer, or lost?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18144758848635026",
+      "reply_id": null
     }
   ],
   "ghosts": [
