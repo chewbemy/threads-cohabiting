@@ -1,19 +1,6 @@
 {
-  "counter": 708,
+  "counter": 709,
   "posts": [
-    {
-      "date": "2026-12-09T22:02:20+00:00",
-      "text": "Shoes at the door: off instantly, or later? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "keys",
-      "card": "Shoes at the door: off instantly, or later?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18107123057637348",
-      "reply_id": "17915880972570643"
-    },
     {
       "date": "2026-12-09T22:32:12+00:00",
       "text": "Kitchen radio: news, music, or total silence? 🔑",
@@ -5450,6 +5437,20 @@
       "community": "gay",
       "thread_id": "17962215051330391",
       "reply_id": "18120248813594168"
+    },
+    {
+      "date": "2026-12-26T19:02:28+00:00",
+      "text": "Thermostat: sweater on, or heating cranked up? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "door",
+      "card": "Thermostat: sweater on, or heating cranked up?",
+      "product": null,
+      "community": null,
+      "thread_id": "18660855319004579",
+      "reply_id": null
     }
   ],
   "ghosts": [
