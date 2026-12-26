@@ -1,19 +1,6 @@
 {
-  "counter": 697,
+  "counter": 698,
   "posts": [
-    {
-      "date": "2026-12-09T16:32:06+00:00",
-      "text": "Spare key: hook, plant pot, or lost forever? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "TEXT",
-      "figure": null,
-      "card": "Spare key: hook, plant pot, or lost forever?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "17928833046443383",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T17:02:27+00:00",
       "text": "Hoodie: shared, borrowed, or officially yours? 🧡",
@@ -5438,6 +5425,20 @@
       "product": null,
       "community": null,
       "thread_id": "18121554781827473",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T13:32:13+00:00",
+      "text": "Who hits snooze more in your home? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Who hits snooze more in your home?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18198682882409824",
       "reply_id": null
     }
   ],
