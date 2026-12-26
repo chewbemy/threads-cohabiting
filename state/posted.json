@@ -1,19 +1,6 @@
 {
-  "counter": 703,
+  "counter": 704,
   "posts": [
-    {
-      "date": "2026-12-09T19:32:19+00:00",
-      "text": "Houseplants: named, watered, or somehow still alive? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Houseplants: named, watered, or somehow still alive?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18124120387962428",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T20:02:25+00:00",
       "text": "Last yoghurt in the pot: finish it or save it? 🌿",
@@ -5444,6 +5431,20 @@
       "product": null,
       "community": null,
       "thread_id": "17951606724365593",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T16:32:22+00:00",
+      "text": "What does your kitchen run out of first? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "What does your kitchen run out of first?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18058857386598199",
       "reply_id": null
     }
   ],
