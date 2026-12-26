@@ -1,19 +1,6 @@
 {
-  "counter": 704,
+  "counter": 705,
   "posts": [
-    {
-      "date": "2026-12-09T20:02:25+00:00",
-      "text": "Last yoghurt in the pot: finish it or save it? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Last yoghurt in the pot: finish it or save it?",
-      "product": null,
-      "community": null,
-      "thread_id": "18028137812958987",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T20:32:13+00:00",
       "text": "Remote control: who hides it best? 🌿",
@@ -5446,6 +5433,20 @@
       "community": "gay",
       "thread_id": "18058857386598199",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T17:02:29+00:00",
+      "text": "Who asks what's for dinner first most evenings? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "Who asks what's for dinner first most evenings?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18121248752032591",
+      "reply_id": "18110679980006033"
     }
   ],
   "ghosts": [
@@ -5608,6 +5609,11 @@
       "date": "2026-12-25T17:01:43+00:00",
       "text": "Which household chore would you happily trade away forever, and what would you offer in exchange? One line is plenty 🌿",
       "thread_id": "18421052008089428"
+    },
+    {
+      "date": "2026-12-26T17:01:33+00:00",
+      "text": "🧡 What was the first thing you bought together for your home? A sensible item, or a lamp you still secretly regret? One line is plenty.",
+      "thread_id": "18137260510828075"
     }
   ],
   "started": "2026-11-24"
