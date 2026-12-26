@@ -1,19 +1,6 @@
 {
-  "counter": 709,
+  "counter": 710,
   "posts": [
-    {
-      "date": "2026-12-09T22:32:12+00:00",
-      "text": "Kitchen radio: news, music, or total silence? 🔑",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Kitchen radio: news, music, or total silence?",
-      "product": null,
-      "community": "marriage",
-      "thread_id": "18345903712262196",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T23:02:23+00:00",
       "text": "🧡 Ice tray: refilled, or the next person's problem?",
@@ -5450,6 +5437,20 @@
       "product": null,
       "community": null,
       "thread_id": "18660855319004579",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T19:32:31+00:00",
+      "text": "Coffee: made for two, or every cup for yourself? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Coffee: made for two, or every cup for yourself?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18132667982489173",
       "reply_id": null
     }
   ],
