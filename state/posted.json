@@ -1,19 +1,6 @@
 {
-  "counter": 716,
+  "counter": 717,
   "posts": [
-    {
-      "date": "2026-12-10T14:02:27+00:00",
-      "text": "Coffee: pods, French press, or instant from a jar? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "plant",
-      "card": "Coffee: pods, French press, or instant from a jar?",
-      "product": null,
-      "community": null,
-      "thread_id": "18123207992061859",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T14:32:03+00:00",
       "text": "Bananas: eaten green, golden, or spotted and brown? 🧡",
@@ -5458,6 +5445,20 @@
       "community": "gay",
       "thread_id": "18123034940041534",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T23:02:35+00:00",
+      "text": "Shopping list: on paper, in your head, or never? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "keys",
+      "card": "Shopping list: on paper, in your head, or never?",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "18091619516318469",
+      "reply_id": "17981066643176986"
     }
   ],
   "ghosts": [
