@@ -1,19 +1,6 @@
 {
-  "counter": 699,
+  "counter": 700,
   "posts": [
-    {
-      "date": "2026-12-09T17:32:21+00:00",
-      "text": "Mornings: is the kettle yours or ours? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Mornings: is the kettle yours or ours?",
-      "product": "free_printables",
-      "community": "gay",
-      "thread_id": "18121109546336106",
-      "reply_id": "18095909813220895"
-    },
     {
       "date": "2026-12-09T18:02:27+00:00",
       "text": "🏡 Fitted sheet: folded perfectly, or stuffed in a drawer?",
@@ -5441,6 +5428,20 @@
       "community": null,
       "thread_id": "17978565390178993",
       "reply_id": "18134434283485055"
+    },
+    {
+      "date": "2026-12-26T14:32:26+00:00",
+      "text": "Socks: matching pairs, or a drawer full of strangers? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Socks: matching pairs, or a drawer full of strangers?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "17977668399198716",
+      "reply_id": null
     }
   ],
   "ghosts": [
