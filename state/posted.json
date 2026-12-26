@@ -1,19 +1,6 @@
 {
-  "counter": 706,
+  "counter": 707,
   "posts": [
-    {
-      "date": "2026-12-09T21:02:07+00:00",
-      "text": "Who names the sofa blanket, if anyone? 💚",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Who names the sofa blanket, if anyone?",
-      "product": null,
-      "community": null,
-      "thread_id": "17961074562290963",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T21:32:17+00:00",
       "text": "Dishwasher: loaded by theory, or by vibes? 🧡",
@@ -5447,6 +5434,20 @@
       "product": null,
       "community": "marriage",
       "thread_id": "18213323353375145",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T18:02:32+00:00",
+      "text": "What's the first thing you bought as a pair? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "What's the first thing you bought as a pair?",
+      "product": null,
+      "community": null,
+      "thread_id": "18150678937588656",
       "reply_id": null
     }
   ],
