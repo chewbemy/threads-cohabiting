@@ -1,19 +1,6 @@
 {
-  "counter": 717,
+  "counter": 718,
   "posts": [
-    {
-      "date": "2026-12-10T14:32:03+00:00",
-      "text": "Bananas: eaten green, golden, or spotted and brown? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Bananas: eaten green, golden, or spotted and brown?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "18029525141867379",
-      "reply_id": "18354813199270948"
-    },
     {
       "date": "2026-12-10T15:02:23+00:00",
       "text": "Laundry day: weekly, or when the socks run out? 💚",
@@ -5459,6 +5446,20 @@
       "community": null,
       "thread_id": "18091619516318469",
       "reply_id": "17981066643176986"
+    },
+    {
+      "date": "2026-12-26T23:32:22+00:00",
+      "text": "Who claims the warm side of the bed? 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "Who claims the warm side of the bed?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18665092267033885",
+      "reply_id": null
     }
   ],
   "ghosts": [
