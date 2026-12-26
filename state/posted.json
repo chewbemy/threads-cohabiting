@@ -1,19 +1,6 @@
 {
-  "counter": 715,
+  "counter": 716,
   "posts": [
-    {
-      "date": "2026-12-10T13:32:14+00:00",
-      "text": "Spices: alphabetical, by cuisine, or total chaos? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Spices: alphabetical, by cuisine, or total chaos?",
-      "product": null,
-      "community": "gay",
-      "thread_id": "18124483243984654",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T14:02:27+00:00",
       "text": "Coffee: pods, French press, or instant from a jar? 🧡",
@@ -5456,6 +5443,20 @@
       "product": null,
       "community": null,
       "thread_id": "18124600061006235",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T22:32:19+00:00",
+      "text": "Who falls asleep on the sofa first? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Who falls asleep on the sofa first?",
+      "product": null,
+      "community": "gay",
+      "thread_id": "18123034940041534",
       "reply_id": null
     }
   ],
