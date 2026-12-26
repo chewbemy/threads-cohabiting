@@ -1,19 +1,6 @@
 {
-  "counter": 705,
+  "counter": 706,
   "posts": [
-    {
-      "date": "2026-12-09T20:32:13+00:00",
-      "text": "Remote control: who hides it best? 🌿",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "house",
-      "card": "Remote control: who hides it best?",
-      "product": "free_printables",
-      "community": "marriage",
-      "thread_id": "18204359746384697",
-      "reply_id": "18138930400680157"
-    },
     {
       "date": "2026-12-09T21:02:07+00:00",
       "text": "Who names the sofa blanket, if anyone? 💚",
@@ -5447,6 +5434,20 @@
       "community": null,
       "thread_id": "18121248752032591",
       "reply_id": "18110679980006033"
+    },
+    {
+      "date": "2026-12-26T17:32:15+00:00",
+      "text": "What's the best sound your home makes at night? 🌿",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "mugs",
+      "card": "What's the best sound your home makes at night?",
+      "product": null,
+      "community": "marriage",
+      "thread_id": "18213323353375145",
+      "reply_id": null
     }
   ],
   "ghosts": [
