@@ -1,19 +1,6 @@
 {
-  "counter": 712,
+  "counter": 713,
   "posts": [
-    {
-      "date": "2026-12-10T12:02:13+00:00",
-      "text": "Shower singing: yes, no, or only when nobody is home? 🧡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Shower singing: yes, no, or only when nobody is home?",
-      "product": null,
-      "community": null,
-      "thread_id": "17987051042907662",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T12:32:16+00:00",
       "text": "Bathroom door: locked, closed, or wide open? 🌿",
@@ -5453,6 +5440,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "18144758848635026",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T21:02:23+00:00",
+      "text": "Name a shared chore you secretly enjoy 🧡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "plant",
+      "card": "Name a shared chore you secretly enjoy",
+      "product": null,
+      "community": null,
+      "thread_id": "18149573695608401",
       "reply_id": null
     }
   ],
