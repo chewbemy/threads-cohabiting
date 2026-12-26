@@ -1,19 +1,6 @@
 {
-  "counter": 700,
+  "counter": 701,
   "posts": [
-    {
-      "date": "2026-12-09T18:02:27+00:00",
-      "text": "🏡 Fitted sheet: folded perfectly, or stuffed in a drawer?",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "door",
-      "card": "Fitted sheet: folded perfectly, or stuffed in a drawer?",
-      "product": null,
-      "community": null,
-      "thread_id": "18114399016930963",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T18:32:15+00:00",
       "text": "Tea bag: squeezed dry, or left to drown? 🧡",
@@ -5441,6 +5428,20 @@
       "product": null,
       "community": "gay",
       "thread_id": "17977668399198716",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T15:02:28+00:00",
+      "text": "Bed made every morning, or only when guests come? 🏡",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "house",
+      "card": "Bed made every morning, or only when guests come?",
+      "product": null,
+      "community": null,
+      "thread_id": "17899349775619395",
       "reply_id": null
     }
   ],
