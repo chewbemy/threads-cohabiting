@@ -1,19 +1,6 @@
 {
-  "counter": 696,
+  "counter": 697,
   "posts": [
-    {
-      "date": "2026-12-09T16:02:23+00:00",
-      "text": "Clothes on the chair: worn again, or basket-bound? 🏡",
-      "pillar": "quick_question",
-      "format": "tiny_question",
-      "media": "VIDEO",
-      "figure": "mugs",
-      "card": "Clothes on the chair: worn again, or basket-bound?",
-      "product": "free_printables",
-      "community": null,
-      "thread_id": "18138540514755571",
-      "reply_id": "18086173415344953"
-    },
     {
       "date": "2026-12-09T16:32:06+00:00",
       "text": "Spare key: hook, plant pot, or lost forever? 🌿",
@@ -5438,6 +5425,20 @@
       "community": "gay",
       "thread_id": "18138316999767322",
       "reply_id": "18151819843570820"
+    },
+    {
+      "date": "2026-12-26T13:02:28+00:00",
+      "text": "Oven clock: always blinking, or never once set? 💚",
+      "pillar": "quick_question",
+      "format": "tiny_question",
+      "model": "claude-haiku-5-5",
+      "media": "VIDEO",
+      "figure": "sofa",
+      "card": "Oven clock: always blinking, or never once set?",
+      "product": null,
+      "community": null,
+      "thread_id": "18121554781827473",
+      "reply_id": null
     }
   ],
   "ghosts": [
